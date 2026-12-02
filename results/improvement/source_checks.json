@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://archive.ics.uci.edu/static/public/17/breast+cancer+wisconsin+diagnostic.zip",
+    "status": 200,
+    "final_url": "https://archive.ics.uci.edu/static/public/17/breast+cancer+wisconsin+diagnostic.zip",
+    "bytes": 51284,
+    "sha256": "bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af",
+    "matches_previous_uci_archive": true
+  },
+  {
+    "url": "https://scholar.cu.edu.eg/?q=afahmy/pages/dataset",
+    "error": "HTTPSConnectionPool(host='scholar.cu.edu.eg', port=443): Max retries exceeded with url: /?q=afahmy/pages/dataset (Caused by ConnectTimeoutError(<HTTPSConnection(host='scholar.cu.edu.eg', port=443) at 0x20e6de3d010>, 'Connection to scholar.cu.edu.eg timed out. (connect timeout=25)'))"
+  },
+  {
+    "url": "https://www.scholar.cu.edu.eg/?q=afahmy/pages/dataset",
+    "error": "HTTPSConnectionPool(host='www.scholar.cu.edu.eg', port=443): Max retries exceeded with url: /?q=afahmy/pages/dataset (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.scholar.cu.edu.eg', port=443) at 0x20e6de3eb50>, 'Connection to www.scholar.cu.edu.eg timed out. (connect timeout=25)'))"
+  }
+]

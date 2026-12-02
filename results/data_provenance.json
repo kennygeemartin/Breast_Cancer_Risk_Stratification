@@ -1,0 +1,20 @@
+[
+  {
+    "file": "wdbc.zip",
+    "url": "https://archive.ics.uci.edu/static/public/17/breast+cancer+wisconsin+diagnostic.zip",
+    "bytes": 51284,
+    "sha256": "bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af"
+  },
+  {
+    "file": "busi_verified.zip",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/aryashah2k/breast-ultrasound-images-dataset",
+    "bytes": 204421470,
+    "sha256": "7fffc86a517934da55021f66641d81383058d26a30adb0ffab3780ca7e52d57d"
+  },
+  {
+    "file": "busi_correspondence.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10293973/fullTextXML",
+    "bytes": 30608,
+    "sha256": "b7c406e3660d9117042d3d1da038a66eb1c7157fe9cbc28d0190d04fe31336e1"
+  }
+]

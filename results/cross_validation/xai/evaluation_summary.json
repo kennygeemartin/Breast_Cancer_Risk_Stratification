@@ -1,0 +1,15 @@
+{
+  "shap_fold_models": 15,
+  "shap_explanations": 600,
+  "shap_unique_cases": 389,
+  "mean_rank_spearman": 0.8685142221515969,
+  "mean_top5_jaccard": 0.6648526077097505,
+  "mean_additivity_error": 4.472773696325335e-09,
+  "max_additivity_error": 1.1920928955078125e-07,
+  "top5_probability_change": 0.16212087442747333,
+  "random5_probability_change": 0.019993028474719,
+  "busi_images": 765,
+  "busi_lesion_images": 632,
+  "busi_empty_masks": 133,
+  "zero_positive_maps": 0
+}

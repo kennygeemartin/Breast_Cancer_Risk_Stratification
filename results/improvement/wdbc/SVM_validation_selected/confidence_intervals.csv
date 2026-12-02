@@ -1,0 +1,9 @@
+dataset,model,metric,estimate,ci_lower,ci_upper,valid_bootstrap
+wdbc,SVM_validation_selected,accuracy,1.0,1.0,1.0,1000
+wdbc,SVM_validation_selected,sensitivity,1.0,1.0,1.0,1000
+wdbc,SVM_validation_selected,specificity,1.0,1.0,1.0,1000
+wdbc,SVM_validation_selected,precision,1.0,1.0,1.0,1000
+wdbc,SVM_validation_selected,f1,1.0,1.0,1.0,1000
+wdbc,SVM_validation_selected,roc_auc,1.0,0.9999999999999999,1.0,1000
+wdbc,SVM_validation_selected,brier,0.010544648611293938,0.002943137227914851,0.01949178487235097,1000
+wdbc,SVM_validation_selected,ece,0.03809053937926103,0.019538318429088593,0.05881717496614558,1000

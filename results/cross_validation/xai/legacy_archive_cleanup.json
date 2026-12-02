@@ -1,0 +1,12 @@
+[
+  {
+    "archive": "outputs\\breast_cancer_rerun\\experiment_results.zip",
+    "examples_removed": 3,
+    "sha256": "7bf1253d1bd5a9edaa72f03789bd4d01afa687aaed499660fe719aa760e7dbff"
+  },
+  {
+    "archive": "outputs\\improved_experiments\\improved_experiment_results.zip",
+    "examples_removed": 6,
+    "sha256": "7ef8beb62d54f79c465f5277e01265297063a70c399998f73b78418a1ade2729"
+  }
+]

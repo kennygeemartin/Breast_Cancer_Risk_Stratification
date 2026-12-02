@@ -1,0 +1,19 @@
+{
+  "raw_images": 780,
+  "raw_class_counts": {
+    "benign": 437,
+    "malignant": 210,
+    "normal": 133
+  },
+  "excluded_conflicting_images": 15,
+  "retained_images": 765,
+  "retained_groups": 581,
+  "split_counts": {
+    "train": 533,
+    "test": 117,
+    "validation": 115
+  },
+  "phash_threshold": 6,
+  "patient_ids_available": false,
+  "limitation": "Heuristic image groups are not verified patient groups. Near-duplicate audit requires visual review; performance is exploratory image-level internal validation."
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "file": "mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_128_no_top.h5",
+    "sha256": "31150c34687a0e3f78a2bd0a8009ac321b966d10f3b184be4ff34c752f9dbe7f",
+    "bytes": 9406464,
+    "source": "Official Keras MobileNetV2 ImageNet weight download"
+  }
+]

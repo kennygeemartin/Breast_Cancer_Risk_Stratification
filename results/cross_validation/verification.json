@@ -1,0 +1,7 @@
+{
+  "completed_models": 110,
+  "predictions_verified": true,
+  "fold_group_separation": true,
+  "full_outer_coverage": true,
+  "metrics_recomputed": true
+}

@@ -1,0 +1,11 @@
+{
+  "archives": {
+    "wdbc.zip": "bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af",
+    "busi_verified.zip": "7fffc86a517934da55021f66641d81383058d26a30adb0ffab3780ca7e52d57d",
+    "busi_correspondence.xml": "b7c406e3660d9117042d3d1da038a66eb1c7157fe9cbc28d0190d04fe31336e1"
+  },
+  "wdbc_rows": 569,
+  "wdbc_matches_original_uci_values": true,
+  "busi_images_checked": 765,
+  "busi_png_hashes_match_audit": true
+}

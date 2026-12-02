@@ -1,0 +1,58 @@
+{
+  "models": [
+    {
+      "dataset": "wdbc",
+      "model": "Logistic_Regression",
+      "n_test": 86,
+      "metrics_verified": true,
+      "auc_verified_by": "Mann-Whitney rank statistic",
+      "ci_metrics": 8
+    },
+    {
+      "dataset": "wdbc",
+      "model": "LSTM",
+      "n_test": 86,
+      "metrics_verified": true,
+      "auc_verified_by": "Mann-Whitney rank statistic",
+      "ci_metrics": 8
+    },
+    {
+      "dataset": "wdbc",
+      "model": "MLP",
+      "n_test": 86,
+      "metrics_verified": true,
+      "auc_verified_by": "Mann-Whitney rank statistic",
+      "ci_metrics": 8
+    },
+    {
+      "dataset": "wdbc",
+      "model": "Random_Forest",
+      "n_test": 86,
+      "metrics_verified": true,
+      "auc_verified_by": "Mann-Whitney rank statistic",
+      "ci_metrics": 8
+    },
+    {
+      "dataset": "wdbc",
+      "model": "XGBoost",
+      "n_test": 86,
+      "metrics_verified": true,
+      "auc_verified_by": "Mann-Whitney rank statistic",
+      "ci_metrics": 8
+    },
+    {
+      "dataset": "busi",
+      "model": "CNN",
+      "n_test": 117,
+      "metrics_verified": true,
+      "auc_verified_by": "Mann-Whitney rank statistic",
+      "ci_metrics": 8
+    }
+  ],
+  "scaler_training_only_verified": true,
+  "lstm_grouping_verified": true,
+  "split_ids_verified": true,
+  "group_leakage": false,
+  "workbook_formula_caches_verified": true,
+  "native_excel_recalculation_verified": false
+}

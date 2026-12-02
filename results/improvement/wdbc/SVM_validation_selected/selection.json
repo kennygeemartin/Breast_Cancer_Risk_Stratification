@@ -1,0 +1,10 @@
+{
+  "rule": "minimum validation log loss; no test selection",
+  "selected": {
+    "C": 1,
+    "gamma": 0.01,
+    "val_log_loss": 0.08008898110735851,
+    "val_auc": 0.9964622641509434,
+    "val_accuracy": 0.9529411764705882
+  }
+}

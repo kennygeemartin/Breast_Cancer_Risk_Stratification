@@ -1,0 +1,18 @@
+[
+  {
+    "dataset": "wdbc",
+    "model": "SVM_validation_selected",
+    "counts_verified": true,
+    "auc_rank_statistic_verified": true,
+    "brier_verified": true,
+    "test_ids_unchanged": true
+  },
+  {
+    "dataset": "busi",
+    "model": "CNN_BN090",
+    "counts_verified": true,
+    "auc_rank_statistic_verified": true,
+    "brier_verified": true,
+    "test_ids_unchanged": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "seed": 4403,
+  "epochs": 16,
+  "best_epoch": 8,
+  "seconds": 21.90623712539673,
+  "class_weights": null,
+  "parameter_count": 31425
+}

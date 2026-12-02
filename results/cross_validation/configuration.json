@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "wdbc_repeats": 3,
+  "outer_folds": 5,
+  "development_validation_fraction": 0.2,
+  "max_epochs": 50,
+  "batch_size": 32,
+  "early_stopping_patience": 8,
+  "reduce_lr_patience": 4,
+  "threshold": 0.5,
+  "cnn_batchnorm_momentum": 0.9,
+  "cnn_training_augmentation": "horizontal flip, rotation +/-10.8 degrees, zoom +/-8%; training only",
+  "cnn_class_weights": "inverse training-fold frequency",
+  "cnn_learning_rate": 0.0001,
+  "lstm_learning_rate": 0.001,
+  "onednn": true
+}

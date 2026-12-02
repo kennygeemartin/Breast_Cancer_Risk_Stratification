@@ -1,0 +1,16 @@
+{
+  "rule": "minimum validation log loss across two prespecified candidate families",
+  "candidates": [
+    {
+      "model": "CNN_BN090",
+      "val_log_loss": 0.34620341658592224
+    },
+    {
+      "model": "MobileNetV2_frozen",
+      "val_log_loss": 0.34922707080841064
+    }
+  ],
+  "selected": "CNN_BN090",
+  "threshold": 0.5,
+  "test_reuse": "Original test set previously inspected for baseline; improved test results are exploratory, not a fresh independent confirmation."
+}

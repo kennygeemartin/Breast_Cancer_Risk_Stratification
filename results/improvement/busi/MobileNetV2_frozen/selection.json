@@ -1,0 +1,14 @@
+{
+  "rule": "minimum validation log loss",
+  "selected": {
+    "C": 0.01,
+    "class_weight": null,
+    "val_log_loss": 0.34922707080841064,
+    "val_auc": 0.8940092165898618,
+    "val_accuracy": 0.8260869565217391
+  },
+  "external_pretraining": "ImageNet; official Keras MobileNetV2 weights",
+  "features": 1280,
+  "preprocessing": "original grayscale replicated to RGB; resized 128x128; MobileNetV2 preprocessing [-1,1]",
+  "training": "Frozen CNN with L2-regularized logistic sigmoid head; no test feature extraction before selection"
+}

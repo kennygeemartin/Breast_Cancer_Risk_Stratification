@@ -1,0 +1,4537 @@
+[
+  {
+    "path": "outputs/cross_validation/cross_validation_metrics.xlsx",
+    "bytes": 665239,
+    "sha256": "769eba1db9a2bf375b59da1a47cfccefe63b38ec532721d119f0b0de6cb0e0a1"
+  },
+  {
+    "path": "outputs/cross_validation/workbook_preview.png",
+    "bytes": 104018,
+    "sha256": "5835a46e24115f7b34a7ddb5663b202441287e966dae6584c5a6f1d8a7dde5c9"
+  },
+  {
+    "path": "README.md",
+    "bytes": 13573,
+    "sha256": "2dddc79f398ffe20804a0c8746d2a95338f0231e57a1003bddc007ba1db8dfe7"
+  },
+  {
+    "path": "requirements-lock.txt",
+    "bytes": 1151,
+    "sha256": "d18e84f9408cc7d16eeedf08146ee466d571314abc0e9ed3a49f94c899af078d"
+  },
+  {
+    "path": "results/busi/audit_summary.json",
+    "bytes": 538,
+    "sha256": "728d0f821627e68e0200009911cb0ee820ae0d0bf57ec674a3738cc3b06fc357"
+  },
+  {
+    "path": "results/busi/duplicate_candidates.csv",
+    "bytes": 43426,
+    "sha256": "b01234ff36cc01ce6a0c16d6f92dc97db4c7a8c8795d7b0cf5897a229c4fa3a3"
+  },
+  {
+    "path": "results/busi/image_audit.csv",
+    "bytes": 153611,
+    "sha256": "3f8517fba6e24b1d8da6c5bdf151b1ce5c186e66ecb380476e5d5ea6c7db757f"
+  },
+  {
+    "path": "results/busi/split_manifest.csv",
+    "bytes": 157616,
+    "sha256": "d77cca4594671f472d0cfec094abe37387ee2aaf6305029a95cc9266ffa5c7df"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/best.keras",
+    "bytes": 5261665,
+    "sha256": "195760035dc5dc737d27c23e54a0f27c076131543878d3da009e3d27c696fe8b"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/completed.json",
+    "bytes": 207,
+    "sha256": "7dad65b39febe31586bb195778dac01864f0dd2ed79c78bdb11728813ca1b096"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/metrics_by_split.csv",
+    "bytes": 561,
+    "sha256": "e3d255272935cb792e82bf86161233e9fd3215e12d7985b9e8c303e5d02363d4"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/model.keras",
+    "bytes": 5261665,
+    "sha256": "e79e9015bc9b7390082851d38a83949d7c5183a64de3bc66a856d0bd0a589508"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/test_predictions.csv",
+    "bytes": 11463,
+    "sha256": "aca2d05561efb80dd0726240b1d4dca829ae51c0fbbd09c1daba61bfda8785b5"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/train_predictions.csv",
+    "bytes": 36595,
+    "sha256": "146d153ec2060c227621ca67329087cbea05c902caefc6e9a340bcfc2a9aea33"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/training.csv",
+    "bytes": 1805,
+    "sha256": "4283cbcbca9dd02f72e5cc19b20f4b6e04053addcc6527e83decea36fc2e96e2"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/training_curves.png",
+    "bytes": 96899,
+    "sha256": "096df8e6270947aec2ddc186b5dea4d7ccce36ac6e9a626bb6aa5420e9789a80"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/CNN_augmented_balanced/validation_predictions.csv",
+    "bytes": 9115,
+    "sha256": "8b2b1bb01dd4b24e47f1afcd15f1c5204acc6f77b16bd7e76edda34bae387167"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_1/split_manifest.csv",
+    "bytes": 45653,
+    "sha256": "7845d394a9c0c77b425581ab79e0d9d0a88726a53d39c79045973882bfe5a2f7"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/best.keras",
+    "bytes": 5261665,
+    "sha256": "d88729c13baffd6aa51ec0387a94e00b4c0df579b59fe39522bf37d95db16c65"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/completed.json",
+    "bytes": 209,
+    "sha256": "23ae2099d47411afb56e4cad96e4d6275fa0d51c1f556cc1c99067f20f198fea"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/metrics_by_split.csv",
+    "bytes": 592,
+    "sha256": "9b630cc3b649124d33e2efd029d63a6827896f8ce25c65f24e51ab57ba4c143b"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/model.keras",
+    "bytes": 5261665,
+    "sha256": "037c9c7e00a3a8a93dccfb1ae5ad38ad36b1f86a8e11d2a1f12022443828d2c5"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/test_predictions.csv",
+    "bytes": 11438,
+    "sha256": "910794c8691d217dddd842c0db492bc547b7bfd888608a10d588de93403bf46e"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/train_predictions.csv",
+    "bytes": 36511,
+    "sha256": "5c606049d74c1c51eafa7542690718f24b2e817a96fb0816af835114fa22f6b0"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/training.csv",
+    "bytes": 2421,
+    "sha256": "9f850fb150154db6960d3c0bb222017de69fa1cd0529952f947b12f45a5fbda1"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/training_curves.png",
+    "bytes": 94629,
+    "sha256": "ddd50748c537a05cd45b006d65ac834f1312f02f0f78be1bed4c1e9dc7d2d110"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/CNN_augmented_balanced/validation_predictions.csv",
+    "bytes": 9220,
+    "sha256": "30dc07dd541c22c58f6ecfb8dfeb509ba00bbcf0785160af7d51c474247c1acd"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_2/split_manifest.csv",
+    "bytes": 45658,
+    "sha256": "2b63843cc477a6ca62d7109604f9a85536d2ecb0cd3218be9d24f5da7ad141c1"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/best.keras",
+    "bytes": 5261665,
+    "sha256": "8715ed1ec3cad152dd01b82d6899c638f8dbc761d45825c96222f36dde381db8"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/completed.json",
+    "bytes": 208,
+    "sha256": "d762f49de1c549883a8f70cb4d4e62b1e2e6081820000316e5883ef44dce7eaf"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/metrics_by_split.csv",
+    "bytes": 612,
+    "sha256": "f1c237e3a298810fd64a8f40b63d0db4ee87d1a0e5da41ad0dde09908efe482e"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/model.keras",
+    "bytes": 5261665,
+    "sha256": "f2531c97122f6f66800af5ff1ba4468cb69df91cc7eff1dad444d6e5f5363a4b"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/test_predictions.csv",
+    "bytes": 11467,
+    "sha256": "6780a35a44df66f52c4fdd582247d790cea67d30f5c598757529aea9721d9b74"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/train_predictions.csv",
+    "bytes": 36494,
+    "sha256": "8a4f629ddabd40fbe289d36a128ccbd8993b8adbfa0c2bf82ec328f693ad6b7e"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/training.csv",
+    "bytes": 2111,
+    "sha256": "f5407de8c0024efa09a9765fa71501ad9e1d3ecba79976ce04ca8b08ab20fd4b"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/training_curves.png",
+    "bytes": 99838,
+    "sha256": "300d251ed3efc7b74d8b907bf8b4dff5214d48225ae1d38a20cb172006782ebf"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/CNN_augmented_balanced/validation_predictions.csv",
+    "bytes": 9222,
+    "sha256": "51a3e371986d3044d49a49ecbc30267b7d291c102e57034bcf2317d784d13362"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_3/split_manifest.csv",
+    "bytes": 45658,
+    "sha256": "dec6a533e706268299f7b44db63811557fadcd3c95fff007b0799bc6f454ffe9"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/best.keras",
+    "bytes": 5261665,
+    "sha256": "3e5717b778377a0286b4e968c5b7fa5a6206c27499492c6b4c7c430a24080fcb"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/completed.json",
+    "bytes": 207,
+    "sha256": "c48799f5494761ab1e06386615dd4a4e3b5f684aa23161bb095df27afcfad325"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/metrics_by_split.csv",
+    "bytes": 607,
+    "sha256": "c9baa89459b4520d92495400598114045027f197eee0a4001d01c4221a93e3bd"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/model.keras",
+    "bytes": 5261665,
+    "sha256": "14aee5cd057e25c421d6b3b62244fd5bfba6a99c7a7a94b6f75daabff5211197"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/test_predictions.csv",
+    "bytes": 11446,
+    "sha256": "4cc6c0756fcd99c3833426f5db83e2aaf6446d705390269dbeb9ee6ab111a868"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/train_predictions.csv",
+    "bytes": 36474,
+    "sha256": "e101681d040688f3373019b69f4c9ddf26138deedfb2edfed91394ce4a2929ca"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/training.csv",
+    "bytes": 1692,
+    "sha256": "7916de331108499cb264ccd8601fb437f482612887b6e204ee64ed8f41362f51"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/training_curves.png",
+    "bytes": 94608,
+    "sha256": "e98a297cc1ceeb9235b34c3514e5ac2e6a046a653aae8f58ab149921e10614a6"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/CNN_augmented_balanced/validation_predictions.csv",
+    "bytes": 9204,
+    "sha256": "fcb351b98eea1f0b85111f47202ace1aadf1cdab4835fadd0f6918a36119dcb8"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_4/split_manifest.csv",
+    "bytes": 45658,
+    "sha256": "601a1d8a2657a9c82ce28768f52db41dd5b2de6e7a6e4085ebc44f71b2c10895"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/best.keras",
+    "bytes": 5261665,
+    "sha256": "8b8dea06d373955125a57cbbf57bcf0674d78e54e5256aedfeb4a33332ed6400"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/completed.json",
+    "bytes": 207,
+    "sha256": "256ec8f7c571da960d61227f1550cb0079b5cae5d559a7130da0cc295a14811d"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/metrics_by_split.csv",
+    "bytes": 620,
+    "sha256": "7b98a6b751604494a8d9fae7796ab41c7e94bf45cc6d5670b137f17eb385b17b"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/model.keras",
+    "bytes": 5261665,
+    "sha256": "c188cfa5670ada71425e015e596802a74cac06bb41b4514d2b41ccfb307dfd32"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/test_predictions.csv",
+    "bytes": 11496,
+    "sha256": "fe6be8df98ca51e48e58049d7caaf482e48d795029f49c0935d21f77e4aac6be"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/train_predictions.csv",
+    "bytes": 36593,
+    "sha256": "f05f81aa4b921cf6357f48e25e8cad395c56f4d806c4897d0b96c543a299b706"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/training.csv",
+    "bytes": 2925,
+    "sha256": "763ccac88f366cb7e2f5f205207c6934554680527255b290d73b6152186d7842"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/training_curves.png",
+    "bytes": 100221,
+    "sha256": "2c6d63959bcf95f00c329f4a80c7a712b9228619953b1486df9f6c6f9d238a6d"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/CNN_augmented_balanced/validation_predictions.csv",
+    "bytes": 9237,
+    "sha256": "dcb0f81c4aac9378cc6f48948e79623f60b9aad12ff30ce831ed100ea83a6390"
+  },
+  {
+    "path": "results/cross_validation/busi/repeat_1/fold_5/split_manifest.csv",
+    "bytes": 45658,
+    "sha256": "fa2bde0d3807fcadca42768fc39d5da1c8b297c789695ab8bbac3e7c11c1e8b5"
+  },
+  {
+    "path": "results/cross_validation/busi_confusion_matrices.png",
+    "bytes": 21341,
+    "sha256": "e01352c65ce206db822010fa1743b7bcff75efe895b9d359258c7ff673cd7b07"
+  },
+  {
+    "path": "results/cross_validation/busi_roc_calibration.png",
+    "bytes": 114575,
+    "sha256": "665805f49b60280422619725d0fd6844339904c19f1682b11c9469233dee013b"
+  },
+  {
+    "path": "results/cross_validation/busi_training.log",
+    "bytes": 59700,
+    "sha256": "2bdc7a43ac03b3751ff83652a5b44839a28170e1901e83a6dee51169951cb6cb"
+  },
+  {
+    "path": "results/cross_validation/busi_training_accuracy.png",
+    "bytes": 124867,
+    "sha256": "4c36dfc4403bfea0729176fca62b6b549698c45342cb5903e6726392ac93cedc"
+  },
+  {
+    "path": "results/cross_validation/busi_training_curves.png",
+    "bytes": 135459,
+    "sha256": "0ca90ace66c1bcf39415aea4c6b5c01ceebb5eecfa14c3edfd06e8b753c29791"
+  },
+  {
+    "path": "results/cross_validation/conditional_bootstrap_intervals.csv",
+    "bytes": 16926,
+    "sha256": "bea0538eec217589e35add6bfd6bd6b1fbce2a649d23da46284461adcc52a8aa"
+  },
+  {
+    "path": "results/cross_validation/configuration.json",
+    "bytes": 508,
+    "sha256": "392ca747a0295b2915482a2495bd55e7337f871384d02b21633a7932b36dd55a"
+  },
+  {
+    "path": "results/cross_validation/explanations.log",
+    "bytes": 3544,
+    "sha256": "072817dfcbc2a17e42684b2c15cbdca74b768c573565b99dafe4f466dd24d3e8"
+  },
+  {
+    "path": "results/cross_validation/fold_class_distributions.csv",
+    "bytes": 2443,
+    "sha256": "858c0e45958d58d57df89b5fd0e699d2ece02209d2193ca38b3ceb5362e7d8de"
+  },
+  {
+    "path": "results/cross_validation/fold_metrics.csv",
+    "bytes": 61043,
+    "sha256": "05dd4523f79d00661bc2988ed9bf5cb701cabd035826af90f0cca0ba25457947"
+  },
+  {
+    "path": "results/cross_validation/input_verification.json",
+    "bytes": 441,
+    "sha256": "f73b3627c8da1bf16d48909066876a4ef6b4f200fa6a28753c3152a2e72ac997"
+  },
+  {
+    "path": "results/cross_validation/model_comparison.png",
+    "bytes": 109555,
+    "sha256": "ed494a03ff29d5eba7ff3e46e25567861b2a019d4756e4eb12cc75d486b48f7a"
+  },
+  {
+    "path": "results/cross_validation/outer_fold_predictions.csv",
+    "bytes": 895827,
+    "sha256": "9bd97af5e92641a4cca8103c056a24f9d621070f4b9426f14dd6db5cfbb00a1a"
+  },
+  {
+    "path": "results/cross_validation/overall_metrics.csv",
+    "bytes": 2773,
+    "sha256": "2b42bf09b22f2d30491c9e0cf5c82e04751dd89db4e6bc7ce65fbf3642662a78"
+  },
+  {
+    "path": "results/cross_validation/PROTOCOL.md",
+    "bytes": 6672,
+    "sha256": "60dbc6195c4bd565f84a29e77c68eb1a25886604ff0a708ba44bfb38f5f1a3c1"
+  },
+  {
+    "path": "results/cross_validation/repeat_pooled_metrics.csv",
+    "bytes": 4434,
+    "sha256": "5e4f7bd70608712e843f36e4d6597e63cfd4224e21e461187ca8516c7705fdf8"
+  },
+  {
+    "path": "results/cross_validation/report.log",
+    "bytes": 5042,
+    "sha256": "93fd3cf29da1a86093028d71d0d5ccc8c80503c5fb31fa381221b2b0b83bb886"
+  },
+  {
+    "path": "results/cross_validation/RESULTS.md",
+    "bytes": 5538,
+    "sha256": "600fe7a9921ac9b2d166ceb656dd5fb4ba1838bd58b50d6f2444d2b1c4bdcf7e"
+  },
+  {
+    "path": "results/cross_validation/split_summary.csv",
+    "bytes": 8036,
+    "sha256": "6fd96f8e9635a0d1aada4a5b2ea5c1c94afb82dc7abc144cc66b6cf4f3ab7e09"
+  },
+  {
+    "path": "results/cross_validation/training_summary.csv",
+    "bytes": 1696,
+    "sha256": "cec5c6080fbc7385e6192b922f356b1425e17ac4ef393b7d4ca1b9fb5e066e35"
+  },
+  {
+    "path": "results/cross_validation/verification.json",
+    "bytes": 161,
+    "sha256": "260931138c8bd2a63d8cf7bcab57141dd83d3e48a269449c1cdcb5a2e01b156e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "5f5bb578f9a30e85e0ce80eaf4c412274031cddc0ff12215e3ff823897d16b7a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 528,
+    "sha256": "8e8e295d83045a2584e9e657b25911b9129abb7ca5a6e3d0ac469b75ca60e294"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "e5e39137b8226c7e6f3020618035afa4a95350f4ff07ae64e41eb0b29f1dfb0b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Logistic_Regression/test_predictions.csv",
+    "bytes": 4581,
+    "sha256": "070390e1ca46c476db4938ef3be15c77725ac1d3fe7b021be2f8eca15ad586ed"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Logistic_Regression/train_predictions.csv",
+    "bytes": 14315,
+    "sha256": "e78cbcb457973b258ac2396a0001935844df2611112caa0b21aeea0ff27951ed"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3644,
+    "sha256": "b82acb74de8cd5813d14ec2f810a31f3fd49c77cd378165e4dbe08149c87c0cf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "fab7aea7cd82e20b38addc846cca9895d27eb2fba84ab0a6c08540d3f6ca414c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/completed.json",
+    "bytes": 145,
+    "sha256": "d40c29b0890c0f14927574edc6675c82672b1e4e15541bd7450089a99de0fe7d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/metrics_by_split.csv",
+    "bytes": 603,
+    "sha256": "3bf0c2352be9341a3e29b69b7940f6610763eacf52a517183e2219bdb28c1651"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "9283e5818397b53001844c56b93b27ca3eb0fb252b1147dd2be143ba1ad9d43c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/test_predictions.csv",
+    "bytes": 4598,
+    "sha256": "c9d3ddeb3409e113866fd788efc212ceeb3690fa7e4e6a2bb41f3e5277e676b5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/train_predictions.csv",
+    "bytes": 14508,
+    "sha256": "9abb7c6513b2683ef6ffd272be4ddf7cef175113f2d2bf5d0e402e0f8872fd11"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/training.csv",
+    "bytes": 1302,
+    "sha256": "966bfe707d644a3d04a08827594b5b02d3349dfa25a810e9456db62a55c3a488"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/training_curves.png",
+    "bytes": 86634,
+    "sha256": "f014b60980b7e7dd3d4c8fb605cd2d064956b8c81d6b9b527d890322853d9890"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/LSTM/validation_predictions.csv",
+    "bytes": 3690,
+    "sha256": "a1c60d77c57e031231aa0f76aeb1a472aff4ea1b0bcd74e1d0fbec694b363443"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "28c6a277d6a240ed1123429979bb6b97d1f725128b1e09e60bdd6a2f9fdb5eb9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/MLP/metrics_by_split.csv",
+    "bytes": 543,
+    "sha256": "f45da9d2952b66bb1cbc2fcd42faf099afec83e8f022d50dad84292ec9d16ff4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/MLP/model.joblib",
+    "bytes": 65924,
+    "sha256": "319d3e6366c310135f3a6e4b86926377b00da643e0ef470dfba6bd4484f31ccd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/MLP/test_predictions.csv",
+    "bytes": 4435,
+    "sha256": "068a04f18105d55d257cc7216e7c2d8c3a85a64893a5b006d07a9a2b03c7de5a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/MLP/train_predictions.csv",
+    "bytes": 13912,
+    "sha256": "364ba82918888f1ed5b72455163bc26adff48f13c270add1a2bf559c48b71dfd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/MLP/validation_predictions.csv",
+    "bytes": 3525,
+    "sha256": "b12bc69dd1943ecbfd81c49328e05e6326150247ed5f045be750dc4922fb5fe7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "7535b5147b66844ef34acb20277f8768b31efc4ee84c3ca2960468fc386e7c53"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Random_Forest/metrics_by_split.csv",
+    "bytes": 527,
+    "sha256": "afd7c96b161d213a5468b0ad8637bfb98b66278e36ceb760f4b037000331a1cf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Random_Forest/model.joblib",
+    "bytes": 298409,
+    "sha256": "c5cc2b20be551dc8fea9e607fdb6c56ecbcc09c908caf37f27df09d451134b58"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Random_Forest/test_predictions.csv",
+    "bytes": 2852,
+    "sha256": "007f52ce163f53129524e640be7bca2e2579bfe808cb79b0bac19bf8d3c97031"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Random_Forest/train_predictions.csv",
+    "bytes": 8855,
+    "sha256": "fa363fe61e704c6a3b5772ae293919b69dc77cc46f76eb054b40c9e2fd55a865"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/Random_Forest/validation_predictions.csv",
+    "bytes": 2278,
+    "sha256": "648f5327283443dc19ac24688e1fcdeb3b7607fb7ff374c337c822f2b3b7e064"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "f48fa4e22837b95b91f1abec8352500879e2b349f821486d1b95fe3f3d519281"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "ee968dd6693f69cf9cbd1f4362a72457e4d2bd6e95f273aa0de4a97fc8724666"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM/completed.json",
+    "bytes": 102,
+    "sha256": "6b66d4870911c28a70dd3e84b556a509c014f39009565a21e8e9c7e7d87e68c4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM/metrics_by_split.csv",
+    "bytes": 616,
+    "sha256": "9e2ef63e45ef1a51493de6f2f7e06956899f58bd660cfe9361b0444091c6dbb3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM/model.joblib",
+    "bytes": 25997,
+    "sha256": "f9e8b27c734e4d75b01895b5f16fd3afeb8d74b8efb33f4842539f3427ff2f92"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM/test_predictions.csv",
+    "bytes": 4622,
+    "sha256": "4054bfac0822a9100de916ee5c0e425dcc8eced6d66e819d4a7d63119aeeb49e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM/train_predictions.csv",
+    "bytes": 14592,
+    "sha256": "47ca30bd2eaa6b48fa1cbb33c8f2538ea721fcbb6cc05230d7efb7b7c0324736"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM/validation_predictions.csv",
+    "bytes": 3707,
+    "sha256": "3646c09c09a72b5d868cac9897427ee971b76a857b9a1789c046361fc059dcc5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM_Calibrated/completed.json",
+    "bytes": 102,
+    "sha256": "6b66d4870911c28a70dd3e84b556a509c014f39009565a21e8e9c7e7d87e68c4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 607,
+    "sha256": "3efb05ec06acc31c0e3813add93209b88f3a97ea10f4f0db664ce7f6865e5f3e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM_Calibrated/model.joblib",
+    "bytes": 61156,
+    "sha256": "081effdecde9abab2aeb034e971fbc06597f979e05245a71766a6006df2a4da8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4585,
+    "sha256": "3c70916c8edd8229f713299446d8e64d7b3abc78fa9401b2ae2d3d8629df557d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14489,
+    "sha256": "c6374d874b20650cb23d2dd00076128599b004e06df00c4647b40de51a9797d0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3685,
+    "sha256": "2f848749c8e9a7509da6389f597edfaf16201ac3930a606c70f325355d0848bf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/svm_inner_search.csv",
+    "bytes": 3065,
+    "sha256": "27d423497436d92b3740a70ea02472f96921e4a6c093024c1adaffcf85bc353f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "b96f4e9032060eaf6b5073523d589ca9d79725b1a5f39a61aaa6a4cf6872c5ec"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/XGBoost/metrics_by_split.csv",
+    "bytes": 521,
+    "sha256": "56705d6bf9f14a13abc320e9081e7a2bfdca665f4b5b8ef10ec2cbdb341f8681"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/XGBoost/model.joblib",
+    "bytes": 89510,
+    "sha256": "1ba01f30cd83d869954adf59ce00284040feca119b3117b6de28aa5afe845b18"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/XGBoost/test_predictions.csv",
+    "bytes": 4672,
+    "sha256": "8e6a567770a6e9780178ce8a04697c7adc2ceace7cbf450c28918aae1e33d224"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/XGBoost/train_predictions.csv",
+    "bytes": 14756,
+    "sha256": "a09fc89ff904a747cd623c8e98958eaac97fecf29b86172d8e13be0ac04fea12"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_1/XGBoost/validation_predictions.csv",
+    "bytes": 3737,
+    "sha256": "17673d3f85ac66b690d7c96dfa942690756685abf23135c785beebe2d2c9e1ad"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "4f9ad6f0acb9e81bbae7f649e51930f7edf0adb02bc9dbc892d32294297716d7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 586,
+    "sha256": "571980ffc80d22990d465e1b7b8d8b2cf27f7495610ebd48d96eb92bebb72836"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "661167a927bf0929b3d9c6654f1556fe2656f99f8b7c1f0cede7d757be189567"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Logistic_Regression/test_predictions.csv",
+    "bytes": 4611,
+    "sha256": "8484f49dc4ad22675adf0c4474608f35fd052f1fa36d352582ad412fcc879562"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Logistic_Regression/train_predictions.csv",
+    "bytes": 14369,
+    "sha256": "b5f8abbba1bad311af3cccab1267fa0370c851395a35af4f79bf8ab430ee6ac9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3647,
+    "sha256": "d22b38efda667c3a877c9917856eb0eb547100b37953ca6f65ffbe0d9cd7cb69"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "3cfecd955c0e6a64362d5c078f39f0d2edf862244466ac68d1d1d605c6849463"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/completed.json",
+    "bytes": 145,
+    "sha256": "591f236dc04ead35e4454c6e20bdd276ba0c65f14de36a83bc3259a54db894ee"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/metrics_by_split.csv",
+    "bytes": 570,
+    "sha256": "0bb23f6ca1f083e95afdb09154b69af7efaea20647ab47097d02ee893846a333"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "134193d0b0cac5552a023cab02256e1eb6a7c1444b0205467bc7563380d8257a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/test_predictions.csv",
+    "bytes": 4637,
+    "sha256": "6a4e02374f4afa0d4dbbcb412d2053157fdeca81ee787f0fe337a6748f2062fe"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/train_predictions.csv",
+    "bytes": 14585,
+    "sha256": "6eaa204c75f7828397acadfcfc338071f1f26af2086039ba78e543262ba7c255"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/training.csv",
+    "bytes": 1824,
+    "sha256": "320c09b8e05b56dfcf277551f00e78a9fed0a2918ef7198481dce2f59bf88647"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/training_curves.png",
+    "bytes": 86663,
+    "sha256": "5f95167605f5ff7b861d2e61c67284ac086e13f4acf28aa87c195d55de3223f7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/LSTM/validation_predictions.csv",
+    "bytes": 3679,
+    "sha256": "ab4e480d295baa6560062c31c77242718c438b7d95678734f6a7c5af5dd36023"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "21d476f6cf63f0ef2dea855284f2ddd568898eafdd41fad2badddd9730dfee52"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/MLP/metrics_by_split.csv",
+    "bytes": 514,
+    "sha256": "590ac779a56fe90341b533710a81e488abda8035d3ee885f1f0a453a2051f535"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/MLP/model.joblib",
+    "bytes": 64948,
+    "sha256": "5fa4ff7867950c1e6e603916597842352a0c8787f108dc97a8274ff98b1e9ecc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/MLP/test_predictions.csv",
+    "bytes": 4487,
+    "sha256": "91cfeaaeda6ac0a8a62d7f95da81649404de4470950255b74517a51bbc8e78b1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/MLP/train_predictions.csv",
+    "bytes": 13973,
+    "sha256": "aeb994fccaf29b82253f4d28077a82997e2547757b3d54e8a3d772b9c5a5fb65"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/MLP/validation_predictions.csv",
+    "bytes": 3482,
+    "sha256": "6427cbf26a0bd7aee936f3e07d2c33682f48811388578af5e32e992cefa3c4d8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "320f78153f00722cfabf0e56fbf527c96a811985de25fa799c44203e8e886c88"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Random_Forest/metrics_by_split.csv",
+    "bytes": 480,
+    "sha256": "ee96ff8ae05849cc6216a6bccd192256598fcd40341638ab0370eb3e91b980dc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Random_Forest/model.joblib",
+    "bytes": 260489,
+    "sha256": "da71c1082784960392aea4a63ed32432c6e7199117e56c0bbbe1adc2bb5a7740"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Random_Forest/test_predictions.csv",
+    "bytes": 2830,
+    "sha256": "e1d0d09045770965e58df881a4765f1d4d53f15b9d5a300ff2d0cc8196b119a9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Random_Forest/train_predictions.csv",
+    "bytes": 8850,
+    "sha256": "5611e3487ad2c8f9ca982ed713415304d30bb99917b6798f63178a1c3aea788f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/Random_Forest/validation_predictions.csv",
+    "bytes": 2243,
+    "sha256": "6ada615daef8df8969ab28b999bd6e8723c11360890dbb907856834ee6a43cc9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "53f790f43bea79d49cc8e8eb360f35b82d2699cf121e8ef6d89abf2cff3287a1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "61dbd1a268cda09e90a5a6ce42e2cbfa36ddf665ecdf5316534ff17fe97a593c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "1bc9f5d6aeca7e742825c2c1cf46748792b529ca1bc915809205a59798b8c594"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM/metrics_by_split.csv",
+    "bytes": 558,
+    "sha256": "53fbb3fb4d1dca4d3b95c7f313f0f4de3ac3e18d080ca9fef320de3b689a9371"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM/model.joblib",
+    "bytes": 14557,
+    "sha256": "48bd56b08390c7c70102b6190286fd9784b4560a8adfa310d904479fcba117b3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM/test_predictions.csv",
+    "bytes": 4646,
+    "sha256": "45489826bd4baa9c964fbe692803563bf3baa50fac4138155bef491c551c8fc5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM/train_predictions.csv",
+    "bytes": 14624,
+    "sha256": "ad5dd8cceafdbe02103ec781860e1e752320887d3eba4b45724b58ea0d07b015"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM/validation_predictions.csv",
+    "bytes": 3693,
+    "sha256": "826619ac72e8ecb191982055e8c3fd8870e292f496646db51399d6c2f88f2e54"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "1bc9f5d6aeca7e742825c2c1cf46748792b529ca1bc915809205a59798b8c594"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 542,
+    "sha256": "1ea4ddefbf1e307d2f4c75f27b471e21f18771edf154a38e9eee85a9c2878292"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM_Calibrated/model.joblib",
+    "bytes": 35140,
+    "sha256": "77c66ada4b1741a8245c5fb6856a3b9b6d3a3865a80dde90f5f54c3cd4c80179"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4620,
+    "sha256": "9d952b1b79d951e166b4c02a9aa71d16c9b22faffc62101c15febbfbf87c446c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14545,
+    "sha256": "f8ed50c83364bf904f2f7e9227dd1ccfce6c05b54a9751a2f19110b15ee49645"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3668,
+    "sha256": "901606df748b99b9fcedabdd811762c8874a8e68387438e7faf796be5cc24f40"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/svm_inner_search.csv",
+    "bytes": 3053,
+    "sha256": "191bb0d1dd3a5004922eadcce9f462714498c4da311f234518d27b8392a75f5a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "c81f975d9048f8995a4a9d0a4c1524c5bdbb80e92bf83162214ea184c0e9ce63"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/XGBoost/metrics_by_split.csv",
+    "bytes": 499,
+    "sha256": "6026abf801337bc2bd8cf27d60301f9395bcd291c1906ec1496d03fd358691dd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/XGBoost/model.joblib",
+    "bytes": 87468,
+    "sha256": "dcdd46456e25b9a201ad3ed2c2dbfe64fdd395beb7da9a29f5efca114dacc792"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/XGBoost/test_predictions.csv",
+    "bytes": 4694,
+    "sha256": "c3654aacef0808efa70a3e3e8b0372e546b259f1ee989f118c5bd90178951757"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/XGBoost/train_predictions.csv",
+    "bytes": 14794,
+    "sha256": "639c6f2e299fd9b54ef8d3bf3795cb55be0b3b83a8d521ae6f2cee7524372ef9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_2/XGBoost/validation_predictions.csv",
+    "bytes": 3732,
+    "sha256": "ae1bda84d867a2233176fdb71051fff19a5a49ad0cfbfdfd1b38ca1c00780892"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "52525674420f2fa421334cb1b872bdf577b535cbbc82114a0cc7c1ea81ee7114"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 558,
+    "sha256": "d25561150438bb08aaf3a1e6befa5c588182663bdd3cba773e3ea6c5e9d16d85"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "823a4de22eea7389b861ef41eaf7777de4646918ea9fcd99a52f2120b4d2fee5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Logistic_Regression/test_predictions.csv",
+    "bytes": 4485,
+    "sha256": "07e1cb5e3e80d44fe8893f6f9789e867723f14b172484011190cf422567eff32"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Logistic_Regression/train_predictions.csv",
+    "bytes": 14433,
+    "sha256": "6198ac89d4f2b935f2ea2c307a1ef7c8c78068908b14f472b5158b7e5c59778c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3650,
+    "sha256": "78ae14f8d00a4510527d292ab6f923698a262a7b885f26108267eae76093dd2c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "0b962bbb793cb0ef80b9d347b1acb20c3788cc6dd7c5158af857e7f98f9b92bd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "25894da6a61ba3401fa906ffa0e21b6af61a3536caa924912d59aca8a02da1bd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/metrics_by_split.csv",
+    "bytes": 591,
+    "sha256": "60a9a73f4f2692376e11d57835a84cafffe6562ad786b4c0f553da8042219b77"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "7b87dbe87f8188a2683f6ac5732a6d31d4e776a074ddda2a2e47ff0114e17c34"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/test_predictions.csv",
+    "bytes": 4603,
+    "sha256": "cc4ca445fd3bc73be80bc88b06de8fcea9e8f93ce624cd2e409127ece97dc688"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/train_predictions.csv",
+    "bytes": 14663,
+    "sha256": "968c73f42118f654a5aa1b13052c463309f20e2a80e764bc4535f358d31eee29"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/training.csv",
+    "bytes": 1620,
+    "sha256": "0054344d80f985182af70818387c9931c450c67eae6b85acd0106b6f1bbfeaf4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/training_curves.png",
+    "bytes": 86370,
+    "sha256": "59c2ba50ccfb5525b1944d3c4dcef26d98e3f7bce6958ad2ef07b1ab83693d63"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/LSTM/validation_predictions.csv",
+    "bytes": 3683,
+    "sha256": "70d3ceb260d88218abbbe953bfa02181fa5bceb27a4f304157f993ef6fc32da1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "3347ff32651e247499bb2fa5c859c38c8e02af4deb523b689ff3fe145d6fa00c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/MLP/metrics_by_split.csv",
+    "bytes": 410,
+    "sha256": "0086184bd59288794d034f070213f0345ed27dbcc66fcab69b4f2f163e20b98c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/MLP/model.joblib",
+    "bytes": 63972,
+    "sha256": "ba0587adeb2bfff3eaf1c84f09dee9c655ebb4423c6610f269408a020f459354"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/MLP/test_predictions.csv",
+    "bytes": 4471,
+    "sha256": "29d9321579221a9d9c939d0107eff567785d756bea0a6fa2f9113bdb4d253521"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/MLP/train_predictions.csv",
+    "bytes": 14146,
+    "sha256": "f7186cc2b0cdd95657df1f1c913ce856d13a24b5c59f0938cfcb5f6d8ce3255b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/MLP/validation_predictions.csv",
+    "bytes": 3556,
+    "sha256": "478b03d41a46b10658f8ce8dc7d605cf236a6826c161634f45cdbc8edad2b56f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "f2d478989fd5faf22ffebc572035ddf6f2233049601c73680a3d89341564dbeb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Random_Forest/metrics_by_split.csv",
+    "bytes": 495,
+    "sha256": "9b8491ae835035ca40162d5143f7ab1de6ae775d541895da45dc5f1a06c73e9b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Random_Forest/model.joblib",
+    "bytes": 272969,
+    "sha256": "68117f1afb8956ea73a7301335487d5caed6fd77d613d4d035d8d74701b27e09"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Random_Forest/test_predictions.csv",
+    "bytes": 2816,
+    "sha256": "aaf6f844612e6051235e7d71397d9c5c02a95ed6688156f7cb45f6300bc36387"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Random_Forest/train_predictions.csv",
+    "bytes": 8891,
+    "sha256": "5f8f13eeebc74ab9c369bdfc836b58245ffd70e4a9d77847f4c22e3f01dd2ed4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/Random_Forest/validation_predictions.csv",
+    "bytes": 2263,
+    "sha256": "6ad1a4e9fb96988cf1241cf049258692e66fe19abb307c99ca30c638deb2f5ef"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "bcc04fb011ecd79cb88bb9fcc34ec2ad3e8b90e39463a18e1e4c50a3046d3ae0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "d5e61421696eb9d93de238da0cd205ec6f06e7b107bd0f05419a72059fb3a5af"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "87b0b16a1235ceb5292fca3806e0d820248e85bae7f19916263bf04d9a71939d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM/metrics_by_split.csv",
+    "bytes": 529,
+    "sha256": "a1972924920b8e3f3f203396adb20114c023ff54a6f13f460d94845f24d014b0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM/model.joblib",
+    "bytes": 15341,
+    "sha256": "250071a3a2c0b9e16d4d0f5485cebaa40f6c5c5adb34c3fe91f44229c19d4734"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM/test_predictions.csv",
+    "bytes": 4621,
+    "sha256": "f968e4552dbabcf440eb1d4fa0ada9e99137d7c627fe8cd3bd1875c9773519dd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM/train_predictions.csv",
+    "bytes": 14710,
+    "sha256": "5dcf555f7309c2750089b0efbcbc421bd534d29f3f9892ad2916b1637e261b04"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM/validation_predictions.csv",
+    "bytes": 3697,
+    "sha256": "8725ed4f88bf55dcd068596dd4df5ee2b28a1421262594ee6567dde32185225a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "87b0b16a1235ceb5292fca3806e0d820248e85bae7f19916263bf04d9a71939d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 454,
+    "sha256": "907a1b3fa81bff24221ac93d21a46fabbdd3c54b1bf5d8be840bf736121539e9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM_Calibrated/model.joblib",
+    "bytes": 35140,
+    "sha256": "95aa90109df1c3f0f7350c38acdcf4bc7e512fbf7e946ab5634e09ae25bef47c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4580,
+    "sha256": "e4c0fd58b37f61b3749f03c6e4dd2ffac6c472047dcb541fb04ba10c340d6efd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14566,
+    "sha256": "f1367221508213b69f58ffc73fdebb81ae59a14873f3c85198afdbf168dbf9cd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3658,
+    "sha256": "c69f6932ea0bf6f36acf359d163746a8806f2231d46d811cf9572e0ab89df71e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/svm_inner_search.csv",
+    "bytes": 3056,
+    "sha256": "e1a2a6e36c4791b1c46f43221ec3b31d1c1fa4ce94f450231b37367d21106ace"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "0a8d1aabba88777d87da212f716109906ebf15934552b726818279328e53ffbf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/XGBoost/metrics_by_split.csv",
+    "bytes": 516,
+    "sha256": "a5ede1e209019bd2d93f2fd0cd2067f8d0705bac6557bb489d7670dcbf4ac331"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/XGBoost/model.joblib",
+    "bytes": 87946,
+    "sha256": "80ee948b63dab687dd46c4257fd15bced45337cf10baff805c01f13f151688a0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/XGBoost/test_predictions.csv",
+    "bytes": 4635,
+    "sha256": "1b73b196ff0fba551033d0a91a952640f3b73d09aa06e445152dda80ed7d7901"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/XGBoost/train_predictions.csv",
+    "bytes": 14807,
+    "sha256": "9885342a38bfae854b46dca2597947f3883e4af25113cbd8c64ab21585b1aa48"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_3/XGBoost/validation_predictions.csv",
+    "bytes": 3716,
+    "sha256": "f2fa045404f03decd5e43cb958c014d215d6e37c07d3c5f3420566d530ee1994"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "79517b56c9043f217768ba9afb8bc2787d1c5973858cc82aa4de5cec0b9d2fee"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 557,
+    "sha256": "ca03846ee1702fd58018bc2c627820b8e3174248805b2f289dd76da034911fe9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "47863f8ea0902c20fe4ccd1bbd91222ee3cbdc7dd3ab6641b324cbca489d0e3f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Logistic_Regression/test_predictions.csv",
+    "bytes": 4548,
+    "sha256": "d14be46513ac917ed1b70d6a5051f97c2a5e9892d9ba001473579d6ebfe4afb7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Logistic_Regression/train_predictions.csv",
+    "bytes": 14246,
+    "sha256": "e118e47df4cebe0d2d951adc73f70629377172faeba4a0a2836015b5ae7d7ddf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3701,
+    "sha256": "8f0b51670d7502b713121163e965a4f0af5096e5b234efd09cea3648a366be08"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "ce07be407f525f32f55e5297d2d3808dd16f6f5940ed3fcd53e658d2fb6326fe"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "d1a0f705274ce405df580fe2a731970331939a6b47404a487f6d40ec0d7ff4bd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/metrics_by_split.csv",
+    "bytes": 573,
+    "sha256": "1087708b3b6878870131afebfc6c0b48cb8a967afd360c45719001a221c79797"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "7aa00ee2340a89dd864bf92a159bc5d968df412304ce080f9d05abf95d503d6b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/test_predictions.csv",
+    "bytes": 4607,
+    "sha256": "5b4dde0af03e3cc8ddb079e284997dc62b9858153a3f3be1d8ce28561098b993"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/train_predictions.csv",
+    "bytes": 14658,
+    "sha256": "66ebfe57b7fb88b31b71e66cce5ddb252e656ace313a225823320c8f3e915a0f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/training.csv",
+    "bytes": 2139,
+    "sha256": "3fd0e67c664a70af34fa3dce8400c6aae53d701d3fd94daca88fb522e808ad4c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/training_curves.png",
+    "bytes": 92595,
+    "sha256": "e5667974a77a73d71e4c3a8854cd92f5a108a5a6a0312546c2e9d42d213ac8c7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/LSTM/validation_predictions.csv",
+    "bytes": 3731,
+    "sha256": "5b3c43181c76b4c5778d319243a11983a76398ab626aa1d90054db95f5756f10"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "234a5280dc4251bc87db5f1a4544b9b86d4edc70156e85daa1980cf898316567"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/MLP/metrics_by_split.csv",
+    "bytes": 514,
+    "sha256": "44a981ea8056c59b17000ec4627fcbffe8a5ce34939b2f5846b4bb483e609b16"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/MLP/model.joblib",
+    "bytes": 63972,
+    "sha256": "361773aa46856943962ee269ed3a04b3661df4f8aa44f4e0ec60e2d6468da76f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/MLP/test_predictions.csv",
+    "bytes": 4430,
+    "sha256": "fd7a92304cb9b97cbd6dc1d47a4940c337876eba4ba54f178491be09447480f7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/MLP/train_predictions.csv",
+    "bytes": 14223,
+    "sha256": "6ba5fb66b845fea1009a94eada9a83ed9787ea98168b3582a127c5eea3834b67"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/MLP/validation_predictions.csv",
+    "bytes": 3683,
+    "sha256": "605f5ad5389abfaa76d644bffa4bda38fc05502ebebadaac60b039759cd9ffe7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "755d9d46a5cef998a1b7a9fd148ba40182a540f60232354ef8cd427f90ea4dbd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Random_Forest/metrics_by_split.csv",
+    "bytes": 526,
+    "sha256": "8742e8bb7f81dee4d615c0713bbc25d124a1d2d99f3f2a389b7e12f1ccc63456"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Random_Forest/model.joblib",
+    "bytes": 265609,
+    "sha256": "97042c6ad62da3e25f5d81c9691830d2e73a979a8ba5df5c2d61306b27df594f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Random_Forest/test_predictions.csv",
+    "bytes": 2804,
+    "sha256": "28200457aaf3c06fa325b4fcb22ef45333ca07f8b506175ef387dc68d4342a24"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Random_Forest/train_predictions.csv",
+    "bytes": 8869,
+    "sha256": "4b8320ee0b96e901c53f4b479cee215060ba08bcd737f05771b941cae773f925"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/Random_Forest/validation_predictions.csv",
+    "bytes": 2288,
+    "sha256": "ff996505c743d5029800dfd374a1e6a619d472a95ac50cb50c6e94fd791fcf51"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "2e8d38da0677fd3dee3e2144c23792bab5f9063cb95b5c70cae78f1fd1b344d1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "4bf95f5a0625495f647676bd7e7a07aa77b7bd8f98835a3d2d81a05a2d6441f4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "d0e238e3e10216d65b2bb87e923982859aa8310e37c9d670b4eb18713d3a4a3c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM/metrics_by_split.csv",
+    "bytes": 527,
+    "sha256": "73f1e056c794f55aa1ae500667f875a05c337efb840c742bf478428cc672977b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM/model.joblib",
+    "bytes": 15597,
+    "sha256": "52aa78e64be99890be11c089fe8e619cea5a18dd359e04607993561426feee15"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM/test_predictions.csv",
+    "bytes": 4610,
+    "sha256": "c9a9857f6a0ed8bcde19bbe45acb4f03493b5e97d26b8b8dd446f7efc2c35eac"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM/train_predictions.csv",
+    "bytes": 14686,
+    "sha256": "83a95cfe8953e7f6018ea53fd2d9ca5344755ffc8cdd0d3f8984cdcadb664384"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM/validation_predictions.csv",
+    "bytes": 3735,
+    "sha256": "8a2cf0101922c407301a80e2e7a29fce5f5cbb462c4d1ce85ec76aa867723669"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "d0e238e3e10216d65b2bb87e923982859aa8310e37c9d670b4eb18713d3a4a3c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 528,
+    "sha256": "be057e02ea329252b26e5079294a5ce88c48118687de046bac00901feeac3e8c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM_Calibrated/model.joblib",
+    "bytes": 37236,
+    "sha256": "6a907c57268b317313a5309672495bd22b2e61261fdb8c1eea132f1d2722066e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4564,
+    "sha256": "e59898159afe6c1a85a9e500f8fa804f472564dcb26bd2cb63a34e3c19c27c8b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14560,
+    "sha256": "3536a47989342d67dcfe53df627ec87c633e395fb5168defa08f9bba7ccaf058"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3705,
+    "sha256": "7391e435fa2fb9b63c779ae5a6fbac55fb868ae3ae6c9261e25d1d0e819dc7bd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/svm_inner_search.csv",
+    "bytes": 3052,
+    "sha256": "0dd013a6a0ce99d13b18cfd88073803b5b875df23362e9affb93d42c0a58b95b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "b977c3dcead71c5a2dd16afb9326f91f3a1fe7a21b0ec0a99a75b4027ee5ac01"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/XGBoost/metrics_by_split.csv",
+    "bytes": 513,
+    "sha256": "d5a248fa3f2eb50f6264ad81a2efe98040c9f2c70213b2dec71b21bc3780d3c6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/XGBoost/model.joblib",
+    "bytes": 88356,
+    "sha256": "3963a415c83ccc0dc5019c691997eaae9ecbf53cba2fdc8f3ba4f5efbbcd701c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/XGBoost/test_predictions.csv",
+    "bytes": 4625,
+    "sha256": "57a791c4e5c9f5e08d476e0f12eb789c91336b238ec9395a042c4fd47d95f760"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/XGBoost/train_predictions.csv",
+    "bytes": 14787,
+    "sha256": "bde60231c5975dde6e900f8f8030979973599445bc853ceb33b9bf5367614b9b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_4/XGBoost/validation_predictions.csv",
+    "bytes": 3752,
+    "sha256": "52ccf095439201b4adaa338003b22da49e64aa3246e4758b7dfb8edcea096c65"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "3890d1cbff01fadd871d451405e9dc50fd81b82264e4b963b111757072c66612"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 555,
+    "sha256": "915387dacb40846cbfd663d78d6460261de61c338a340adfc5b4749efcdd0c78"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "5ea730da2684ff51cb89bea64ad151ea2dcc86784845645ca04bbcf02188bdd8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Logistic_Regression/test_predictions.csv",
+    "bytes": 4446,
+    "sha256": "411ccbfaff193310692598d272631743248c311b594955b5681c76bcf08218c6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Logistic_Regression/train_predictions.csv",
+    "bytes": 14381,
+    "sha256": "ee9baa4ebad3f6a0b49468eb0f9799b9015c6cd675163cb57bfad2b7c31bb5a7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3714,
+    "sha256": "da9286f6fde00c558b01d2dff5a6ad3019a6c15d8679f620aa655b378b6b7647"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "a24a0fe3e3d61660e27bab46d184f4a59f34367a32984d8feb972fd44d9419dc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/completed.json",
+    "bytes": 145,
+    "sha256": "cf3a31fe70b7d60521820c1e98c3d66979964a7fbba8ad0d4207f3b03a23a298"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/metrics_by_split.csv",
+    "bytes": 528,
+    "sha256": "ff86f9a4a4c875361926ba26a1dbdeb66c013f486f301e58a9e943f7b61d1a67"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "01d922378367b78fbc60642733028a71ed8a67109b66d2621390063d25862179"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/test_predictions.csv",
+    "bytes": 4537,
+    "sha256": "87eac08402cb6852cbea7c8944513e6c537840b5eb43830bbd20f2b06d48f957"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/train_predictions.csv",
+    "bytes": 14530,
+    "sha256": "6e3e3edfaf6b0ce46eff1ee24e6890d416c2d44bbbd5691ba16961c11c1eadab"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/training.csv",
+    "bytes": 1377,
+    "sha256": "4d850b125b1bd7956ed554e0703df29eb76d2a4d8404d78191bb76300e6c1351"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/training_curves.png",
+    "bytes": 89025,
+    "sha256": "b6a18c843d1619c99cc016a66f3d9f4f6905799b0f16a7ee98f55fd89474f02d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/LSTM/validation_predictions.csv",
+    "bytes": 3727,
+    "sha256": "372aa60148cfa0899d5ab76ec42ac7b58acd0235a78d0bbd03a376c5f8170bfc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "d0021e49e0efebb3acfa39c0407076aa7a5788b7970e08698bdbbd9771749898"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/MLP/metrics_by_split.csv",
+    "bytes": 500,
+    "sha256": "f2e78ab1edcef7d82499e427b21254ec67e980da016410c99c019060dcc5d703"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/MLP/model.joblib",
+    "bytes": 64916,
+    "sha256": "553f5165425d4e357ed348aaea015e571b8ea27b7342ef13ffbecd2c10b53e87"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/MLP/test_predictions.csv",
+    "bytes": 4339,
+    "sha256": "e2665cc5083f1398ccf32b440bf4e9ece6fb1a50395ac95660a81db6edb7c229"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/MLP/train_predictions.csv",
+    "bytes": 14004,
+    "sha256": "2fecf9ae37eee3f9c5ff9039112d7a6e348473f0b5bd86bb0cb10fbe651860af"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/MLP/validation_predictions.csv",
+    "bytes": 3628,
+    "sha256": "666fe67f6de8ac387401bfd7c6ec08a1b6c8f3ae748053825a19db54797c2159"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "fe2e2d5011bc0dbf30a21e347db7f2b4e45f2ab468879fa58ee5a292d5a7180b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Random_Forest/metrics_by_split.csv",
+    "bytes": 514,
+    "sha256": "9c4d67bb420b9f1b70c716a856832715cbc1a994eb1e7047736ca298b20ea2ec"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Random_Forest/model.joblib",
+    "bytes": 290889,
+    "sha256": "2b09b3a264305da91e352cbd67924a1fb6ce12ec046219ccb3a89a16de3d32ab"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Random_Forest/test_predictions.csv",
+    "bytes": 2796,
+    "sha256": "cb4513baa48f90e49b7f2f3fbaecdd74d89ff6a7436ddc7cdc5c4320f37a9276"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Random_Forest/train_predictions.csv",
+    "bytes": 8864,
+    "sha256": "0144a9cc1a24a816932b25ae7a9affe6c85091ffbc419d3bdd19d44097c99123"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/Random_Forest/validation_predictions.csv",
+    "bytes": 2309,
+    "sha256": "35d836d96423638da9991b60da40f58281be032af001f67f5f8f46be8a4ab823"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "0de51dbf5008f1e3bcb157945e66ce2171a695f8c8d8b4cc56070669542667ab"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/split_manifest.csv",
+    "bytes": 9694,
+    "sha256": "f1142444f26a8af575065e83071bbdd07f0f7d442af0694a1d785fb1f7c1315d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "caf5ce7d4c2c515babb6f9fb604c3dae5eef93f8b19dc6e270d0ef28499c084f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM/metrics_by_split.csv",
+    "bytes": 559,
+    "sha256": "b1a25f24615c91be45700bbae4fd6945ca3660327a584d6185936c0647c4c518"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM/model.joblib",
+    "bytes": 15069,
+    "sha256": "29afa6efa5004e10b3f2609259b74428d09f1109efab708fe0bb2ec774ea420c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM/test_predictions.csv",
+    "bytes": 4569,
+    "sha256": "41c5be7f4d824e44d442ee1ada70d8a4820793b1f6525eadf29edaf05e9be57f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM/train_predictions.csv",
+    "bytes": 14601,
+    "sha256": "242a20ca6aefd4307692263260813dbadb97caae2be9027221b214ec23e3e485"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM/validation_predictions.csv",
+    "bytes": 3747,
+    "sha256": "ce6cfa8e38dbe6e3a7c55a7283a8328e78b048760d0cfd598dbd270567e663a8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "caf5ce7d4c2c515babb6f9fb604c3dae5eef93f8b19dc6e270d0ef28499c084f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 556,
+    "sha256": "eec2ad917f6cec5508690afd76a61e50d32305bcf926090fc24b225e6b18f4a9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM_Calibrated/model.joblib",
+    "bytes": 36180,
+    "sha256": "cdd2078e0570ce23f7308e263d553355a181055ebd394cafc7738117f3235f7e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4545,
+    "sha256": "ea86d5a1a702e25cc8059c0f3d9ebeebc45e3b21ac9ceb4e213804f79e2dde90"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14501,
+    "sha256": "2bc80dd79ee428d89bf70e0b1ba034b85a6e046e6c392b5ee0c17c4a46c5ad47"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3725,
+    "sha256": "c35b279e550dd2fd2f97d9ca26783a047e2de7f11b2f2bbc121cc9f0e74cb083"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/svm_inner_search.csv",
+    "bytes": 3047,
+    "sha256": "f1dce26967d7e5832e480deec0a3361ef407c518e6b40427f02581bca914ca65"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "e7f09ecfe69336303d9615f04eee4500848e3e9de5e1891acf04549fb208e32e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/XGBoost/metrics_by_split.csv",
+    "bytes": 512,
+    "sha256": "7c4ff704fda04d23fdbadbdd1418c3875a7220fe58ab50412aecec80c2dc6888"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/XGBoost/model.joblib",
+    "bytes": 89443,
+    "sha256": "bb27a73e1e569d8aeaf48ac959354a6606b03e11226a6d39e2d3c60f5f7f4cc9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/XGBoost/test_predictions.csv",
+    "bytes": 4622,
+    "sha256": "68dc951d55fa91875df5be279a68c65de9c5a78f7eafe5c822d49b96ab833942"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/XGBoost/train_predictions.csv",
+    "bytes": 14783,
+    "sha256": "991efdcd6178e668e03112d330ced6245cf9a96da2168a2386d27ffbff5b0387"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_1/fold_5/XGBoost/validation_predictions.csv",
+    "bytes": 3781,
+    "sha256": "8c0b7604c5a155baa4ef148f2f0042f2c41bab7df7125b4df1b2703a9c13545a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "e99c2857dd6304bd15db17062d7cc7820329b023e0433ce0583c66540655ee36"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 615,
+    "sha256": "65aa28c988271acdb32611a41216ce967a077a1c3ec6753cb6a3632bea77982b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "f476694a81046318c9e5afb8959c4d8bb909af06a667a25eb72e5b0684453ce7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Logistic_Regression/test_predictions.csv",
+    "bytes": 4498,
+    "sha256": "e419e1baabb2fb584e407f0f711e0e9ffe76656f0e0f323e3f0c6bcbe79cd4e7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Logistic_Regression/train_predictions.csv",
+    "bytes": 14413,
+    "sha256": "b57293e263919209cece99e5b50c63125022ef42a7712e7afffda04f46b1479d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3657,
+    "sha256": "50730b6f81733c26ddfc19f2769582326ca1ac773a55b3ad6863e8e50e282555"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "288d4f57ffb070e87a9cce4b0d3c1670d701ed72d77e039c9d4246273e90319e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "a3c4ba594203d04f4eec0b4df82bc8207731208f16f908cb02d434154c39e04a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/metrics_by_split.csv",
+    "bytes": 614,
+    "sha256": "a527aa3990c2609e7091740d8453f94ff7ecf05c42b15f3090f0a1b7980eb099"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "6f85377e06a29d39311c6f1ce11a95918901be33b7eae7f63fa84ed48e96362f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/test_predictions.csv",
+    "bytes": 4603,
+    "sha256": "fa7311e3036fa240934217f65d12627cad15f51e93f31a579d9035dd0326ec0b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/train_predictions.csv",
+    "bytes": 14650,
+    "sha256": "a4431658fe85cf3140db4264678e4a32bb3ece665143234d0d92d7a0b9395b80"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/training.csv",
+    "bytes": 1510,
+    "sha256": "5b8749c2f31e812af997f9846b9aee31317fbbfb99fbe63cd1ad12c8ea88d74b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/training_curves.png",
+    "bytes": 88623,
+    "sha256": "8b92476d574aa676b1f7b25bf5aed87af7e28e5162c4746232ae7ea04168ac65"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/LSTM/validation_predictions.csv",
+    "bytes": 3707,
+    "sha256": "236a0136db052d5fa13c481992c72cfa277966a167714f7ae851d9a3864da2db"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "fd28bdf8e445cda636869ca878b9af325af6cc2dc58851114506062b9f02b5dc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/MLP/metrics_by_split.csv",
+    "bytes": 573,
+    "sha256": "032d6db263ffea11cb6b65b8cd991d0a297f90975beeb68a38ae21cdbf6b510f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/MLP/model.joblib",
+    "bytes": 64596,
+    "sha256": "89935a65d685eab43da432cad50e6b0b5ec1cf82628f17641e3c52a53e81bf13"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/MLP/test_predictions.csv",
+    "bytes": 4372,
+    "sha256": "f149b48fd721eeaa385b63fdc1837955c1a4971077a3535fe48d189eedd4c8e1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/MLP/train_predictions.csv",
+    "bytes": 14259,
+    "sha256": "26cc753d8a2a0fb293a415782e638c018d94150277909bb6647767998b1b3eed"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/MLP/validation_predictions.csv",
+    "bytes": 3593,
+    "sha256": "8b453d9953efe7f14ce462f0603f47157ca93c9bde6de4eafb21f859fa0b41b6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "3ffbce669a43d10bdf523c566dc531cfd02173d3946d97ad5dfdbafca80d9480"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Random_Forest/metrics_by_split.csv",
+    "bytes": 527,
+    "sha256": "0a93962d7caf5731af7fe3dee4576c7e157652adc7b87375841f3c936c8c95b4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Random_Forest/model.joblib",
+    "bytes": 277289,
+    "sha256": "b46b99bee1468492176226ad5580dd4ea9013dffe0f23beeaf834585eeded338"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Random_Forest/test_predictions.csv",
+    "bytes": 2792,
+    "sha256": "251734628c114b3fea8e189a5c779554e8ba69710414cf674f577d4a930a8bd9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Random_Forest/train_predictions.csv",
+    "bytes": 8880,
+    "sha256": "f7aada5fafdccfdec425d41261fed28621eb7f8ce5e80c76ff76647e2aba7f2a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/Random_Forest/validation_predictions.csv",
+    "bytes": 2276,
+    "sha256": "a21814bb0bce9ef4e833b4d42d68c027882dc2e7bba97bd94dfd1980264f93bf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "8a395e2b6dd3970b0a8980df1810deeeca0f3b308c8154b221991760fa43e21c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "182f40229a78082e9c3afa7840a75fcd740fa2b454c78c11fb08b753012c674a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM/completed.json",
+    "bytes": 102,
+    "sha256": "0fc45dd4ab8626e6e8c7ee6d94e1d56c7694039acb297d93d11a9af1e4117f80"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM/metrics_by_split.csv",
+    "bytes": 558,
+    "sha256": "a7c01df2385707c83f13487625a24a91f639f5acf5bf3f6d9c0f3964880807a1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM/model.joblib",
+    "bytes": 25469,
+    "sha256": "063d0d3faadeac0541f1cfc4d33108beaf7dc4afc29abb1c1c6a2da3dc7bf0c2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM/test_predictions.csv",
+    "bytes": 4620,
+    "sha256": "9eb84b903b76ed9aef13b7bef8b67d769d9e8dd7a5d992b3c2a85d6544a71348"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM/train_predictions.csv",
+    "bytes": 14679,
+    "sha256": "56ffd4ce756292c9c236a686f9cd604a5ce6f820d28e805ba8c759fd94272058"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM/validation_predictions.csv",
+    "bytes": 3722,
+    "sha256": "46d474f4699f41690c7ebc29400cf7334aee28770553ad43b966a28794ab9da2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM_Calibrated/completed.json",
+    "bytes": 102,
+    "sha256": "0fc45dd4ab8626e6e8c7ee6d94e1d56c7694039acb297d93d11a9af1e4117f80"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 525,
+    "sha256": "0c4fafac931f5087543139e181a16145aa4f90958ecceb262a2ae04390bcc128"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM_Calibrated/model.joblib",
+    "bytes": 60100,
+    "sha256": "cef1d41794731e994f3aac88a0d8c6eae58087235123c42cf861272cffc3669e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4581,
+    "sha256": "284163425c342ecc5a15bf0d1b917e0bc034ed4da4eacb4f20323c2074bc1240"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14560,
+    "sha256": "1f03c0709afb7fc9f0ca17240bc8d5cb6eea566dbe8498a3edb40146d66ff9b9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3696,
+    "sha256": "f52d1dd69e7647a76e90e53a8a30d36e6355ec89bf5bcc10438a2de7b2eb3693"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/svm_inner_search.csv",
+    "bytes": 3055,
+    "sha256": "1047bffbf70c06aa955c7b39e039c9ee3dbb3c5b13274ca233fa24f6f38e7d94"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "631ec3646476030a13a46ef79125fbc00d685b04137630ecfca6e80ceac06065"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/XGBoost/metrics_by_split.csv",
+    "bytes": 515,
+    "sha256": "7462efac067462f7522bf2e99dab21d2c4d4d0aa8f67b5b2dac773d94cca5456"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/XGBoost/model.joblib",
+    "bytes": 88488,
+    "sha256": "802b872b90e62bc531842e74290b2c2ceda19be25089340976fb53b937149f08"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/XGBoost/test_predictions.csv",
+    "bytes": 4658,
+    "sha256": "302a5c16c983ae4d37cddf85052980e118e2384612edf347a3a749499c02050b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/XGBoost/train_predictions.csv",
+    "bytes": 14833,
+    "sha256": "2539a39c37820ab765174e068ee35369c5e94d2cd9ea3b6414f7a4feba400529"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_1/XGBoost/validation_predictions.csv",
+    "bytes": 3752,
+    "sha256": "661cbe68870019f1f3ba1a97e712d3e650d3db6bf345d24ff32ce799129efd33"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "2e189afab86d318c4b5860b71109de144d0e53681ae08af3f294831f06decdf2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 586,
+    "sha256": "4b89efc6b10fadebf3d22126f623ee7e572caeb76c6847d2ed285d19521df8c7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "e3e8ff565cdde2f8a5ac6c59913d101f1889a9a00d344d35a4753cc321facb32"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Logistic_Regression/test_predictions.csv",
+    "bytes": 4508,
+    "sha256": "272a96b208213c1a2419dfdd521c6d87de5374397b620fe7d58bf1733133bb5a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Logistic_Regression/train_predictions.csv",
+    "bytes": 14438,
+    "sha256": "81867bf34820c705eb95fc843ca6264a8e2bc91f8ab69d9cb7f20a20bc3e6456"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3684,
+    "sha256": "f28c38e018b7a1788435df01585ce39d8794bd77000d58d20c61b3f75bf012ba"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "26c8c992f3cb537c7ab4ddfd695186a5e652ab45078ea8fdfa962c687a968d09"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "4d79caf061a74f55edb1e2642408a5b152b16b19fd163c3029fa2bb43ae8568f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/metrics_by_split.csv",
+    "bytes": 573,
+    "sha256": "17eb611612b75539b9c91adf5bd828483cfcd3f0481d128b5955533c9286b87a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "0168d735cc1e1ee16aabdcdfd5fd2746084c3541b66d86ad25bf355a050015a5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/test_predictions.csv",
+    "bytes": 4536,
+    "sha256": "f7d2a5a7a8aae3f0339af4d37d0fde114533fb9044f67286dd9545676b4b9828"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/train_predictions.csv",
+    "bytes": 14469,
+    "sha256": "6323a49d6a6687d1973907d3366a3b76ac6e03a9de6f22766be88e4829033eea"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/training.csv",
+    "bytes": 1198,
+    "sha256": "9c843f0700ffa2e4b11d370fd84183a2fb5aa8839c24914c2b8b594f64b4bd4b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/training_curves.png",
+    "bytes": 86955,
+    "sha256": "a634f10d9eed78bc08051dd28492b64b41c26d3c255727ce15dc03e9d344e7af"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/LSTM/validation_predictions.csv",
+    "bytes": 3668,
+    "sha256": "a081d55af47b0f3ba8857396fe2f84b3d53d124811a4f9941ec319d1522aa6ed"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "511ec5a385d1d9a9eeac7359fd193114990162951cc5c3ba9fd0cb0c4cbc31f5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/MLP/metrics_by_split.csv",
+    "bytes": 570,
+    "sha256": "54af01f3fda1231f347f013a04e4b804c2ff75e6375f3583f490cf9ad8d32b5a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/MLP/model.joblib",
+    "bytes": 63460,
+    "sha256": "10f21461e059e72829178a369e1eccc9d75bd925acecdd27cfae2e0e0e788439"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/MLP/test_predictions.csv",
+    "bytes": 4472,
+    "sha256": "8e8ecd8152d1d81dddc94dd28a3ce03c78bb7317d41116053542b5cc5ed53ddc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/MLP/train_predictions.csv",
+    "bytes": 14263,
+    "sha256": "d8ec7859bac28f0986d1dff4bd518038febac75f995dd731b2236b7996ff4dff"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/MLP/validation_predictions.csv",
+    "bytes": 3667,
+    "sha256": "8b14b90f668164643e196bc3cef70e055b0607114ec9552e10f24b83c447117a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "ff31aabf73cb734e24a5b796c49f8c2d920c9e63a652cd0f440a4bba2036ba6d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Random_Forest/metrics_by_split.csv",
+    "bytes": 529,
+    "sha256": "f0fcbb26f3f00c6118addf4c62098be436ed1c61cc32ac64a01c1be1452296af"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Random_Forest/model.joblib",
+    "bytes": 243049,
+    "sha256": "424ae792cfbc7415d072de04de0fa721f7bfa6e3c1ea5808efe1f2e3b929a152"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Random_Forest/test_predictions.csv",
+    "bytes": 2819,
+    "sha256": "7f66dfc1f8cd86a121ac685ee05da3edc4e999520cabbfb7fdf31ecb3ee2a810"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Random_Forest/train_predictions.csv",
+    "bytes": 8868,
+    "sha256": "f70c0a1b7e1c49f1d814e5173348c80cf9594511cd98def15c06bc081eb42adb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/Random_Forest/validation_predictions.csv",
+    "bytes": 2280,
+    "sha256": "cfa58016c842979fd6e92f90d080e0f5104456595c76269db95fe896c0e8f72c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "9a96c35e7d46ff0eead504507347fe28e2cb78ead68f7f6e4c5cc7cbe4a32f3d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "502c6d94158055a70a102de741ee7c35dc49ec621cffee27fd176b71973b3048"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "a17db1e57cff4f51910671ab02ee4358acb7b91f6342e4b869c34cb9b354ae12"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM/metrics_by_split.csv",
+    "bytes": 577,
+    "sha256": "d8a5deb293b5f605df63c5be9e4febd99b532f858c1eba7bb625927c9a7342ca"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM/model.joblib",
+    "bytes": 14557,
+    "sha256": "5f682891d9e466d0fbaeb77f799b6e5f6f6f7be55522313216fd1d62682896f3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM/test_predictions.csv",
+    "bytes": 4601,
+    "sha256": "e4cc989913976371b020d88db274ec482f88b1591495b59304317d7c7835ccd9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM/train_predictions.csv",
+    "bytes": 14702,
+    "sha256": "621c2f6c251d994341821e3077bada5998ad43fd5ea6cd0ff3dc5b5001841511"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM/validation_predictions.csv",
+    "bytes": 3722,
+    "sha256": "b7af375625d7a971ececbccf356cb8c1fd352b3c2906a755fdb852ebd9bdf5c3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "a17db1e57cff4f51910671ab02ee4358acb7b91f6342e4b869c34cb9b354ae12"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 576,
+    "sha256": "1de495e9d34c45f8901e9b9a08143d20539c5cb150dff22ba11278bcf4bc4606"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM_Calibrated/model.joblib",
+    "bytes": 33604,
+    "sha256": "2df30c313e7187c0ad2536c73fef677eff3a147759c23518479602d908dda295"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4561,
+    "sha256": "64b9386f5a95ae3f441b929ff94e546a8d89fb86af2503c1a907494111680cd6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14578,
+    "sha256": "bc9c9dfcc4fb026ba90fb219f51d8db5e1bc26c75ac59d2418f2f2ed12ae556b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3692,
+    "sha256": "87b81ce110aabffd4570c4b31e17d3c0e5ac5c010221bbbd9f4ec40425c14b64"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/svm_inner_search.csv",
+    "bytes": 3065,
+    "sha256": "0b4eba9fbd5f5cc73fe3909f6112538a5738e0a38af183b825999c306be8c00e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "e1b6a3af4eb135f93f0b21780479fb1d7ae5d31380daefc8d67da3dddc27158c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/XGBoost/metrics_by_split.csv",
+    "bytes": 525,
+    "sha256": "f26fb19cd11b2b6a711127d5fab2be7e0c130c65773a2b570a1af16db71d8e02"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/XGBoost/model.joblib",
+    "bytes": 85426,
+    "sha256": "bd7a76285522d7cb9c539918ed9de6b967af43df0bd790541952e2243b6123f9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/XGBoost/test_predictions.csv",
+    "bytes": 4629,
+    "sha256": "fc26e34261a1ef466a8aa5afcc2c7daa0c4c90a4c7c2851cbe84a51fc8c3bf0a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/XGBoost/train_predictions.csv",
+    "bytes": 14779,
+    "sha256": "8f3e4ad94ddb626110c3ccb37be0f092eb7955ed2690b5ef89a7c5b6f741b7ee"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_2/XGBoost/validation_predictions.csv",
+    "bytes": 3730,
+    "sha256": "4fb199a34fe207abee402f99fb99adf74e958289ba33ba4bd0fca300c312a74a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "1ddaf720be85acaf601a293adf79e7d0deddc66727f1d51ea3ecafeb03b28d3b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 494,
+    "sha256": "8d13547e65b0741231cf0a44f17e62f8e6ed972f94b7b48461174c15bd5532d2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "3f9ba816bb4301bfceae28d12ffcbaf82a5b7e1d978069720e24f7f9eb13ea1b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Logistic_Regression/test_predictions.csv",
+    "bytes": 4604,
+    "sha256": "d2177be1ed758a9d691abf81fbdb64fa6a4ad3fd699eaa3777a73b2da1b31f76"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Logistic_Regression/train_predictions.csv",
+    "bytes": 14346,
+    "sha256": "b579e6fce263646fff96fbfc988cb585cb795a0e83a5b94481245a1764c186f0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3625,
+    "sha256": "8fd5a4a3eb258912971c1ee728746b83efa59b3b80a1eec76ac99ab2a03a7e9c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "644b2a4a9a0626d09dcdda7a45273f781b23f47367e4522c297fee4898c4d9a8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "5d9499d345decb72a9c5839bef25557aad35b6d01a5f101dc54976028a49d19d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/metrics_by_split.csv",
+    "bytes": 603,
+    "sha256": "78759891094e6c1bdbcc645245520045ccc07a2a2604de0f7154351300a0eefe"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/model.keras",
+    "bytes": 424082,
+    "sha256": "bd3d124d0a9e343263ee580ecac98281cad0ad131802fc53dda067137b1708eb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/test_predictions.csv",
+    "bytes": 4669,
+    "sha256": "c308eae09e097f0c59f7ace0b0b0cc44d819aae7907770370226451eb8dfed31"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/train_predictions.csv",
+    "bytes": 14664,
+    "sha256": "6b9e457300fa7332405a510eec1ec971838b97de14fd7b7004889cec4888b937"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/training.csv",
+    "bytes": 3934,
+    "sha256": "88e42079d00f265767cef17f2263f75aa59c5e6acb6a6eea470efc9f386e25ff"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/training_curves.png",
+    "bytes": 90428,
+    "sha256": "e8ef6c368a59e52a974d55aaada7d51b94d0d3c43d3665857dc8fad8b077e824"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/LSTM/validation_predictions.csv",
+    "bytes": 3668,
+    "sha256": "3e0a44a572b70161e20ab4857039254a68e01dfef229c9b5f21cd3302e174361"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "d3a71014844883734445865b72afe369d7d1bdf25f43ac66b8b8ca1cc1a6be2f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/MLP/metrics_by_split.csv",
+    "bytes": 530,
+    "sha256": "8b68f8c7521f7aedee10219e5a292f673a178bbc7b96ab526573da142d99947e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/MLP/model.joblib",
+    "bytes": 64516,
+    "sha256": "6b271bd6325ec4a337fab53b6cb9fedfd012f879635219956d2dc35b3691ead1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/MLP/test_predictions.csv",
+    "bytes": 4562,
+    "sha256": "7c1e0f33d7eea0550f82e4a4c7c90510a6a72aec9757ff7e78868e15100fcaa4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/MLP/train_predictions.csv",
+    "bytes": 13881,
+    "sha256": "3756c79bb7299047ad676143b23bdbc25eba9b68e21317bb9c27098937901984"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/MLP/validation_predictions.csv",
+    "bytes": 3501,
+    "sha256": "48e9624d121f064d8b4d81b62d7ec0e60d745c3f3e3de838ed4e07215f094a54"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "48517d0287749422367204336cd31d86ec93b1df8cd778dd98a505b584aeceb0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Random_Forest/metrics_by_split.csv",
+    "bytes": 496,
+    "sha256": "9cd88bb306c309fe969b45b301f77d9a707549d535db792dffcfcb18cf002e85"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Random_Forest/model.joblib",
+    "bytes": 270889,
+    "sha256": "f73dc9abe5a4e03e071351e994daf2f029de7e8e35e435bcb95a427f3dde05f1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Random_Forest/test_predictions.csv",
+    "bytes": 2865,
+    "sha256": "ae77a8d01ac7f03d7639b1c7cde4f6acf2fad558e77899dca8bb9ea0d5866e1a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Random_Forest/train_predictions.csv",
+    "bytes": 8849,
+    "sha256": "0b6d1a046c56e3aec9cfd0add70af72dacb105ed5fd3f962ecc0206c71fe33ae"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/Random_Forest/validation_predictions.csv",
+    "bytes": 2248,
+    "sha256": "840221878ebf2fba41e9f0ef5b9e66dd002e3d41e40eab08c0f1e8b1edcf0456"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "103f0e9ddb2abafa24bd7cd4ad7e105737b8fad94dff5d4c773ae5cbfd134967"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "00dd542bb095c0b261c34c922a26cd9b87ae1eff79aacf9b060a791044f24c1a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "b22e12c4c4b0d620a08940bec4785d130570772dc4ba0377b67715995b2e46de"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM/metrics_by_split.csv",
+    "bytes": 510,
+    "sha256": "5ac5a443c97e5718b5002aceb6f8efd34b002827018e69f1d451f1cbd1e38aba"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM/model.joblib",
+    "bytes": 15597,
+    "sha256": "25deba3380bd845a48640c9cec60e3bbde53ca8c3c3edf4a997f01b6dcd824ef"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM/test_predictions.csv",
+    "bytes": 4643,
+    "sha256": "a615be07bff7af27f2c55e8246ef9ba6a12f4be1d660d8b7599f203ca60ace4c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM/train_predictions.csv",
+    "bytes": 14642,
+    "sha256": "fcb12daf267a446bdaffbb6a7315d8051342084681c895bba6c6a8d0c30ac8f4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM/validation_predictions.csv",
+    "bytes": 3679,
+    "sha256": "8f0d46e884a6a7523c2a2c4f4ce77f2259bfbd74a604dea5969abe23f3145a3d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "b22e12c4c4b0d620a08940bec4785d130570772dc4ba0377b67715995b2e46de"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 555,
+    "sha256": "6124a07aaea66a9dc8e0e2320cbbbcb5f1badf0a5354bf6ac3d201dbe8804fc4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM_Calibrated/model.joblib",
+    "bytes": 37748,
+    "sha256": "fa145ed84d1e4c0ac2c1b06ebe05dd9f32ded072a32dd83cf3b849d25c51d66c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4616,
+    "sha256": "c74f23167a8dc96df81911525569e629cbd711d9e089ad8002f661d4e31792c8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14507,
+    "sha256": "a51daa200827cfc85cefc7f7051b52e88d401e246567971105013746aa455480"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3649,
+    "sha256": "da2a97ccc12ab7f1c08642ecf836070ddbdeda8e0857fc6685d0225fd658288d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/svm_inner_search.csv",
+    "bytes": 3056,
+    "sha256": "9cd8c85fb8d852d8b7f083138497f506233a83659fbc2a7dd9874b983df44705"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "a3b91c35241b46972c4cf854df4e7734f72e9083c1bce3eba785ca050fd860d5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/XGBoost/metrics_by_split.csv",
+    "bytes": 526,
+    "sha256": "f7c61806986a53a4443e503984f688eb5122d9aff38dbb4062904d610e46930a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/XGBoost/model.joblib",
+    "bytes": 88625,
+    "sha256": "df393f5519c83e1931c455b8a572a483ab5582b7f695bcdbdec3b4756748a3a7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/XGBoost/test_predictions.csv",
+    "bytes": 4683,
+    "sha256": "6a74c58baab9d3f385bef15736158845c1e6b7cee223a1c6913b96c06ec26169"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/XGBoost/train_predictions.csv",
+    "bytes": 14778,
+    "sha256": "1342a647db97ae63e7804de5ba64bddbfb070f5073e32a8b4cacb537f4a13111"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_3/XGBoost/validation_predictions.csv",
+    "bytes": 3684,
+    "sha256": "22e446e1c4ad92483a82916584a14e27ffb6da939cb6270573ec47774db2fe6c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "c6e5adf29ebe6f504d5c1529ede651884e0611278a881e89a66420c1a25d8d8b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 439,
+    "sha256": "674a18232646fc409ae5f6dabe452c25ee62a438353356ad76f65899c83bf378"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "bf619c054438f305962352060e40dc17933d7b402247a9ece9da5b33c4faf97e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Logistic_Regression/test_predictions.csv",
+    "bytes": 4525,
+    "sha256": "f7ee5576efb6747c8c5b87ab01fbc1c35e80612cdb9a18e83f397232275c1700"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Logistic_Regression/train_predictions.csv",
+    "bytes": 14420,
+    "sha256": "ec0f731e9647e05ba1762919b25bc4ed0c3885d5d7885220136e95f5d9456977"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3592,
+    "sha256": "33876c50052b1cb0a2aee65a9a9dafd61a8ed4ad00009d02acda37b74d6b6811"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "ed9b843e3efdda4d8500bffa55bd99e497c3422618754b37a8489e6f6eca84fa"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/completed.json",
+    "bytes": 144,
+    "sha256": "5f50a7fd5e832ba885a164ede30a602cf8b2f89c07b0432acc61da76e8c92672"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/metrics_by_split.csv",
+    "bytes": 590,
+    "sha256": "88c92b4058f6d07deabc1c5b90151ca541a501732b745c21a907acbcba8e03d7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "beb3cc7cc105cbb14c28a2d7e55367301aaa548198122047e866c029a72b2fd2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/test_predictions.csv",
+    "bytes": 4625,
+    "sha256": "a82aca7da3455c0c195864d43aa79e29ad72b8f8d4ebd10457b03387aa6e884d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/train_predictions.csv",
+    "bytes": 14597,
+    "sha256": "cfdcb4997b26ebaa5897a4e25833582bb5d4f85f6c9313df853d1d71619e4ecb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/training.csv",
+    "bytes": 1810,
+    "sha256": "7bea9d01647130da861da90015d74dac0dad51f6b68019834191156ba5f4ccdf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/training_curves.png",
+    "bytes": 87197,
+    "sha256": "e3dbb13752754c4be1c99633da502753610a8c5a42527f616ec09f4747b5ed8e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/LSTM/validation_predictions.csv",
+    "bytes": 3646,
+    "sha256": "269e0ea2985739e3739ca0d570053c7a207e192d0cc0d3a59a5eb6370227fa74"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "dd2ea81a0e0f4f2ef29e3035bfe91a25a3a5c5e5a64314081d181d91fbf2b170"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/MLP/metrics_by_split.csv",
+    "bytes": 543,
+    "sha256": "5e118dffb0321295c737c3817e62bfe7c7cdc9813d0ca14f4bdaa5a925ee5f35"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/MLP/model.joblib",
+    "bytes": 66228,
+    "sha256": "0e407eeacd25fdd67f479cbe05a587b6e85ae3e14225e7e5f0d88e6e2b5b4f43"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/MLP/test_predictions.csv",
+    "bytes": 4474,
+    "sha256": "4181fcb8b1e3fdaeac1d5f4618904f3ae02d1fe338e71d246ca4ea885e2b0f2f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/MLP/train_predictions.csv",
+    "bytes": 14053,
+    "sha256": "92f33a4010f81570aecae11cec108d7d62a251b224e74558d6d6b90875f775ab"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/MLP/validation_predictions.csv",
+    "bytes": 3574,
+    "sha256": "16832e4097ff5b6edb2eb13db5b0e56b583c8c36368379f5ae8091c38d521a8e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "26f3245cb9fc6e26ac95590a26773c9fc1d1cd7a427febde69532233bb2584ea"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Random_Forest/metrics_by_split.csv",
+    "bytes": 526,
+    "sha256": "7646668f48a016530951ee7dd6d6c6b12e0924259e9516f3bbb872afb527f58d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Random_Forest/model.joblib",
+    "bytes": 296489,
+    "sha256": "8a1c743f8fb8b60d242088c83169b3d2a15d209f364c0fab73de2a3da1806e56"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Random_Forest/test_predictions.csv",
+    "bytes": 2856,
+    "sha256": "f0a36f94d14f8ad20e23cc2ff352f6db2b606ad77c39a45b10759e311c468c92"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Random_Forest/train_predictions.csv",
+    "bytes": 8905,
+    "sha256": "d46f0fef7bbb074265a4609d795bdb47014b066f9199a598681213d66f75e4bb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/Random_Forest/validation_predictions.csv",
+    "bytes": 2233,
+    "sha256": "bd9e41ba477a3fabf5419f77fb960a27869628e3f53188dee91694b2d8fe6c3d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "6aac00f484f7757623afe1483f235ea7d553e7064ea32d19bae955acbd155e06"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "5127e312cf18e8bba0d5298393b112111adee8bdf0a57fb531ee77b61cb4dfbe"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM/completed.json",
+    "bytes": 102,
+    "sha256": "8e19d5551143a2ab4cbe8f2992155c873c042267f8628caf56874cf3b2bfe59a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM/metrics_by_split.csv",
+    "bytes": 515,
+    "sha256": "9f83f8f5b66302d95abea2886207b5f1a1418a5e2c3cd5e8c71543eadcdcec1a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM/model.joblib",
+    "bytes": 24429,
+    "sha256": "75d07159d8603252cbd63f79188877c12f99d87a5859ee8d7c68a41b31088270"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM/test_predictions.csv",
+    "bytes": 4624,
+    "sha256": "6d674c9c89836d6d7fe3a9f950f9d2af0f4b599c650843fb1c8d39a2fdd36df6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM/train_predictions.csv",
+    "bytes": 14604,
+    "sha256": "0be5b6866cf49cd3622245c5710e5e594f149b64f34ae99e814b97f1bf59f0f0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM/validation_predictions.csv",
+    "bytes": 3635,
+    "sha256": "d02ba72fe4c589b91472ff0bc561d2b019ca1c33477a3a0bf5a05310d78928f1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM_Calibrated/completed.json",
+    "bytes": 102,
+    "sha256": "8e19d5551143a2ab4cbe8f2992155c873c042267f8628caf56874cf3b2bfe59a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 511,
+    "sha256": "6ec12cbeb8969cc6f494af0900efdd97094ccf6e2c443191c43482cee42b55c2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM_Calibrated/model.joblib",
+    "bytes": 56196,
+    "sha256": "f81f071a1b3bb730b5c85e724e1c8566779b3197c8b57f234f011d4188a79e4f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4588,
+    "sha256": "6982c0a4a260d14c013acfda88d82c0284e298fe8d8dc756d70e81e520c6f431"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14522,
+    "sha256": "8690e525c77a16a3229d7f3cf2f6f9ef9ed4c08ed72696af8cb9a7563eca6fe4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3621,
+    "sha256": "fdf089f896e244a4417e6a6e14c57782390ade612dec406f91f7cb66c705bf15"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/svm_inner_search.csv",
+    "bytes": 3047,
+    "sha256": "7612a8c67706d6bc8bf8145e4d3258cfe4bd9259ab9670aaabd641ce39302b8b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "2b8f7d7dc2b772996c3339a09700e765e6dcb6e5c302759b7adaf639148b9061"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/XGBoost/metrics_by_split.csv",
+    "bytes": 529,
+    "sha256": "f7c8fe5c227ea2a2c07c75d30e59dacb93848b00562c5d6d470ce122f9223ad3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/XGBoost/model.joblib",
+    "bytes": 89240,
+    "sha256": "e58c1d31101bc90232e5812d7eec0b10fb2d90a84cf50dccf0aa2d747e943e18"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/XGBoost/test_predictions.csv",
+    "bytes": 4677,
+    "sha256": "744ec89888db897a470399b8c209551080db082a2354581a12d45170b382301f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/XGBoost/train_predictions.csv",
+    "bytes": 14800,
+    "sha256": "49c304e744ff94d22f1eb393a47d9da7f9629d00dcb2bbede8363c55654df93d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_4/XGBoost/validation_predictions.csv",
+    "bytes": 3678,
+    "sha256": "31e7c16e593aeedafdbaf38f1614957321e85811e6c17df804e6207816a314fa"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "2d63c8c8ad1a0d6df13fd647529922dd2e1c100cde6d275881e55bf395bdbf40"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 588,
+    "sha256": "df8886518a426ee7d6769fed10c04e40ffcbaf70681a888162394f720cdfdc04"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "4ab3a72b7dce3b0b7654569ba40ba948795df727751d1055a2741217f7cffeea"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Logistic_Regression/test_predictions.csv",
+    "bytes": 4479,
+    "sha256": "1ea03dea60c0207ca486a1c7265b16414968bc235b15ba8f63284593936ea522"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Logistic_Regression/train_predictions.csv",
+    "bytes": 14435,
+    "sha256": "efe215f5afa3560b286111bc267c85e6bf655753edc5f20497637bee8b747614"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3629,
+    "sha256": "67da86f39a2e2f9e3805c048e179dbd040d768b03bc5c653112701f0a447ff45"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "f9e780678592ea9f29accbb73f280e4590b82869fe29831580c2fe26b937a310"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "5bbe3cec82367c9b473a36100373e92a32bf818363372fb6bec68d643f272d42"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/metrics_by_split.csv",
+    "bytes": 584,
+    "sha256": "2619fea6a7cc182662eb6490c331a67145526f28d51939323f81f411cd33d242"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "a152fd18e5df1e38030af7348d09c3a68104857bf6764aba29f70e4ef3d3fd1f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/test_predictions.csv",
+    "bytes": 4513,
+    "sha256": "7d6bd109be7668bc98a4d54c0d5bb4e9059a862ca0d44256e8c160622b2af075"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/train_predictions.csv",
+    "bytes": 14524,
+    "sha256": "cb0caa54569209611b4ecce82d61fc1e3ab742d1163545e4633e3c25ee2daa21"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/training.csv",
+    "bytes": 1592,
+    "sha256": "1a599226480305a56447a81cbd1f366ccb827e1160055fa9d3a099fdfbf80b8d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/training_curves.png",
+    "bytes": 87939,
+    "sha256": "6f8d416eba4ebd8db1bccf2167df4eff332591fb58b3ed16428fcea143c33a05"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/LSTM/validation_predictions.csv",
+    "bytes": 3703,
+    "sha256": "0ad55e7694715413f21625eb961f131ecda242bcf8ddcfc2f3e4d5c772e265c2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "078516fd339aff219f38e872916168489dc780f765cf2bc0276eef1e761b0c17"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/MLP/metrics_by_split.csv",
+    "bytes": 557,
+    "sha256": "d5298663435a942582864010b8254dca6d9cc2ded981acef9e03ba07ed88a212"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/MLP/model.joblib",
+    "bytes": 64900,
+    "sha256": "5f1233730d884ab3877490e4c9bfab158bf10d8ece30567eebef052e27e523ec"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/MLP/test_predictions.csv",
+    "bytes": 4333,
+    "sha256": "ecfb2f6a3d3f806ed4e30f0f65bb408a8ed5687b099f3f5159b7f022adee66ef"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/MLP/train_predictions.csv",
+    "bytes": 14152,
+    "sha256": "3c02a84f3b57d65cac6b958286c67c541460c0c98298544803083a050fe96a0f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/MLP/validation_predictions.csv",
+    "bytes": 3586,
+    "sha256": "b47ec822463ea4ee1facd7082976af73cfc6252081b0fb3c22e44e4338e0c188"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "fa45c10ef346ce16e1e9b5c303cf5e9ff3542d154f9429366a8d9a0a58b0667b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Random_Forest/metrics_by_split.csv",
+    "bytes": 529,
+    "sha256": "f89fa6e4bebc2c4a73b4f9878eb3cfbed5ff4b3dfd5fa105f2b209a48a63b090"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Random_Forest/model.joblib",
+    "bytes": 296009,
+    "sha256": "91b27f2a8cfbaa02992d9c83b1b750285f3c725180210d2deab7de7ec6790ec9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Random_Forest/test_predictions.csv",
+    "bytes": 2772,
+    "sha256": "b925e3a0e1da6c4a9fe980bf1ef80de3b73c1fdeda54cceff0a17d7a656f0690"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Random_Forest/train_predictions.csv",
+    "bytes": 8913,
+    "sha256": "dfa063b8f21f6df4058ea762eb8b4b41be449f68f34b2a8e9c2598ed02960564"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/Random_Forest/validation_predictions.csv",
+    "bytes": 2291,
+    "sha256": "871516863fa989da49b3ce74ac9a85e3a1c85a1192b82f3bf0b33feee2ab273a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "f9ab425267db88f8b9710d52016286bbb70d483f1583ffb026c2b9a854eaf466"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/split_manifest.csv",
+    "bytes": 9694,
+    "sha256": "7f38ea8ae6adae191336b8eae90788f1546d9ade0d42479c4aaffd77c0cbcd8b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "3c0e89d5a7644d812643c9f86dd81b13574dfbe030eea738aea49b8e6643cd0a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM/metrics_by_split.csv",
+    "bytes": 498,
+    "sha256": "29118c860a6d119ddde6b9ba4afdbfa951f66b1ae407744961daec19044cfc4c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM/model.joblib",
+    "bytes": 16381,
+    "sha256": "e622b2131aa19e858c57d9d78883338a0c233137097c1e8334b778eaf9fd5df3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM/test_predictions.csv",
+    "bytes": 4568,
+    "sha256": "4504780e8c6e2f599033094c6b7d01a8ce17d966fe7e5e17a2e79cf0f8011d69"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM/train_predictions.csv",
+    "bytes": 14692,
+    "sha256": "84965411e1b888e8141ea2973f2bfeedf327094a99415a17405d9f066f3641c7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM/validation_predictions.csv",
+    "bytes": 3742,
+    "sha256": "198d5261698417abe7e69a8d29e9d9cf12d4cf5a68f13185c564fdb49ab03186"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "3c0e89d5a7644d812643c9f86dd81b13574dfbe030eea738aea49b8e6643cd0a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 526,
+    "sha256": "1beb9c759b20f769ede674532420160565390afda1c517a5cb54995a5480b332"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM_Calibrated/model.joblib",
+    "bytes": 39044,
+    "sha256": "ff96146e54d839a16e49376c0453b4b203944fb2036c29207222e86ee940f3b7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4534,
+    "sha256": "ab23c1a52d39de6772ce3a26efa00872c800c5d03083dc37f79825adab8de4d0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14583,
+    "sha256": "58aa4c03c5e8548e152ac39b321c02d78990732f1af4775cf240af6f7e65bccf"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3719,
+    "sha256": "19fe560537c15195abc24c421dcd458cc0525b881aab35da650931932fe693c7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/svm_inner_search.csv",
+    "bytes": 3046,
+    "sha256": "25c13d1ff83bf4a12e4b7f1ad90fdb0ff2f71845a9a87deba2a03a6fd51ac211"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "499d67c9cd5e64803e40d8df1e00fda65e66b471920248d16aad9cbccd7a6364"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/XGBoost/metrics_by_split.csv",
+    "bytes": 528,
+    "sha256": "fcb5f91c05b2d38a2c2be0bf6c422a2a273ab2045b88f4c506a23777b93f1729"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/XGBoost/model.joblib",
+    "bytes": 88900,
+    "sha256": "94af7204a1404b3f100a4953e5b80274c4e60fef78855ae21b7d2bc677226a20"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/XGBoost/test_predictions.csv",
+    "bytes": 4603,
+    "sha256": "a519ca3dcafaf2919ec33b40aed721017c7c2da7a23d3fdfba0bb71dfd244855"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/XGBoost/train_predictions.csv",
+    "bytes": 14823,
+    "sha256": "7515e04573b4dbf92b6279e34bc091fc066b82d66da9e3b3c5ad4b05ad9a0291"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_2/fold_5/XGBoost/validation_predictions.csv",
+    "bytes": 3770,
+    "sha256": "3d936a5cee20cc722e91cb4fdda287d9e0114137605a4848ff5c883c7abbd5e6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "70f659d250ccfd376756a483c5abc134e3dfbe55f280a14d6e89c5ea3ecea1c5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 554,
+    "sha256": "a50031aebf2bbdea05c150f301da4a65b1b00835cf1cf7a50217f42e5c0e3425"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "cd7fe7e84226e2521cdec6339934ea36b2dbd3fad55e28c8496b75a4036c17cb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Logistic_Regression/test_predictions.csv",
+    "bytes": 4536,
+    "sha256": "75d0b096c064df6ad5255fb00f27e467e125a084b6f60b5234bc5b88d80bc8f0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Logistic_Regression/train_predictions.csv",
+    "bytes": 14456,
+    "sha256": "c902428f46f7965435799e165430863b05b29b028adee314e1fb3abdb19ee625"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3631,
+    "sha256": "a772abd64c5f4ad3711fd2e51e80dfbed1969a8136e33828e0090020e842fadd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "c1d56304415111d2dfb76ef4c584da9f03404f2b588cbb958249ee854c08ba4f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "046bd3461832eb6bd0c090bb9ba8f2555ca369ec05e68e44af295149774fc79a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/metrics_by_split.csv",
+    "bytes": 615,
+    "sha256": "c844195b9b06c0e589ba4a45d92e6d922f2cdabb651fcc7a1aa106ee4e15766d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "0c7a7d383dbe510001276431ff1377459a5f1e610092cf22a1ee87308b692f6d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/test_predictions.csv",
+    "bytes": 4624,
+    "sha256": "682ffe73b1947d448ae2806d07121c3ccab474fa9a0628163c633e08731abdc1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/train_predictions.csv",
+    "bytes": 14642,
+    "sha256": "a1fa0efcc450b1137c250506d7083dbe8084f63cd15819b7a2cf2c0410b0a563"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/training.csv",
+    "bytes": 1195,
+    "sha256": "4c66ee13a4b62af8972d9d3a9b6140cc2e81802660274c3f8b579bb42c182d92"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/training_curves.png",
+    "bytes": 84252,
+    "sha256": "62c3b5b0a3c1aa37288292a627440523cca34a73697d5a1265e0521e1faff341"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/LSTM/validation_predictions.csv",
+    "bytes": 3665,
+    "sha256": "f633c62dc2b83c2d7cda962f79eea13a9a40c8fa309cfdbc5fa168ba6ebbb08e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "c0157a1a10ebcd9a52047643f7f1f4b36294b77900c6e201ea493a4bf2f2fcd2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/MLP/metrics_by_split.csv",
+    "bytes": 542,
+    "sha256": "9ebe7c94a2ffbfcff46d2eccc2fe5d7ea905516d4d47fdc28d55be3e5d7bc0cc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/MLP/model.joblib",
+    "bytes": 64596,
+    "sha256": "48fd227d8777f34d9ec4f67c628dba514cf65f0ea04761f5d932d34620d43814"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/MLP/test_predictions.csv",
+    "bytes": 4388,
+    "sha256": "a3244bb39182b324d8a6551fb8fc6b4952e679f628e6b32568dc5c08bd7abe17"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/MLP/train_predictions.csv",
+    "bytes": 14102,
+    "sha256": "491d77afc5df785ef0f81f999cdc14053de1ea2319ea8a59a495b93d6150a74f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/MLP/validation_predictions.csv",
+    "bytes": 3555,
+    "sha256": "0616df9e8194ff330b3ddba865dc8d05d446f11cf549494feae54c9296525a51"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "e107b01e9a34e865686245ecb097908a77de4db610a0b0c647b2474227642d40"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Random_Forest/metrics_by_split.csv",
+    "bytes": 497,
+    "sha256": "db64671836faa089b027f0d258f1d503b707b707399ddaf0c7fb93c245642e63"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Random_Forest/model.joblib",
+    "bytes": 264649,
+    "sha256": "ebac34ba4dd90a3397c134602543d190604cb1182dadd2384e1b0919c50d0f50"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Random_Forest/test_predictions.csv",
+    "bytes": 2827,
+    "sha256": "8c8e801ecc518d0576239e04da638f88c2c7772dd71129b893761526014a11a5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Random_Forest/train_predictions.csv",
+    "bytes": 8870,
+    "sha256": "435140fb4eb19ad38917955f6dddf790c5475350056cf6811e00f98c4a0a56e3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/Random_Forest/validation_predictions.csv",
+    "bytes": 2247,
+    "sha256": "6b0d7ea302cd910f123e3cfca2d135d5da4b776fc5c777a256caa533eee5512a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "f6654c90ae72a69bffdc27e2a6e09ae0af3b80d6e18481f3b0befe290ceb7555"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "0b7844d04721aff8c0164ff52af131dc99ed34ccaf640f7d77d8adbfab1fcbe6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "35efde5fcea2c3ef5c96ac141cc5e67b49641de35ebb91176650878286e34b64"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM/metrics_by_split.csv",
+    "bytes": 542,
+    "sha256": "a2b15025cfd356d237144403be7ca8619f93fb151dc9c4b5bd07426560d00e04"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM/model.joblib",
+    "bytes": 14557,
+    "sha256": "325ecc2c1e9b9cdd53a5d4ae25a9ccbc8f4cf9e229dc699c60bafb63a62873e7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM/test_predictions.csv",
+    "bytes": 4627,
+    "sha256": "70b45f7365c8fc9d36e4a22db9a036ac246e25ca61272b049296eabe9130f2b1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM/train_predictions.csv",
+    "bytes": 14691,
+    "sha256": "cc214179b84de96fddadb5396eff65bc36360d728c3a67837e0992adc98cc727"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM/validation_predictions.csv",
+    "bytes": 3638,
+    "sha256": "706440cbc20cd566ffee5751245ec8e74ffd844164875150d79ad023fea11afa"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "35efde5fcea2c3ef5c96ac141cc5e67b49641de35ebb91176650878286e34b64"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 520,
+    "sha256": "a7b555c51fba5d1282f485636c45d6c7185e163044a5034ee3a1c0b75be8cab6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM_Calibrated/model.joblib",
+    "bytes": 35412,
+    "sha256": "de7dea54667b221d554af9ea8122cb25a2a4f7c348e7c3cd5c2b65acb5a31f6b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4579,
+    "sha256": "ff01b6a4cc6e6d54ac8d998f45709d7714a00723b3768808aa3065f41820d76b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14561,
+    "sha256": "8001200a78955ed8389114e6f731f6f2dfd9294c0e411be1fc01b861931d2dc4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3633,
+    "sha256": "e03edda81a61acfa13317fcbfd974405787c3994d231c0932c89d08233466e35"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/svm_inner_search.csv",
+    "bytes": 3070,
+    "sha256": "c346310af3ef1d1e243f284a1a4e382fcef330eef4fb6e9079975f2213d96355"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "b61e36da6af63cc58b456ca8d6143719f8aba72cccddd6f293bb38409163c7a5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/XGBoost/metrics_by_split.csv",
+    "bytes": 501,
+    "sha256": "24774d4160738ce94e8edef379afeb89e024e9f46fba05cc01a1f95606c5b881"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/XGBoost/model.joblib",
+    "bytes": 87058,
+    "sha256": "fbad6859cc27a4d63c1fe664d18d084dbbed8093b33a1fb2c175908d16504585"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/XGBoost/test_predictions.csv",
+    "bytes": 4657,
+    "sha256": "d02afb9d1ede47876ef2b6a15f24512937dd824da2847561f72394c0c46d4121"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/XGBoost/train_predictions.csv",
+    "bytes": 14796,
+    "sha256": "289e2c9f49d28d3d9e7bd7af4e626681155d42cc835a416e4a1a498f06404b2f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_1/XGBoost/validation_predictions.csv",
+    "bytes": 3682,
+    "sha256": "8b8483c4571183023dbe781639743613d339b0c4ce9645320c9d26798611f80f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "45f6faf7d07645ed4fcb3efe64b15496c8c8b74d4243c153c89a20bb2a1e9a5e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 557,
+    "sha256": "079cb9356d00267816c65b7bcb711b1f0463f7b2c126aedbab5af96a2868a661"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "3a8fe89799b7c7512f9fb1722fb4422bdb7a22b8e9993cd96610488277cee265"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Logistic_Regression/test_predictions.csv",
+    "bytes": 4548,
+    "sha256": "ceb13ae2b23ca3cbe15fad0e8e3ae83796e00ee870f142bc23b47be1067c5f3e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Logistic_Regression/train_predictions.csv",
+    "bytes": 14337,
+    "sha256": "f1f0ffb328420893c03248eb262c0a2b4dd206165d9e6abb90827dfbf69c0e44"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3708,
+    "sha256": "477cea0dbcf6f0917864067f7acfee5506cf322dca8b36021b2c28dc21fd4722"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "5d57555f022c5ca500351d016754d6c901ad9ab8774ef5a28c689116b897a5a0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/completed.json",
+    "bytes": 147,
+    "sha256": "47337d36b3ef27fa3e56ab153a1a5a9df33c0514474ea8b47a8d17cd9337f519"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/metrics_by_split.csv",
+    "bytes": 584,
+    "sha256": "76b976e48fe587fa83cffe19b60197c178cd29baee69e06d5bde7356a33947b6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "876eedef3af8721d26360fb44a4e209199bab0b8b4b98c9a92c4c3704615d087"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/test_predictions.csv",
+    "bytes": 4578,
+    "sha256": "2cc03a8f3116044a1ae790a7ff660c8dda07f74c716250ea177a295c8bd04bcb"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/train_predictions.csv",
+    "bytes": 14546,
+    "sha256": "efd943f3a17be5d2fced255d4a63636c4c215508be890abf9ff71329aebc76b5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/training.csv",
+    "bytes": 1932,
+    "sha256": "371ce6e929b734c96bd6b4c561741642c73c49dddb5c2578d5089d9c4868843d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/training_curves.png",
+    "bytes": 98095,
+    "sha256": "a32177365b4ed7898e75233621652f76648bffd3ec3a697a735741e0484ee31a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/LSTM/validation_predictions.csv",
+    "bytes": 3683,
+    "sha256": "321ec5c0321abf684932d9e8811894c779e69383db98b62f9196f33fc8409683"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "57bda96889e2a20661807ea5c33db922c3372533269cc6eacc8b93df301d40c8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/MLP/metrics_by_split.csv",
+    "bytes": 514,
+    "sha256": "607e7a239c9d74956ff457811e2dfc0b94a304655594c53b429899380703ee15"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/MLP/model.joblib",
+    "bytes": 65668,
+    "sha256": "e16ecc0290fcd79f753be817d1dfd2530dbf82277a8e71b568e7873c5c48e0a7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/MLP/test_predictions.csv",
+    "bytes": 4412,
+    "sha256": "b2c268d7359bc3dd0191ceef9fa56cb9f7ea1b1544667327d5e6d7bf326dcd53"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/MLP/train_predictions.csv",
+    "bytes": 13837,
+    "sha256": "3b793918fb59802fd0f82ba89febb498249bff7b1edcea46111dc007aea78e7f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/MLP/validation_predictions.csv",
+    "bytes": 3617,
+    "sha256": "6fdbbb3540733d0f24a46a716c81f461a472e3223e8a914ff080a709f78b64ad"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "1528c464433afb62b1f309bfbbb31be11a79ce9057579e514d37f6ab5b732136"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Random_Forest/metrics_by_split.csv",
+    "bytes": 482,
+    "sha256": "05955db3bd04483b65c816aec83cc3cf8f3388e1df6bbc663a8dcaf4031d424a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Random_Forest/model.joblib",
+    "bytes": 301609,
+    "sha256": "553b7e2ae6418cd23624473991770819c2268a23d82a48cfec174c569b219f36"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Random_Forest/test_predictions.csv",
+    "bytes": 2820,
+    "sha256": "2320143a6dd5d86e06e9ac903c4a0b2994e3f8ce68ea31c247f9fabb80c959c9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Random_Forest/train_predictions.csv",
+    "bytes": 8887,
+    "sha256": "47cace4e3c8e6b2e5991db3a52a73d4309f516a9a537a1e6fc5b4f7fb0b8470b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/Random_Forest/validation_predictions.csv",
+    "bytes": 2270,
+    "sha256": "5aaf6c204067128061678bfb543e47c625980144ef26e9e5dc7466f75eeb692e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "a067fe02f51ebb7a994e55c289668832e9839b4d31fbd6fa964cf0b754acc70e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "cb1f42c81a9b8c4c1113cbca2b29c3cd6b02dab1b1b37c36853ce6a64f804514"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "f51b5bd4d0bc62b78740e4191ca46d6dc6ea67e77acb743c12886b670dd41788"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM/metrics_by_split.csv",
+    "bytes": 554,
+    "sha256": "bcfc24bcb849a0fdfbfc85632a8ae5ea4f6ce935da787770473b49e513ba1b1b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM/model.joblib",
+    "bytes": 16109,
+    "sha256": "0f49bd8ddd4ed5cbded37dadeb95e75d0fcce6cc6023a603305ea08bea61faa7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM/test_predictions.csv",
+    "bytes": 4609,
+    "sha256": "432e84a3803898fa0f5a96be56b2b9ccaad4fdea71676c4713722d2ae5985f4d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM/train_predictions.csv",
+    "bytes": 14620,
+    "sha256": "94c9d608f64201834cc8ea75b830076dcd2f398d200ba84a6aff24c4e87bbce0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM/validation_predictions.csv",
+    "bytes": 3706,
+    "sha256": "0d04f89365bd83f6cadaab221006c5790404266395fbc5803ef0d815dd1c315b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "f51b5bd4d0bc62b78740e4191ca46d6dc6ea67e77acb743c12886b670dd41788"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 516,
+    "sha256": "35fa7032274255a7f1e31e41909cfe9bad9fee5316ea5e6d02df2b154f32ccc4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM_Calibrated/model.joblib",
+    "bytes": 38260,
+    "sha256": "23b917ef86d01cf519d64a06299b33b64e7d4e1e28137c1b691438365e9a69d5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4578,
+    "sha256": "41128be35fed1c51afa999a433c165bfea7bfa78ecb97fe65ccd1d5b40536d35"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14502,
+    "sha256": "265e64985a03a2abc5604560549757fd9c30f76d44e0e24bb62653684620fb1e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3678,
+    "sha256": "f4296cf235765da19d3168690b7ece94b91aa910134b60bda98da5e0669c5824"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/svm_inner_search.csv",
+    "bytes": 3045,
+    "sha256": "e72e706ed7679fad3fcbb4b7f1adeec75b0aa0fb84cd46731453ade5cb95df32"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "d19a4cfb6354a5206ec881dfdd5e70ed95ccedfc05a41239feba6ab39eb9c76f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/XGBoost/metrics_by_split.csv",
+    "bytes": 469,
+    "sha256": "6f2d84fccb2b3daf92016b46e936d026fde18c32d9d2e258647ed271e706ac02"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/XGBoost/model.joblib",
+    "bytes": 89032,
+    "sha256": "65cda0211a9e9b832b3249e6da53e395a3da6effb09a8e491ce010843e9a386d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/XGBoost/test_predictions.csv",
+    "bytes": 4646,
+    "sha256": "b23a0ec027f97b2f2c60b9a2b656a4b395bd75f96a2540df540ceabd0f87792c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/XGBoost/train_predictions.csv",
+    "bytes": 14772,
+    "sha256": "a7870887de251b68bd0b7c96f4faf23069d022bba8fb52b15fba25d1bc206cb9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_2/XGBoost/validation_predictions.csv",
+    "bytes": 3733,
+    "sha256": "9d7c4d4af4cd66ba65972a84942950413351445d6a5856313505df0b760d8686"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "7349601e1e9e95f28876e028b24d32206e1d3a741496854a387ac186fd96e0da"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 580,
+    "sha256": "aca63a92c94d0a1c60034aa92fccf957c0ac05fd930d31fbb33f9319995e13fe"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "c9bad23e500d7145dafecedaabd901b0c625fde77721692828ae6eb7465f2d17"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Logistic_Regression/test_predictions.csv",
+    "bytes": 4511,
+    "sha256": "71541aad19316ed4baa7d4994ae1477f9389c0bc4d41e22973fad802f04a67c3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Logistic_Regression/train_predictions.csv",
+    "bytes": 14426,
+    "sha256": "fa3339ceebd9afcc4a1448bd1b30d8ee95b4fc810910bdaa92f3945721e21666"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3692,
+    "sha256": "653e456cbb3762db010ebc19d46d545bcbe579f657768a9bb5c47f2902441fb2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "57485378a7fb02dc324712d6b80fa1880da0e9e6c055547fc0bfc473bed241c9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "0026e4e34916dd30657889eb81706735683e474707624cb6de7a5a72073e063a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/metrics_by_split.csv",
+    "bytes": 616,
+    "sha256": "623a6b16ed35ea715ea223be6f40a4d3588c6a7769f0cd4d696d7ec3378ccddd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "cf459de8661c5793221fd045bfdfad0268e711ea0168ba9049ddc19e00a79fc8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/test_predictions.csv",
+    "bytes": 4593,
+    "sha256": "53929a0be049c0a9237d64d50ffd36d8972de47cf225667aa271110704f47121"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/train_predictions.csv",
+    "bytes": 14629,
+    "sha256": "6b087f50ac69d77504987a05e01ecb9f5fae882952770e3bae0f77077b0f9a7a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/training.csv",
+    "bytes": 1612,
+    "sha256": "5949283c387eec05c7f6917a55152d1290d06fbf5614bb484bf636aa8fddb5a2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/training_curves.png",
+    "bytes": 89184,
+    "sha256": "91ae67e1b358a885175ddcdbf2de61cd64a1aa62551092cf6e5c04658e874012"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/LSTM/validation_predictions.csv",
+    "bytes": 3716,
+    "sha256": "25537149ff35e8f86889abf9e1e94f4558481eda1105e4345c79daec8bb42526"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "03f6698808cb48c12d8103c2fef49c67b27175ac5924850e7eb77c5ced55e1ea"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/MLP/metrics_by_split.csv",
+    "bytes": 514,
+    "sha256": "475ddb1083ad2cea40f937a3fdf3133d17f08a16d251bb152acda6056632f332"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/MLP/model.joblib",
+    "bytes": 64372,
+    "sha256": "701058c47cd379f906956591353c1d0c19dc0dd5ba4f7e404392de4fb26fd550"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/MLP/test_predictions.csv",
+    "bytes": 4343,
+    "sha256": "80eac8a560304f6aed0d0534c49c8441047c1eb672ec798314aa13e65831caa2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/MLP/train_predictions.csv",
+    "bytes": 13959,
+    "sha256": "0ab476d4dafe3a65920eabeb088614c947d840cc83985697806f2cfecf402477"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/MLP/validation_predictions.csv",
+    "bytes": 3640,
+    "sha256": "b43c200fb9f96ab94cebb2f12684d10799143db0a692af716cb18a792645dac9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "8477bca94a1d07ff4b62fbc3e5b6e2a4a14866e642f8f9810241516991cee7b6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Random_Forest/metrics_by_split.csv",
+    "bytes": 527,
+    "sha256": "b5767ba97cccbd199d5e90d343dd0fb2750c36ace98764f15ef420c5acc736c6"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Random_Forest/model.joblib",
+    "bytes": 276649,
+    "sha256": "31f60373ab9148cb61fb1354458587499cbb49a15329cd7aeef9fc69cf5d0e00"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Random_Forest/test_predictions.csv",
+    "bytes": 2820,
+    "sha256": "f9ee37cc1491af10afa67a450133d7ade1f58d8eeeb4a8abd9498a644cf19715"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Random_Forest/train_predictions.csv",
+    "bytes": 8864,
+    "sha256": "2189e60f1e4195d0f4ee0af99a72c64a75705fcbb1083c78ebd3199702848273"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/Random_Forest/validation_predictions.csv",
+    "bytes": 2289,
+    "sha256": "b850ee2b6779bc567f4f685409c4f38869ca71e900a3d766ceb73580f85d92be"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "19370c47544434495264d18ece0c1b92cd7ccede8bf09c2a20702f306b1f824f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "d22c9411710c60930fdbaf3e9a46e8680290943f8225ee69871dfb68de3d02ae"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM/completed.json",
+    "bytes": 102,
+    "sha256": "fd493020d22a5061e519f28dc4715a35adede8d44749907a23a40b1777535184"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM/metrics_by_split.csv",
+    "bytes": 555,
+    "sha256": "03530709e9e2e40cf62f20ec0c755dc9265f5c68769eb9459cef5e7f905b2e51"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM/model.joblib",
+    "bytes": 24429,
+    "sha256": "49906598ad2f3a5e0af849115e28c2997fa35feb02fddc89a4edde0122726727"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM/test_predictions.csv",
+    "bytes": 4609,
+    "sha256": "085796ddb4597c54ce20751a362f24e28099dc47b8f38424e2dfcc59e7648647"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM/train_predictions.csv",
+    "bytes": 14641,
+    "sha256": "41c5f57cfd4642ef583783340a00e051ac5fed86e6cb01eaacb06ed2e24f56af"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM/validation_predictions.csv",
+    "bytes": 3722,
+    "sha256": "580c385d43a047999b51419e123bce179cf3e99fe7893dd193f40b5d64c83eb7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM_Calibrated/completed.json",
+    "bytes": 102,
+    "sha256": "fd493020d22a5061e519f28dc4715a35adede8d44749907a23a40b1777535184"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 555,
+    "sha256": "318cb8518370f5eac7b043d08e92e0d32862131e098a605944f90a8f3192d83e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM_Calibrated/model.joblib",
+    "bytes": 58548,
+    "sha256": "6fd2cee223e15cc0a35e56be2eadb5cf54d005fb0ff4e3e120fb1fb26392d017"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4577,
+    "sha256": "6db5870154ce53d119acea18202668919073811448188e279dd03f04e960732b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14499,
+    "sha256": "94c30a1ad137ab5a23f74bd4bef7922430a59b57b2b76fedf7d833a4a7026aa5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3692,
+    "sha256": "2e4da7f5d2fdc2dc238cbcc0f367d5212ab4b301bd3a3d05ef7eda9eda8d66ca"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/svm_inner_search.csv",
+    "bytes": 3054,
+    "sha256": "9d55324921d9744c6fae39e44692b474b779657e440bfe855f7bff072b33f8e8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "6924278235040fd94821c8df30167131d18533568f8aa718d4f1cd94d39f0794"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/XGBoost/metrics_by_split.csv",
+    "bytes": 520,
+    "sha256": "0e03c57e3437a4f1fd34bb9aec6c6122e8e79a0befa253e10bca16b0a2869ed3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/XGBoost/model.joblib",
+    "bytes": 88153,
+    "sha256": "75f484bcc53d40a3d22669f881f627eac4f8e48a85f9f8f3b9665733bc4c747e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/XGBoost/test_predictions.csv",
+    "bytes": 4654,
+    "sha256": "c647ab92c596563e22ba3275f9bdf571f9a96f7094604be069ca33ea7d907f0b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/XGBoost/train_predictions.csv",
+    "bytes": 14783,
+    "sha256": "9ee8299acfcad7d8856f4a2450e787162ef3dcd41f4240e0d7335f211e2c316f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_3/XGBoost/validation_predictions.csv",
+    "bytes": 3755,
+    "sha256": "51baf8a6cc5ed651884314f69d003b482f836f749eeccbf756ad0c469848e910"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "e297d420236d30c0e3edc69ff7ad096bc8c7e75e767a0d78280a90f9f3eaa79d"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 527,
+    "sha256": "f273d0d45a2ecc9c0844dcf31e8378d913f66cfd5d9e64acb168c0581ba1abf9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "e7029067aa9da1e8de904246ced1b2abe6f82a87372a448f318ceda6a8fc4d42"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Logistic_Regression/test_predictions.csv",
+    "bytes": 4534,
+    "sha256": "e1c1182fd3debf88316623e88cf14748dd2e18b83c66ba2b0baf09c262f15510"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Logistic_Regression/train_predictions.csv",
+    "bytes": 14376,
+    "sha256": "b69671eaa49639bfd813fa6ec23fbdd8bc9e2b79164319045ac4c2a46c67db1b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3647,
+    "sha256": "dd4c29b43508fb481cc8cb798b6da4f48dc68300dddefe4a23e2847600db84d3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "ebcb7195d6f39f29eb7bb97f5fb4cb554d1ecd1d6cf7d1722d065518961d1fcd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/completed.json",
+    "bytes": 145,
+    "sha256": "267734ed6f93a69c9a3d06164651b9a9e88abcb39bfa9b3cff1dce22d562f1aa"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/metrics_by_split.csv",
+    "bytes": 605,
+    "sha256": "e8a8e22b5c9cf8931aff1c5bcc58e87b64cc5430584c9b35c9f4c3d0234dc7b5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "18c0bfa841a4b74300e4fa0f6e645a4c6fe9353b5dff2188d66e8eab13b45140"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/test_predictions.csv",
+    "bytes": 4615,
+    "sha256": "2086be587e54095a2cf2942fca3a4e4306e9b11b0afcb2c3a5553c9daa4b6fc1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/train_predictions.csv",
+    "bytes": 14546,
+    "sha256": "94629ffd769f228cac65e7ef7f632985216b401c8c47870c1a5cd888849ae945"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/training.csv",
+    "bytes": 1729,
+    "sha256": "81863042cfc93fe8309be9faa80925863faf0d7c6e9dda24d9afedd75f7856da"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/training_curves.png",
+    "bytes": 92111,
+    "sha256": "84bafb2c249600371733c1c9c4084a28b6f84d850dc2f6b40de6d81f456308d2"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/LSTM/validation_predictions.csv",
+    "bytes": 3688,
+    "sha256": "84ae26fb06e5ee427f0120abab319a8a2509035e501d712066ee5121b06b7c44"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "715f6c3121807ffaeaf244a28d9bc028ad9b27d2be59e1841243f642b9decad8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/MLP/metrics_by_split.csv",
+    "bytes": 529,
+    "sha256": "10fe0abf01a035e98d22dfa9247489b6b96dcefef6939f20fb785d0624706c84"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/MLP/model.joblib",
+    "bytes": 64164,
+    "sha256": "d2fdb184b2cecef1656b13402503cd60610f8df327242bf1889a1973ef8a3ba9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/MLP/test_predictions.csv",
+    "bytes": 4436,
+    "sha256": "662f849f0d2359cb47bc1eef7a750baa3107d89d7124ba7258ee4569f089db0a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/MLP/train_predictions.csv",
+    "bytes": 13908,
+    "sha256": "1e3f7edadeb7bef002fb6e2204a35b2225628a0bf47a682488e7fa3543075421"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/MLP/validation_predictions.csv",
+    "bytes": 3605,
+    "sha256": "95553afea3bf5e07c6b083da08485b1d98b4909106c60de51273101b0198bdbc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "36425a8dd1e6b3b58104676c2f54cd62b9a0ded6a752c7115df2bc033fcbba97"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Random_Forest/metrics_by_split.csv",
+    "bytes": 514,
+    "sha256": "3e0bdb42db4369306a8b022d7c3569a1794f56668d7b4b6d0c5ab4727eb8124a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Random_Forest/model.joblib",
+    "bytes": 277129,
+    "sha256": "da656edd67e1e588afe159d9d20b360f454aef7bbaa6e13f98a9fea13eb4d5db"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Random_Forest/test_predictions.csv",
+    "bytes": 2834,
+    "sha256": "c5eee0299e4356ed57e451d9c0e4c1673e3f48685f2163debca1e412f65cbc95"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Random_Forest/train_predictions.csv",
+    "bytes": 8854,
+    "sha256": "f91de3658dd3cceeeb73506eabf49d844e5a8e4d059cf98e1c519180a52cdce9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/Random_Forest/validation_predictions.csv",
+    "bytes": 2267,
+    "sha256": "54ceaa9f02cf9615542a80f01b0c55896c876c22cb9a6dc3991ac7dd74626a2b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "89a053b65f130296d1a09c3800188bf0f3017c712a86fad624d7b97acddc9967"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/split_manifest.csv",
+    "bytes": 9688,
+    "sha256": "a769037f7cad7c2d0badb54d08c1cf96019744909bfdff1060bb7a341a859bc9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM/completed.json",
+    "bytes": 103,
+    "sha256": "118617a442151bf8ff4a3cd97a2d7d62fed1b65c3a228d8ed6d07a26221a814f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM/metrics_by_split.csv",
+    "bytes": 553,
+    "sha256": "9415d07d1c13876fd7d8edb41d67185390955602f72d5e8977661593a4e25884"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM/model.joblib",
+    "bytes": 15597,
+    "sha256": "b4319154a1ecfe0e3d645039398fc215a8be48bd6ce2d4c124743b4e28e47ab3"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM/test_predictions.csv",
+    "bytes": 4630,
+    "sha256": "512d9596d268229c8d85651ce8eb2d74dd469328bd845ba18920292a5df4765b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM/train_predictions.csv",
+    "bytes": 14628,
+    "sha256": "59a994bea9162f58f24a00dbaf407585f4b5f64af667dcd8c900994b911160ee"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM/validation_predictions.csv",
+    "bytes": 3708,
+    "sha256": "1c6a98ae037f1bc703d2aaaea322f575345a470e2da783bcaff4d2986f9d0846"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM_Calibrated/completed.json",
+    "bytes": 103,
+    "sha256": "118617a442151bf8ff4a3cd97a2d7d62fed1b65c3a228d8ed6d07a26221a814f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 528,
+    "sha256": "bf80c927228b4a4cadb2dbd15ff283041aafe3a8994ca9a08d145b0c5c9a9937"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM_Calibrated/model.joblib",
+    "bytes": 35652,
+    "sha256": "06219c916f62e9573e5293dfa6d91a02553b30807aa89235eb529434c6dec0a1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4583,
+    "sha256": "61c99e3afbc93aa329c2616dd4f7ed0e832ccbaf853d2d8306920a9391f7354f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14497,
+    "sha256": "3cc79e089c2828691cb74fcf1053d647f71690b7f57b42dcef81eb0c74908c03"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3682,
+    "sha256": "2bd8ef91cde110dc0b8166c878115b665972ddebb32b59a7ca0fb137d22555a4"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/svm_inner_search.csv",
+    "bytes": 2975,
+    "sha256": "9869a4ffef975d7e682cf1c3cbb02ade8048b0c0311730e86b8806a4e8ca5855"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "832da078ea46a921e4a0c5aaa378c356cb0d64084b51d51baf7b0b72a4057e89"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/XGBoost/metrics_by_split.csv",
+    "bytes": 530,
+    "sha256": "81f1f18927697632acd7d08a615da98a26fa2c898ac2219c3849855d00ac3172"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/XGBoost/model.joblib",
+    "bytes": 88968,
+    "sha256": "5f8719c692cd21b73c5e2aebad91000b5addf85a536de5a2d91dce1e4d4cc0ed"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/XGBoost/test_predictions.csv",
+    "bytes": 4663,
+    "sha256": "c41de66a3ab262b3f50f93bbfeeddea2898b435ab3df6e7faeed32e4a0620975"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/XGBoost/train_predictions.csv",
+    "bytes": 14782,
+    "sha256": "c6b92ab5143dc578c033ed23bde8a15005d5476836658db132747518d491b3b5"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_4/XGBoost/validation_predictions.csv",
+    "bytes": 3745,
+    "sha256": "d6838ec7810c2e90ef6a00ed06fa9ad5b41503dfa640db9a938a426194032dbd"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Logistic_Regression/completed.json",
+    "bytes": 375,
+    "sha256": "5e57606b6e1edcc64bbd023481df80dfaf9fb3e2deadfe0e13f3bef4362fca1e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Logistic_Regression/metrics_by_split.csv",
+    "bytes": 558,
+    "sha256": "46e0f2bffc1249aaf794ebfe2cd7727eee868670160927c71c91f66849cb5b8a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Logistic_Regression/model.joblib",
+    "bytes": 987,
+    "sha256": "95c0f4870a5fce11888585d252ea3572e4a375df85e873aee52240650c7a8e29"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Logistic_Regression/test_predictions.csv",
+    "bytes": 4573,
+    "sha256": "0b7e9581e58f87fc606e0adcb4c6ef939e9f434db68f6fc97faf3128a802f8e9"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Logistic_Regression/train_predictions.csv",
+    "bytes": 14299,
+    "sha256": "5bc57a8896f60c6b26baac681fc404fbd3d30178419cfa74c6e970fb2c11a04f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Logistic_Regression/validation_predictions.csv",
+    "bytes": 3653,
+    "sha256": "8b1e893189e3f66da8cdad3c586b8ce371ba831e0bebab3a08aab5557c8637e0"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/best.keras",
+    "bytes": 424083,
+    "sha256": "1c08dee278f0175e0c233641d18e3731b1cb76c5a64bb9b226e6735df51d6765"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/completed.json",
+    "bytes": 146,
+    "sha256": "5dc5aa3db982653ac087cf8466f2acc86f2e3b462315d2ebc6b991335a9229be"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/metrics_by_split.csv",
+    "bytes": 617,
+    "sha256": "d5d9cbf28418ac6134a7e6aa99f54014b55aa65dfd26a225d67536d425f7096c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/model.keras",
+    "bytes": 424083,
+    "sha256": "2a19489a372367a1ed695bd56db6256d0ea45b6c4f478a25df39f55efec221ae"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/test_predictions.csv",
+    "bytes": 4558,
+    "sha256": "8adf253be149d17886b901dc0bc4c7f5f2e8bd1257ee5a594012bb4f666dd2dc"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/train_predictions.csv",
+    "bytes": 14570,
+    "sha256": "2dc294d82186a514aaa6f49863f04785f313576597609ea9fdaf37ca15cb2a1a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/training.csv",
+    "bytes": 1487,
+    "sha256": "537581e71da4ca806442faeb595018f8f558f12ef36a6ffe201cad15fc798733"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/training_curves.png",
+    "bytes": 91223,
+    "sha256": "bc094fb71eac81cf1bfa803073e0d231466a06160d14ff58ba2d88d6afe8f14e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/LSTM/validation_predictions.csv",
+    "bytes": 3743,
+    "sha256": "f60f95ff8f394e8135aba559cfec95c022d88f303235573c4e139266e111c501"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/MLP/completed.json",
+    "bytes": 656,
+    "sha256": "0e7a4fa5058fe06feeddf2b9808f0906002740a6529ab69334d48edc12f79cda"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/MLP/metrics_by_split.csv",
+    "bytes": 561,
+    "sha256": "6b6701fd9a949b6cb54dfc2bf732ab66da3a6e88784bfd410610cec5ce77844a"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/MLP/model.joblib",
+    "bytes": 64868,
+    "sha256": "faaf802be02a9bdf26cc85452c38c0208f657b4f55d1100e32ae58cb6b83ca4b"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/MLP/test_predictions.csv",
+    "bytes": 4449,
+    "sha256": "02e616c861ae74e25e091d868d1e5405aef34e398c72b166e3f804131804d1c8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/MLP/train_predictions.csv",
+    "bytes": 14007,
+    "sha256": "c7b9208d85ef6f0d5e19ff227519d22a2a8a7e4e11ef44c8b711c882283134d7"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/MLP/validation_predictions.csv",
+    "bytes": 3505,
+    "sha256": "7f3c1b66507276c795c8cfc659b7da399bb7d646911acfd79d80219bb8597080"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Random_Forest/completed.json",
+    "bytes": 551,
+    "sha256": "3943d6215b3b7d8ebf26fb80aa412803229b36ea8d05b3328303d501de2a9978"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Random_Forest/metrics_by_split.csv",
+    "bytes": 527,
+    "sha256": "a9ccf49f3feeb680e33ad64338c4040181ee4e1c610265eb00e779aaba091485"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Random_Forest/model.joblib",
+    "bytes": 275049,
+    "sha256": "acab42130ecf01b6b45131ce85d597e7b72fa977b1ad7fe586558800758e0509"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Random_Forest/test_predictions.csv",
+    "bytes": 2814,
+    "sha256": "958d06c15c2554b3f32c1c252ae7a584edf85e06c7ed1fd173d07a1c5fe3af55"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Random_Forest/train_predictions.csv",
+    "bytes": 8858,
+    "sha256": "a476a237f594fdcd6ff43fc6182589ed2519152812b569ed72fafad440b7fc25"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/Random_Forest/validation_predictions.csv",
+    "bytes": 2305,
+    "sha256": "a0f3f20b96951ae997f7ad68a134c5f9a40fac5a59be78237a2b1255222f01ba"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/scaler.joblib",
+    "bytes": 1303,
+    "sha256": "f66ac14134f720a2b6b6c43004ecce70c7396d00f3ebf0ae5e6aeb95efbee06e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/split_manifest.csv",
+    "bytes": 9694,
+    "sha256": "6db1efc6b3e3fc007595b21615002cb8df867fef6a3e12061c27a5f8ec5b4288"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM/completed.json",
+    "bytes": 102,
+    "sha256": "6e03cbd05308d3968560f7fcfe212e61945dfd3954d5d16033fc235f633d5647"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM/metrics_by_split.csv",
+    "bytes": 616,
+    "sha256": "44a90cf905587bad2a4fbe34f60febe1524300a80e1f3dbdc5d1cbf7fe05f3b8"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM/model.joblib",
+    "bytes": 24701,
+    "sha256": "a96151715c5c1475b19c48b1ddaccb94361f0bdd42edbf64c638b2b7a9639f7f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM/test_predictions.csv",
+    "bytes": 4579,
+    "sha256": "79441f3039ace8f0bf5315ff693c53d1a37c7d127befa774184dea74da798b88"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM/train_predictions.csv",
+    "bytes": 14625,
+    "sha256": "dd7d74d7fe6600af01dc0cfdb32a134a8c593e365e35f20700f5055846fe65c1"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM/validation_predictions.csv",
+    "bytes": 3747,
+    "sha256": "f757b57fa3cc589bc03049b27ce9d9d95916066d4264dea1c0813a3f392fb81e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM_Calibrated/completed.json",
+    "bytes": 102,
+    "sha256": "6e03cbd05308d3968560f7fcfe212e61945dfd3954d5d16033fc235f633d5647"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM_Calibrated/metrics_by_split.csv",
+    "bytes": 615,
+    "sha256": "7423e738b87d4b8b26be73f0514758f14c1855e75f05efe9ae47db6bd9ddeaae"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM_Calibrated/model.joblib",
+    "bytes": 55956,
+    "sha256": "f3b4d85ed134dc635dbb4587843b4795e82dcadae95a0dd03d2974b60f61bb5e"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM_Calibrated/test_predictions.csv",
+    "bytes": 4545,
+    "sha256": "e2088c409aa6845339d11b9dad5d9d1613ddd784b2e3995e6298cd15310b512f"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM_Calibrated/train_predictions.csv",
+    "bytes": 14491,
+    "sha256": "9dfa8c93dd48b9e4e3a7d053366f1e25bb688acab1170f3e95e328ee6c4e4bff"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/SVM_Calibrated/validation_predictions.csv",
+    "bytes": 3717,
+    "sha256": "0958c034ee4d74296971be46ef8a87f61be5d6b5dc32844b70876d9098d16684"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/svm_inner_search.csv",
+    "bytes": 3054,
+    "sha256": "c270df7edce47d091b269913ad588693be24975fa139a113d620568af6005432"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/XGBoost/completed.json",
+    "bytes": 1165,
+    "sha256": "4048988ef7dfed87de49d18459f1ae4f9add6a44263e7d975be8666085da9967"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/XGBoost/metrics_by_split.csv",
+    "bytes": 528,
+    "sha256": "5cbc0b7f0632d4f48b4820f7ecf5728c9251c69d5a65ea27702b0cdedbbe985c"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/XGBoost/model.joblib",
+    "bytes": 88489,
+    "sha256": "41428e007f2f6d6b62d7faa52a78fb90a1fa3c46f81b76e910a3c6666e990d11"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/XGBoost/test_predictions.csv",
+    "bytes": 4594,
+    "sha256": "fffb2cb88d3149d31527256b33bdaf2a493e24196c78720ec1adaa4d14445342"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/XGBoost/train_predictions.csv",
+    "bytes": 14780,
+    "sha256": "65a26eaef1356e7049d1f1b9e2a6e131726d0c2d92b6372613167d595a7f2141"
+  },
+  {
+    "path": "results/cross_validation/wdbc/repeat_3/fold_5/XGBoost/validation_predictions.csv",
+    "bytes": 3784,
+    "sha256": "8323722f073a7e883c8321b5842b38fdd4d9f7ebecb47aaa236e55e566167280"
+  },
+  {
+    "path": "results/cross_validation/wdbc_confusion_matrices.png",
+    "bytes": 103439,
+    "sha256": "d1ac406d237f580a554e55a07528c99ba5804a6b26f2cde5cad21e0d1df8b05c"
+  },
+  {
+    "path": "results/cross_validation/wdbc_roc_calibration.png",
+    "bytes": 252337,
+    "sha256": "cf1ee6d91abda3ac9237026d317ca3447d715ba41172140fcfac7dfdb76e2287"
+  },
+  {
+    "path": "results/cross_validation/wdbc_training.log",
+    "bytes": 605116,
+    "sha256": "6d798c630dcb81385d1dc8ee9bf53f9cd4dd57f8760b0818e261664814c9efc3"
+  },
+  {
+    "path": "results/cross_validation/wdbc_training_accuracy.png",
+    "bytes": 83995,
+    "sha256": "1bc75291e86de5758e25a3a8353b641954e1e9b2612ccecef6af8e0d9bbaf8f0"
+  },
+  {
+    "path": "results/cross_validation/wdbc_training_curves.png",
+    "bytes": 133536,
+    "sha256": "e14e823475ff3548c915ab3b799a6f29762d979c3b4af683393ca9082f50daea"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_1/completed.json",
+    "bytes": 72,
+    "sha256": "56e47630c7710a762f310c17f15877c6cab0bb2143ae7558c8899db55de4316d"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_1/heldout_gradcam_maps.npz",
+    "bytes": 2781624,
+    "sha256": "ab12eebb87f2030458e42c0842c3be0b392cb91b714e97a137c898142dcb2b06"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_1/localization_metrics.csv",
+    "bytes": 21874,
+    "sha256": "23a4c1aaff20649140eea793c40aaf9d7f1ce9373ba65bb514bf240ff9719526"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_2/completed.json",
+    "bytes": 72,
+    "sha256": "56e47630c7710a762f310c17f15877c6cab0bb2143ae7558c8899db55de4316d"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_2/heldout_gradcam_maps.npz",
+    "bytes": 3782760,
+    "sha256": "1735b4cc24b4759cc823c3f27109352f9d4987b807b609a164f2051f62018b50"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_2/localization_metrics.csv",
+    "bytes": 22392,
+    "sha256": "9518f31e456db316479f0dda80f68bd97c45c85ecb9d2b42db2941ae9ee7e462"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_3/completed.json",
+    "bytes": 72,
+    "sha256": "56e47630c7710a762f310c17f15877c6cab0bb2143ae7558c8899db55de4316d"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_3/heldout_gradcam_maps.npz",
+    "bytes": 2788376,
+    "sha256": "83ca452df5672a8e82b9d5aa1392f29db5347f82174f667f91cb2bce44e08992"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_3/localization_metrics.csv",
+    "bytes": 21941,
+    "sha256": "b549ce4a36214f1c25962fc5aa21bc5935b6392a8342b2638df07909e630b042"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_4/completed.json",
+    "bytes": 72,
+    "sha256": "56e47630c7710a762f310c17f15877c6cab0bb2143ae7558c8899db55de4316d"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_4/heldout_gradcam_maps.npz",
+    "bytes": 3699398,
+    "sha256": "dfd4f11f43736089f55512f5699e9146c1fa22d97513c0e812ceda37b8aa0401"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_4/localization_metrics.csv",
+    "bytes": 22030,
+    "sha256": "0d3f6322fd4cee15f1048c7a2794892a47b6d478cb3ebc6705381182a5376448"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_5/completed.json",
+    "bytes": 72,
+    "sha256": "56e47630c7710a762f310c17f15877c6cab0bb2143ae7558c8899db55de4316d"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_5/heldout_gradcam_maps.npz",
+    "bytes": 4547330,
+    "sha256": "b081b51cd667167e6b6f2e66135de4e25fbe3bce2ff730bf359b75cf4cea75ea"
+  },
+  {
+    "path": "results/cross_validation/xai/busi/fold_5/localization_metrics.csv",
+    "bytes": 23902,
+    "sha256": "715f213405743892df0d91b10712496aa0b63b4a06783c5080b81ad62413db7b"
+  },
+  {
+    "path": "results/cross_validation/xai/busi.log",
+    "bytes": 1624,
+    "sha256": "a40dda384e6826a1bd992e439c20e9abd39df7f2327b6382b90b5cfdccae9062"
+  },
+  {
+    "path": "results/cross_validation/xai/busi_fold_summary.csv",
+    "bytes": 566,
+    "sha256": "8483faf79ea00826d1ea34fbf15ebde35fdf552c9097c72375ee9ddf22a6b998"
+  },
+  {
+    "path": "results/cross_validation/xai/busi_localization_metrics.csv",
+    "bytes": 115468,
+    "sha256": "5eaba6918fd839cd1c23f5ea4f234287ec93d22d114db1ca64570d6c54df1ebc"
+  },
+  {
+    "path": "results/cross_validation/xai/busi_localization_summary.csv",
+    "bytes": 2879,
+    "sha256": "1baf5e6b824a33406ae4488feb3f88ccd3e26741e2904881993b240b13a97687"
+  },
+  {
+    "path": "results/cross_validation/xai/evaluation_summary.json",
+    "bytes": 491,
+    "sha256": "4ecae3c01a4832e9a77a510b0a0756d82fabd60b7382b5e85561ff3e5d158582"
+  },
+  {
+    "path": "results/cross_validation/xai/legacy_archive_cleanup.json",
+    "bytes": 399,
+    "sha256": "b075261847fa823c79ba0f360aeaa53baca10422e2bbdf6955e2779ea1e20d33"
+  },
+  {
+    "path": "results/cross_validation/xai/quantitative_xai.png",
+    "bytes": 83205,
+    "sha256": "404b3579d18f0c863cf34cfdae3cc89762c1e595093f349a3a32acba908f2d0d"
+  },
+  {
+    "path": "results/cross_validation/xai/RESULTS_SECTION.md",
+    "bytes": 1481,
+    "sha256": "d082f63ee91f65ec4d6cf3593d3808a4a59a4633022042e0375eef061474199f"
+  },
+  {
+    "path": "results/cross_validation/xai/RESULTS_XAI.md",
+    "bytes": 3541,
+    "sha256": "27b7e197a0fdcae8c90b6616cd50d1d1fcc261c3a7fdb5d91046d28f753ee6b7"
+  },
+  {
+    "path": "results/cross_validation/xai/shap_case_metrics.csv",
+    "bytes": 46553,
+    "sha256": "6a9cb7c25fbcccf0a02f0a7271752c963af0f92f38886f6f2ce6fa774acee559"
+  },
+  {
+    "path": "results/cross_validation/xai/shap_feature_summary.csv",
+    "bytes": 2321,
+    "sha256": "1e981a94d12c8c6102d662747b6b69bfae5c94e587204f5cb1ebe627c38435c4"
+  },
+  {
+    "path": "results/cross_validation/xai/shap_fold_importance.csv",
+    "bytes": 26862,
+    "sha256": "6de48b6e9778276e7f9ad5588ad341b93209866becccba4c40ac3f85dd5c05b7"
+  },
+  {
+    "path": "results/cross_validation/xai/shap_rank_stability.csv",
+    "bytes": 8154,
+    "sha256": "94ee7d8e0a7cc531b480c25ff81585c1787f20b28e1ed87f7286864875ec97f2"
+  },
+  {
+    "path": "results/cross_validation/xai/summary.log",
+    "bytes": 988,
+    "sha256": "e6ea2b78b7f06011e61a6c43200201bb680025cb9a7bbf905d0fcb8f69962ea3"
+  },
+  {
+    "path": "results/cross_validation/xai/verification.json",
+    "bytes": 244,
+    "sha256": "b27d3b1aec1c91ed12ad056cd0abdffc6505d879cfb6195682c8d830f7957831"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_1/case_metrics.csv",
+    "bytes": 2499,
+    "sha256": "5f728475088c6343ca9eb6f508a457d403e3a17d6690ecd6bab44a154febd1f1"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_1/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_1/importance.csv",
+    "bytes": 1141,
+    "sha256": "cfd90991569edd9a45f433f0e7d6709ab92e6e4043aedad894aaf3ac9a6d7ca2"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_1/shap_values.npz",
+    "bytes": 14827,
+    "sha256": "c196fc54867fbe2d039620e4e5b2636e0036d9a74f5ab18b38329f107b63fda6"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_2/case_metrics.csv",
+    "bytes": 2567,
+    "sha256": "ae5cec7cd54ebbdd64febf1a94eb0b4b30cac951ac7c715f57acf19d1a03d827"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_2/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_2/importance.csv",
+    "bytes": 1140,
+    "sha256": "9ddd552aa2ed52bf4347111573d3e70c18033d6502cd6477360d7732dc953b32"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_2/shap_values.npz",
+    "bytes": 14806,
+    "sha256": "1e774633e4c479e0fb5d0e6d0a1c75bbf1dd2bb7ee5a24d6da62d034f430fb04"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_3/case_metrics.csv",
+    "bytes": 2526,
+    "sha256": "f3ea24b1b3d5813ad7c8ff730da3cbd127e2dc72c861c784558a3493196f3774"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_3/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_3/importance.csv",
+    "bytes": 1142,
+    "sha256": "a269a2b0479d8bcaeddd9c922357b1a60400c7331dd2db03d44887eff3161391"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_3/shap_values.npz",
+    "bytes": 14791,
+    "sha256": "55ab9f6683df0566ca075b0330a25ce8418dee557408c75eb798c99b8af56304"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_4/case_metrics.csv",
+    "bytes": 2471,
+    "sha256": "04a36f9ce0597d9c32cae55b61ac240c8432f68ed0bd5907d9cee7ae2dcac05b"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_4/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_4/importance.csv",
+    "bytes": 1140,
+    "sha256": "4cd10e4cfc16af6c4208cafd0f6c35ce90e516d683c57b91e818d25cc02bba6f"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_4/shap_values.npz",
+    "bytes": 14767,
+    "sha256": "df5b1f47ab8e66a7fe442bdf6b2c7f7592a131383d2dee1da57c9902a1a14826"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_5/case_metrics.csv",
+    "bytes": 2557,
+    "sha256": "ee857fc7c528b4fc082bbfc33c7669447f560562237aaabf327a575310bb0e4c"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_5/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_5/importance.csv",
+    "bytes": 1142,
+    "sha256": "f091aab27b02dfa5dba69d4e3bc57c6a5e6b8f2bfdfd0e7b27858bd882b5eeb6"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_1/fold_5/shap_values.npz",
+    "bytes": 14775,
+    "sha256": "5d13817f2721c0120b3ab094f59ad7515021155cb6e16589be65b46c4faa1b35"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_1/case_metrics.csv",
+    "bytes": 2430,
+    "sha256": "a4e31bf5ef61bbbfa0c9f116e49b3d04bd0b20f5ed6da32a9e0514bac3eb46ee"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_1/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_1/importance.csv",
+    "bytes": 1138,
+    "sha256": "50ddd840d32816282bddc66d4454059b31d64b9ddcab2bdd77a16a00bb2dcd54"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_1/shap_values.npz",
+    "bytes": 14761,
+    "sha256": "fe34158b4843f2362fced45f62b86401f28925cb25567ae00792b309dcf445af"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_2/case_metrics.csv",
+    "bytes": 2539,
+    "sha256": "6e2773b31b893cf5f1fbaa8123230556756377003495b06f8eac1a2cb6696646"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_2/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_2/importance.csv",
+    "bytes": 1144,
+    "sha256": "d45a3c4a144e4404c096cf0736c0707ce68b13ad9efe1d07a2de9d15c8c4cb82"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_2/shap_values.npz",
+    "bytes": 14762,
+    "sha256": "2557db68b3cd59236748834dbc8524db1feb8f947d1e0641a5099bf6a1ecea13"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_3/case_metrics.csv",
+    "bytes": 2754,
+    "sha256": "c972ebc077b15acfa8a7f9b0c84a397ac24662333118bc8ea0c8b6472161b9ca"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_3/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_3/importance.csv",
+    "bytes": 1141,
+    "sha256": "3a1883e692ddc96b03acdf6072d832110521fa9554cd1442ab7ca5317f802d9a"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_3/shap_values.npz",
+    "bytes": 14753,
+    "sha256": "7bad71ff2a158fde197d0ec4d9820d7bc6b40f4c918e31653100644df603e2b3"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_4/case_metrics.csv",
+    "bytes": 2576,
+    "sha256": "78e9c122458658523d18166b94305d97a6432a483b31c7029cd5890f8f3fdc56"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_4/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_4/importance.csv",
+    "bytes": 1141,
+    "sha256": "4356d2d30cb3fa46106a0e2fbd322b5ba64e6b2091bb1493cec1f1fe53a26f0a"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_4/shap_values.npz",
+    "bytes": 14809,
+    "sha256": "a863beaa94371b6f0d90890f12ff34c439705d0142f5ea5e4d726b71049c66d8"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_5/case_metrics.csv",
+    "bytes": 2427,
+    "sha256": "bedab6ba5d9b43f313a3855c109225461be0d5e911dbdebc6ef47498ab014000"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_5/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_5/importance.csv",
+    "bytes": 1140,
+    "sha256": "1503c164546e966fb02b105041106737720d744a1e3f6a2c5b87deeb0e85aaae"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_2/fold_5/shap_values.npz",
+    "bytes": 14762,
+    "sha256": "cc5827e4bd76f0b2ca8a3f970e2a842be14dd53c447f22b87fc209f57f5d5f56"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_1/case_metrics.csv",
+    "bytes": 2477,
+    "sha256": "c14c62874fbc3d2afd4d92a51f15fdb11e1d773ebc3d16f9152cc8a31342f667"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_1/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_1/importance.csv",
+    "bytes": 1142,
+    "sha256": "6d83ff863da3039620a6cd4652b47e5f88892fd7b228e1cffa5e9e9b6568c149"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_1/shap_values.npz",
+    "bytes": 14806,
+    "sha256": "511bc0bf441b5c5c0b4b230811407182d17c446ca791fddf7e563cf06d2d2cae"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_2/case_metrics.csv",
+    "bytes": 2608,
+    "sha256": "3473d0867f270c205b4c86d0e34172bb5729d3c8d420cec38291e48f4c795509"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_2/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_2/importance.csv",
+    "bytes": 1138,
+    "sha256": "920cb4f94ed6ba5c65f12d95fac7a635436cf2702a5eb2da4c844e758606fca8"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_2/shap_values.npz",
+    "bytes": 14775,
+    "sha256": "82a6bde42e4720cd561a48b096d679f27f2cffee7a04dab33519bcba1655c3dd"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_3/case_metrics.csv",
+    "bytes": 2510,
+    "sha256": "eba57b3ea5dbcd54604d97762616102517fba7d422103e4614cf2978fe6e8ac7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_3/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_3/importance.csv",
+    "bytes": 1139,
+    "sha256": "52f6a07d3c9f3203e021e456be3f0d39e8565f31c713e23a318bf0e8034318c6"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_3/shap_values.npz",
+    "bytes": 14788,
+    "sha256": "1d8fc71c2e6320a3b2e5c525a70f729aa1a79cbf15ceef6bc9995193e67c48fd"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_4/case_metrics.csv",
+    "bytes": 2583,
+    "sha256": "40792b9feb7207da5bd922f001acbf3e39d0f397f818847b15d3d9a1d4676861"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_4/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_4/importance.csv",
+    "bytes": 1145,
+    "sha256": "565debff164cf37b8997ceec8506c4fc73b7e346058734bd9ec17b1206235f4a"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_4/shap_values.npz",
+    "bytes": 14778,
+    "sha256": "e2d9293c8866e591b017674a5b1e4ef8a707b6f8307e12fda87e60353916adaa"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_5/case_metrics.csv",
+    "bytes": 2611,
+    "sha256": "328e3a5d298dffb14ec5eacbc4c8669e982754bc49f3a3832689f65213b7c931"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_5/completed.json",
+    "bytes": 60,
+    "sha256": "7265acecdc1e3a6d32c478d031d720b0ccdb7931fa895a629c6ca323e8c4c0a7"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_5/importance.csv",
+    "bytes": 1144,
+    "sha256": "712294dac3d48ad3a51fd81c1eaf87cea7c32b4bce300f4a0b3bfb5074083e64"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc/repeat_3/fold_5/shap_values.npz",
+    "bytes": 14795,
+    "sha256": "20ea15bc51a05145c4ee493b4ff5050abd3294a644fc38c23241b0813592f4fc"
+  },
+  {
+    "path": "results/cross_validation/xai/wdbc.log",
+    "bytes": 2274,
+    "sha256": "f02390eda13d9815dc1365f2fe73bc0a36589484a574fc538f4054e47bc7e7c9"
+  },
+  {
+    "path": "results/data_provenance.json",
+    "bytes": 742,
+    "sha256": "7974b990efb7d98e818412832b81e9dbbfbfb9bfd02b73e304fdcf41040292d7"
+  },
+  {
+    "path": "results/environment.json",
+    "bytes": 487,
+    "sha256": "c8a5772b6eb8b40c099f95cc1f091271a2a69bf1c48c11b9e9b0cdcf2af311d3"
+  },
+  {
+    "path": "results/history/single_split_results.md",
+    "bytes": 9891,
+    "sha256": "bde1472b6bbbd24df2e74cd0e1d04cdc56a462871bd5e4e9e080179b6e635413"
+  },
+  {
+    "path": "results/improvement/source_checks.json",
+    "bytes": 1152,
+    "sha256": "a9f01ccf09a22149731580e3c88a379e747df9e88085760dd6544bbe413f77ab"
+  },
+  {
+    "path": "results/RESULTS.md",
+    "bytes": 5657,
+    "sha256": "4e4b0bd4eeb82931e2aa9bdb213239d803ef36aea2cad2a473b0abaf85effd4f"
+  },
+  {
+    "path": "scripts/evaluate_xai.py",
+    "bytes": 18613,
+    "sha256": "5b73c81190f4c048be7109dddf7772037b1ec2f1a7f4efa8cc4bbbd29c39db14"
+  },
+  {
+    "path": "scripts/explain_cross_validation.py",
+    "bytes": 196,
+    "sha256": "3638bda04d411da095a3bce841200d675c37ee7bec211e6700870759035f7fbd"
+  },
+  {
+    "path": "scripts/package_cross_validation.py",
+    "bytes": 5185,
+    "sha256": "c7cf77fd73eae23bf360b0586299443c117c93dd7fbdbb4739f8cb9690892b6b"
+  },
+  {
+    "path": "scripts/report_cross_validation.py",
+    "bytes": 18227,
+    "sha256": "b79f77d825d13213c5cfb76327b7449a30f93fd2b9dd246083ddab29d96f82a1"
+  },
+  {
+    "path": "scripts/run_cross_validation.py",
+    "bytes": 9816,
+    "sha256": "cc762ed085df2bac42f2f53cad7f3c8b1caa66fc64c9e77ccf199215311340fa"
+  },
+  {
+    "path": "scripts/run_experiments.py",
+    "bytes": 18868,
+    "sha256": "b689a26e1388522397609aaca5069a560b285dc03b1aec03e9d3f581e46a3df1"
+  },
+  {
+    "path": "scripts/verify_cross_validation_inputs.py",
+    "bytes": 1678,
+    "sha256": "4c3709cb5df750a534b7473d92ffbe8082e0e66f4928e1bffe57f3d05c906ca1"
+  }
+]

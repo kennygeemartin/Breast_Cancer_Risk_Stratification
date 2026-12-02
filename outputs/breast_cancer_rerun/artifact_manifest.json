@@ -1,0 +1,447 @@
+[
+  {
+    "file": "README.md",
+    "bytes": 9858,
+    "sha256": "7537631f56cfe7cb353476db5121a1ac4f96d64e3c2327595dd49c61288c9f15"
+  },
+  {
+    "file": "requirements.txt",
+    "bytes": 129,
+    "sha256": "b68b6e8a65b432646d9e30010eaa7053f029206598d1cfb40da825d0fb0c6d2a"
+  },
+  {
+    "file": "requirements-lock.txt",
+    "bytes": 1151,
+    "sha256": "d18e84f9408cc7d16eeedf08146ee466d571314abc0e9ed3a49f94c899af078d"
+  },
+  {
+    "file": "scripts\\build_report.py",
+    "bytes": 16850,
+    "sha256": "ecbf5a3408da1f12183509918860eb1a8f57dfa0f9eed22127e2d45524a34a21"
+  },
+  {
+    "file": "scripts\\refresh_gradcam.py",
+    "bytes": 2405,
+    "sha256": "b9a169d5d5c61b43bc59a7b333a0ed8afd31cbf06f0a8ab5a5350e21e6816b25"
+  },
+  {
+    "file": "scripts\\run_experiments.py",
+    "bytes": 18857,
+    "sha256": "c2430a914f04be3b293652fcee9fc7abe36a504b938540a6f7a9c4f438477084"
+  },
+  {
+    "file": "results\\all_test_predictions.csv",
+    "bytes": 28142,
+    "sha256": "7ae1b0d37fa6b1cb422a0d670596d7a690f6299700a1060d1563a44015188249"
+  },
+  {
+    "file": "results\\busi_run.log",
+    "bytes": 9186,
+    "sha256": "bfb053f8cc01216e8b2fc7ffc5dae301683cf8ea25daf89d1127cb16cb2f8317"
+  },
+  {
+    "file": "results\\confidence_intervals.csv",
+    "bytes": 3138,
+    "sha256": "3a45434d0cad0a867277400d7ba1f12a20d758f841afcdd7c7a3a4e398ef3d53"
+  },
+  {
+    "file": "results\\data_provenance.json",
+    "bytes": 742,
+    "sha256": "7974b990efb7d98e818412832b81e9dbbfbfb9bfd02b73e304fdcf41040292d7"
+  },
+  {
+    "file": "results\\environment.json",
+    "bytes": 487,
+    "sha256": "c8a5772b6eb8b40c099f95cc1f091271a2a69bf1c48c11b9e9b0cdcf2af311d3"
+  },
+  {
+    "file": "results\\gradcam_verification.log",
+    "bytes": 908,
+    "sha256": "74a1bea44ce49e07228e09eb7d77fdc30b8c64a56018b18da7474c586b1d1e9e"
+  },
+  {
+    "file": "results\\metric_verification_run.log",
+    "bytes": 3108,
+    "sha256": "43a275f4550bad035f0094af93882eabcdbbb48fe284debe61ac889194fa872b"
+  },
+  {
+    "file": "results\\model_comparison.csv",
+    "bytes": 894,
+    "sha256": "d7c99911dab54a0adf55979b8a8fe3fc50523d4e68457587252e0a9d6255f660"
+  },
+  {
+    "file": "results\\report_build.log",
+    "bytes": 346,
+    "sha256": "74d5e8bd1d95ec0fa2da98081fd4b08fb710d85e70addb30631ae6028adf092b"
+  },
+  {
+    "file": "results\\RESULTS.md",
+    "bytes": 6580,
+    "sha256": "36e615579a4831d708742128b48edff9960dc44cd076d7dd0dba989380ddd081"
+  },
+  {
+    "file": "results\\verification.json",
+    "bytes": 1472,
+    "sha256": "383925b7fc4c92b251dea22ab7070a455d2dec562c03e0de40391f6d7d5fd73f"
+  },
+  {
+    "file": "results\\wdbc_run.log",
+    "bytes": 16458,
+    "sha256": "48bdd8846491b5496fb8e8f51a5685ac29cc07350b4f736f0c786353e085930e"
+  },
+  {
+    "file": "results\\busi\\audit_summary.json",
+    "bytes": 538,
+    "sha256": "728d0f821627e68e0200009911cb0ee820ae0d0bf57ec674a3738cc3b06fc357"
+  },
+  {
+    "file": "results\\busi\\class_distribution.csv",
+    "bytes": 85,
+    "sha256": "96d9be97618b2a4b1901a5985151ec6138e3febd82bc85682b9ca5d7e68138df"
+  },
+  {
+    "file": "results\\busi\\duplicate_candidates.csv",
+    "bytes": 43426,
+    "sha256": "b01234ff36cc01ce6a0c16d6f92dc97db4c7a8c8795d7b0cf5897a229c4fa3a3"
+  },
+  {
+    "file": "results\\busi\\duplicate_review.png",
+    "bytes": 879624,
+    "sha256": "9d10e1ef3b669ff53853e4da61a6f8a5fb0a23f63c712701b7d8b4c651e5fb7e"
+  },
+  {
+    "file": "results\\busi\\image_audit.csv",
+    "bytes": 153611,
+    "sha256": "3f8517fba6e24b1d8da6c5bdf151b1ce5c186e66ecb380476e5d5ea6c7db757f"
+  },
+  {
+    "file": "results\\busi\\split_manifest.csv",
+    "bytes": 157616,
+    "sha256": "d77cca4594671f472d0cfec094abe37387ee2aaf6305029a95cc9266ffa5c7df"
+  },
+  {
+    "file": "results\\busi\\CNN\\architecture.json",
+    "bytes": 17066,
+    "sha256": "54ab7c7af8f71ec8655f7891bce0fd4c78b141cb820b340f5c0b2394b1fcf44c"
+  },
+  {
+    "file": "results\\busi\\CNN\\best.keras",
+    "bytes": 5253404,
+    "sha256": "2e150633726d0cf5e14aa81aaa008e1791478ee3dd6e4bdd0a563e6c2fb0b036"
+  },
+  {
+    "file": "results\\busi\\CNN\\confidence_intervals.csv",
+    "bytes": 623,
+    "sha256": "afe1f09eb88fdaf80c36c9c87115e92a1343b9082bc49024e3504842f5b7ce57"
+  },
+  {
+    "file": "results\\busi\\CNN\\confusion_matrix.png",
+    "bytes": 28244,
+    "sha256": "51263f34338bbf862bae1b8fa90116f95c07d1c3bb79ba6b0e2652cb2966cbb5"
+  },
+  {
+    "file": "results\\busi\\CNN\\evaluation.png",
+    "bytes": 110379,
+    "sha256": "b00ab1848070ebda73c6302a66c9acf52ef2d76a2dbc20892e263c4a6db1e360"
+  },
+  {
+    "file": "results\\busi\\CNN\\metrics.json",
+    "bytes": 297,
+    "sha256": "fc3d6e119b52a1b87a56dcbad153b3456c9ec516fbaeaccb45a4d66ecefeaed5"
+  },
+  {
+    "file": "results\\busi\\CNN\\model.keras",
+    "bytes": 5253404,
+    "sha256": "431d07609197c040ff59ac5beef24531bba92d28c3ca9b476c9ab13135e7b1d4"
+  },
+  {
+    "file": "results\\busi\\CNN\\reliability_diagram.png",
+    "bytes": 50778,
+    "sha256": "74063c016e00286aefbf46a45e37fb3d0d2d924a93f2c55c42e91b4c0bf04ece"
+  },
+  {
+    "file": "results\\busi\\CNN\\roc_curve.png",
+    "bytes": 48148,
+    "sha256": "e1b4aa41c193793b001ab4c18e9cf119e2c1bc0a447b53a937cc0773de78de32"
+  },
+  {
+    "file": "results\\busi\\CNN\\test_predictions.csv",
+    "bytes": 7676,
+    "sha256": "e0812b71941724c46263b76e9cad9472b242992d8717382591b437bdf4a19177"
+  },
+  {
+    "file": "results\\busi\\CNN\\training.csv",
+    "bytes": 967,
+    "sha256": "0a0793749a590ea7304c035b5232103b8979777e8a294ed01109898b6dcafb36"
+  },
+  {
+    "file": "results\\busi\\CNN\\training_curves.png",
+    "bytes": 70235,
+    "sha256": "9a8a874a67d104962572b3f1040150a0900b364df7bbcee93688f410529aeca7"
+  },
+  {
+    "file": "results\\wdbc\\scaler.joblib",
+    "bytes": 1303,
+    "sha256": "d19f9d64e409e295977fffe3de9cef76b59ceae2096a693493361b99ce427af2"
+  },
+  {
+    "file": "results\\wdbc\\split_manifest.csv",
+    "bytes": 10834,
+    "sha256": "49c9f87bdb17e395eaf86b6fdf86063a64ea72bf974e56827f813771ac0d019f"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\confidence_intervals.csv",
+    "bytes": 678,
+    "sha256": "329594796ed896b7a2cf0d77835f7bf59ea5e73011c010b9a439377836f62c30"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\confusion_matrix.png",
+    "bytes": 30442,
+    "sha256": "b9ea4abae002ae51c3aba64d8cd1943bb5c374cfa6d968f5b9315fe8a5c35043"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\evaluation.png",
+    "bytes": 122959,
+    "sha256": "44036cff5727f21950272c1b5462bce8d587874e43f2c06937729768af8ee9f9"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\metrics.json",
+    "bytes": 295,
+    "sha256": "e76035214e2ed016942818985ab9571446113bb6fa98f1c9d38a72c43b23044e"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\model.joblib",
+    "bytes": 987,
+    "sha256": "59bbc6496a18cdbed7f07d0595a68dea810ffa706f8d74850e626765300f6786"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\parameters.json",
+    "bytes": 304,
+    "sha256": "9a414e7584a15bebc93aef71cbd7ef64edb2afd0c9deb84cb5467a5411a8c546"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\reliability_diagram.png",
+    "bytes": 72259,
+    "sha256": "1c5447883c5bad6fe151189c43cb120cfbf0f72ce6d8c7e99223eaf3828f4863"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\roc_curve.png",
+    "bytes": 50023,
+    "sha256": "1eb35f43b9c3c4d34b0811d86a5a015a9775c8e0e3166ba5a8861751502f08ff"
+  },
+  {
+    "file": "results\\wdbc\\Logistic_Regression\\test_predictions.csv",
+    "bytes": 2732,
+    "sha256": "c898e76e0ca654e484b29930d67925de7ab7d6f77d968584cd6edc407145399b"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\architecture.json",
+    "bytes": 6567,
+    "sha256": "ab07959c6287f4e4ebc0bd8faf67fbdfb039f6b78ada73ef4b8e7447c67a5625"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\best.keras",
+    "bytes": 424083,
+    "sha256": "4f30736e2bd95e0026db2581bd2cc80ffd9adee6259c99d0d6e4107b8cc89258"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\confidence_intervals.csv",
+    "bytes": 534,
+    "sha256": "84da8a7bed803eae1f293da3bc8cf0ce59487223d3169db72e5abd46bdf9b061"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\confusion_matrix.png",
+    "bytes": 27441,
+    "sha256": "7699f49003e8689811e144025439c93c09392cb2d18f8f444a458372a0b335d6"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\evaluation.png",
+    "bytes": 118387,
+    "sha256": "be7b7af31b841fbfa0a2dc90350913718b5aaf581e9e3e92b97130cc05a47978"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\metrics.json",
+    "bytes": 273,
+    "sha256": "e5d2d98307578507de56c3c18d011ee91cf9d9ad04743830ebdcd35353ba091d"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\model.keras",
+    "bytes": 424083,
+    "sha256": "30beb108fb2f43091000c57f5f32913c63cae81d8d0543b7b9945fe1ec469d55"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\reliability_diagram.png",
+    "bytes": 64610,
+    "sha256": "36e6223622eba2dd35cfbf5f655dd4fc200dfa5a165431d3cbe3539ee1c99d00"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\roc_curve.png",
+    "bytes": 46286,
+    "sha256": "4ffe42b34245f4b995935403ecfeb375e895c9225936ee6e0ff051da5d7a83b6"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\shap_summary.png",
+    "bytes": 219885,
+    "sha256": "0fbb2dbf7bcfd69d7903f480eaea124f034d9915cc2971da20ba62f68f0a6d3f"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\shap_values.npz",
+    "bytes": 40730,
+    "sha256": "e3cba8c1e28fc70913eca65915eb9054448f1105606cfe321517a62b7d77ff81"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\test_predictions.csv",
+    "bytes": 2750,
+    "sha256": "47edcc47fce565453bc59fde929218eb4c6439d43f21810b27d4a4431a024f78"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\training.csv",
+    "bytes": 3078,
+    "sha256": "ee0dd466b6b80145c20441b251cad9c261c8056326a143c2fb7a089ea9891fb7"
+  },
+  {
+    "file": "results\\wdbc\\LSTM\\training_curves.png",
+    "bytes": 89496,
+    "sha256": "c7d0b9d19651b8db979294a37a74d4a15fc42168de5fc9426f01c448394ba947"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\confidence_intervals.csv",
+    "bytes": 537,
+    "sha256": "3bad372710e3c458ddc51fc9db38ea6811387c0fbc9df28fcddc7ab1aee984e0"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\confusion_matrix.png",
+    "bytes": 28447,
+    "sha256": "18585d63ceda970383ae91d961f2183ecd236a36483b276443c7fcaf32b27fd7"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\evaluation.png",
+    "bytes": 113569,
+    "sha256": "b302782553e3bc11ae05bc2753aacd0fb644626e8f70bef6cf822a7e9ae9d8e7"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\metrics.json",
+    "bytes": 269,
+    "sha256": "9bbe0ff741150b706ac8c5aaf0964362b7d93d2544e4f02f8bd273f034a21bd8"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\model.joblib",
+    "bytes": 65252,
+    "sha256": "648bf1367f694b611da7b029d3f3688133d7d5a6926322a38b0c186834e3d52c"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\parameters.json",
+    "bytes": 563,
+    "sha256": "91be49de2793e1e749dc8450d7f2e451e55e83bdbca3328a0ec3bf9f2bb2f04a"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\reliability_diagram.png",
+    "bytes": 58808,
+    "sha256": "bdb1175e6fb8d7cd5f70e2a94cc53861627460f9725917a634b61af4cf093def"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\roc_curve.png",
+    "bytes": 46066,
+    "sha256": "138d9cd68df189029ab3aaadd856bc829907d87ddd4bcbdb3fb324b3f941c6e2"
+  },
+  {
+    "file": "results\\wdbc\\MLP\\test_predictions.csv",
+    "bytes": 2700,
+    "sha256": "4da07d17d4acb3c764289b412f461c961480ec306c58c10f6d227a844bd367ec"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\confidence_intervals.csv",
+    "bytes": 628,
+    "sha256": "f3f82a74d981a6cbc58412ea2f128e099c63af8ec8a14f7d12d0b2c4863450f8"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\confusion_matrix.png",
+    "bytes": 30953,
+    "sha256": "8079110aa73cfe4f879c935c9a2f01b068097cd9ceddee646ecdfb255fb18ed4"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\evaluation.png",
+    "bytes": 121431,
+    "sha256": "7b3d739fdd8869278ae922c1808d97a3778b52dded182909d2a9374ca4f853d6"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\metrics.json",
+    "bytes": 285,
+    "sha256": "11a26ddb1fbf915e8bb6d0dd54bd43f6b0f5998cace35de190e8844388b53c9a"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\model.joblib",
+    "bytes": 312329,
+    "sha256": "3162467d70c5056a1843a8977ad30fb6e0a50d17eca941591a0e3b7f0c5ab32f"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\parameters.json",
+    "bytes": 470,
+    "sha256": "abb859a6c4f849c61fb14b17ff12de670e20505beccd1ca522d2d96c259c2355"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\reliability_diagram.png",
+    "bytes": 67663,
+    "sha256": "566c97d391b6a64958ae961bae5ec1d5e1883d2f55b36aebd82e3687754562a2"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\roc_curve.png",
+    "bytes": 49125,
+    "sha256": "9bb837e29a780e041f714a5ebf95ff21d3d3b6bddf41b697ed3ae43650382933"
+  },
+  {
+    "file": "results\\wdbc\\Random_Forest\\test_predictions.csv",
+    "bytes": 2131,
+    "sha256": "3c72dcc6bd920426fed9a6623054e64c190409c86842af7c56a9f213c8d9d433"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\confidence_intervals.csv",
+    "bytes": 572,
+    "sha256": "9cc0fd78a7f7fab0e8fbb85efa45e80d095995de8992fd7ff9f932f54ee84bc8"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\confusion_matrix.png",
+    "bytes": 30411,
+    "sha256": "bd0fbf9dd48071b94e9f807fdf94b0f3488a7f6e59856abb7446293bfc4c4e45"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\evaluation.png",
+    "bytes": 116240,
+    "sha256": "b2973feb9f3449189f5dd1d4608f9c578ed90bf7faf1c41b9ee1d9dc3842b841"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\metrics.json",
+    "bytes": 271,
+    "sha256": "561d5b6a94e23887d1f3555b87cb9890b20f6ea272b1a3310db93184856bf6b0"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\model.joblib",
+    "bytes": 90052,
+    "sha256": "20d7c69753ec05550f7567130fdfa87d0e44ce628b4c0ad2fdbe5c05bdb7fc7c"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\parameters.json",
+    "bytes": 1042,
+    "sha256": "7d9a230d4b0e49b27eae2e0c042e42324afc12327279de04cad847d3ebc2ed60"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\reliability_diagram.png",
+    "bytes": 62220,
+    "sha256": "16e2c41414214312f82cae49b354bef46b071af5bbaa7abc6c0afcc3079c2493"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\roc_curve.png",
+    "bytes": 47945,
+    "sha256": "25ac314dd502dc17393120cfcc380c2e5c42761a3d6a92be8534b14617553046"
+  },
+  {
+    "file": "results\\wdbc\\XGBoost\\test_predictions.csv",
+    "bytes": 2780,
+    "sha256": "dcd00a52536cdeb4eb499d9c7f01c644bda642ae82fae6eb660d09929186c5b3"
+  },
+  {
+    "file": "outputs\\breast_cancer_rerun\\reviewer_metrics.xlsx",
+    "bytes": 66820,
+    "sha256": "e089700cd803c7e56b7faa49604131617883207ad8d312de8798074ac11af677"
+  }
+]

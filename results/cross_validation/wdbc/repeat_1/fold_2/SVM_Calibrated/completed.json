@@ -1,0 +1,7 @@
+{
+  "seed": 4201,
+  "inner_selected_parameters": {
+    "svc__C": 10,
+    "svc__gamma": 0.01
+  }
+}

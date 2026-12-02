@@ -1,0 +1,9 @@
+dataset,model,metric,estimate,ci_lower,ci_upper,valid_bootstrap
+wdbc,Logistic_Regression,accuracy,0.9767441860465116,0.9418604651162791,1.0,1000
+wdbc,Logistic_Regression,sensitivity,0.96875,0.9,1.0,1000
+wdbc,Logistic_Regression,specificity,0.9814814814814815,0.9375,1.0,1000
+wdbc,Logistic_Regression,precision,0.96875,0.9,1.0,1000
+wdbc,Logistic_Regression,f1,0.96875,0.9199508196721312,1.0,1000
+wdbc,Logistic_Regression,roc_auc,0.9988425925925927,0.9945649708040716,1.0,1000
+wdbc,Logistic_Regression,brier,0.012653500004549907,0.003752102172434104,0.024195933599700778,1000
+wdbc,Logistic_Regression,ece,0.03023403919954938,0.019246372761095386,0.05794302241572103,1000

@@ -1,0 +1,7 @@
+{
+  "change": "Only BatchNorm momentum .99 -> .90; all other architecture/training settings unchanged",
+  "val_log_loss": 0.34620341658592224,
+  "val_auc": 0.9097542242703534,
+  "val_accuracy": 0.8869565217391304,
+  "epochs": 36
+}

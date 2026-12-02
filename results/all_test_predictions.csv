@@ -1,0 +1,548 @@
+dataset,model,id,y_true,probability_malignant,y_pred,group
+wdbc,Logistic_Regression,871201,1,1.0,1,871201
+wdbc,Logistic_Regression,858970,0,0.000102292346,0,858970
+wdbc,Logistic_Regression,8910720,0,0.00048131926,0,8910720
+wdbc,Logistic_Regression,899147,0,0.00016226056,0,899147
+wdbc,Logistic_Regression,8811523,0,0.010082517,0,8811523
+wdbc,Logistic_Regression,8511133,1,0.98420656,1,8511133
+wdbc,Logistic_Regression,9112712,0,0.001546351,0,9112712
+wdbc,Logistic_Regression,915143,1,1.0,1,915143
+wdbc,Logistic_Regression,873843,0,3.6973517e-05,0,873843
+wdbc,Logistic_Regression,874662,0,0.0013508217,0,874662
+wdbc,Logistic_Regression,909231,0,0.016564444,0,909231
+wdbc,Logistic_Regression,891936,0,1.171959e-06,0,891936
+wdbc,Logistic_Regression,84667401,1,0.8571046,1,84667401
+wdbc,Logistic_Regression,912193,0,0.001748483,0,912193
+wdbc,Logistic_Regression,92751,0,9.0729256e-05,0,92751
+wdbc,Logistic_Regression,879804,0,0.0003082978,0,879804
+wdbc,Logistic_Regression,919537,0,0.00040710773,0,919537
+wdbc,Logistic_Regression,8911670,1,0.96852285,1,8911670
+wdbc,Logistic_Regression,864726,0,2.5268887e-06,0,864726
+wdbc,Logistic_Regression,9113514,0,0.0004409153,0,9113514
+wdbc,Logistic_Regression,875938,1,0.998415,1,875938
+wdbc,Logistic_Regression,91930402,1,0.9999733,1,91930402
+wdbc,Logistic_Regression,892438,1,1.0,1,892438
+wdbc,Logistic_Regression,86135501,1,0.73385185,1,86135501
+wdbc,Logistic_Regression,8911164,0,0.040887058,0,8911164
+wdbc,Logistic_Regression,84358402,1,0.99986506,1,84358402
+wdbc,Logistic_Regression,852631,1,0.99999833,1,852631
+wdbc,Logistic_Regression,8811842,1,0.9999995,1,8811842
+wdbc,Logistic_Regression,873593,1,1.0,1,873593
+wdbc,Logistic_Regression,895633,1,0.89101344,1,895633
+wdbc,Logistic_Regression,926125,1,1.0,1,926125
+wdbc,Logistic_Regression,899187,0,0.00044441913,0,899187
+wdbc,Logistic_Regression,906024,0,0.00035138315,0,906024
+wdbc,Logistic_Regression,859717,1,0.999956,1,859717
+wdbc,Logistic_Regression,924632,0,0.078829125,0,924632
+wdbc,Logistic_Regression,8812877,1,0.9951315,1,8812877
+wdbc,Logistic_Regression,904969,0,0.00034925726,0,904969
+wdbc,Logistic_Regression,894618,1,0.99961084,1,894618
+wdbc,Logistic_Regression,911366,0,0.14610042,0,911366
+wdbc,Logistic_Regression,85922302,1,0.9961972,1,85922302
+wdbc,Logistic_Regression,879523,1,0.48152983,0,879523
+wdbc,Logistic_Regression,8812844,0,0.0002701413,0,8812844
+wdbc,Logistic_Regression,924342,0,4.9878083e-05,0,924342
+wdbc,Logistic_Regression,86561,0,0.0021637608,0,86561
+wdbc,Logistic_Regression,9112366,0,0.24372843,0,9112366
+wdbc,Logistic_Regression,858981,0,0.00043226354,0,858981
+wdbc,Logistic_Regression,9010598,0,0.0039518923,0,9010598
+wdbc,Logistic_Regression,862548,1,0.53073156,1,862548
+wdbc,Logistic_Regression,8912280,1,0.9161099,1,8912280
+wdbc,Logistic_Regression,898678,0,0.0023241187,0,898678
+wdbc,Logistic_Regression,918465,0,0.0014238714,0,918465
+wdbc,Logistic_Regression,9112085,0,0.53687674,1,9112085
+wdbc,Logistic_Regression,924964,0,1.853822e-05,0,924964
+wdbc,Logistic_Regression,878796,1,1.0,1,878796
+wdbc,Logistic_Regression,898677,0,4.9073224e-06,0,898677
+wdbc,Logistic_Regression,88119002,1,1.0,1,88119002
+wdbc,Logistic_Regression,87163,1,0.93476516,1,87163
+wdbc,Logistic_Regression,855138,1,0.7199142,1,855138
+wdbc,Logistic_Regression,859711,0,5.1441145e-08,0,859711
+wdbc,Logistic_Regression,891716,0,0.00017882102,0,891716
+wdbc,Logistic_Regression,901836,0,0.00012759105,0,901836
+wdbc,Logistic_Regression,923169,0,0.00024658337,0,923169
+wdbc,Logistic_Regression,864877,1,0.99994814,1,864877
+wdbc,Logistic_Regression,84458202,1,0.9497515,1,84458202
+wdbc,Logistic_Regression,893526,0,7.396133e-05,0,893526
+wdbc,Logistic_Regression,869224,0,0.014602086,0,869224
+wdbc,Logistic_Regression,917092,0,0.0011027041,0,917092
+wdbc,Logistic_Regression,898690,0,0.00088905444,0,898690
+wdbc,Logistic_Regression,909411,0,0.011099835,0,909411
+wdbc,Logistic_Regression,90769601,0,2.9043558e-05,0,90769601
+wdbc,Logistic_Regression,8912049,1,0.9999999,1,8912049
+wdbc,Logistic_Regression,884437,0,0.013209235,0,884437
+wdbc,Logistic_Regression,8610404,1,0.99922466,1,8610404
+wdbc,Logistic_Regression,915276,0,0.00014169345,0,915276
+wdbc,Logistic_Regression,905520,0,0.0031024595,0,905520
+wdbc,Logistic_Regression,865137,0,0.00044307398,0,865137
+wdbc,Logistic_Regression,861597,0,0.053026143,0,861597
+wdbc,Logistic_Regression,906539,0,0.0047057406,0,906539
+wdbc,Logistic_Regression,91858,0,0.046205528,0,91858
+wdbc,Logistic_Regression,854039,1,0.9974299,1,854039
+wdbc,Logistic_Regression,902727,0,0.0009375138,0,902727
+wdbc,Logistic_Regression,89869,0,0.10090319,0,89869
+wdbc,Logistic_Regression,88206102,1,0.99999726,1,88206102
+wdbc,Logistic_Regression,8712853,0,0.014320073,0,8712853
+wdbc,Logistic_Regression,905502,0,0.05726582,0,905502
+wdbc,Logistic_Regression,8711002,0,0.077769674,0,8711002
+wdbc,LSTM,871201,1,0.9995218,1,871201
+wdbc,LSTM,858970,0,0.0015883712,0,858970
+wdbc,LSTM,8910720,0,0.0028090063,0,8910720
+wdbc,LSTM,899147,0,0.0017546924,0,899147
+wdbc,LSTM,8811523,0,0.014070803,0,8811523
+wdbc,LSTM,8511133,1,0.99473476,1,8511133
+wdbc,LSTM,9112712,0,0.0030921232,0,9112712
+wdbc,LSTM,915143,1,0.9994374,1,915143
+wdbc,LSTM,873843,0,0.0012702345,0,873843
+wdbc,LSTM,874662,0,0.0031320935,0,874662
+wdbc,LSTM,909231,0,0.02236818,0,909231
+wdbc,LSTM,891936,0,0.0010711092,0,891936
+wdbc,LSTM,84667401,1,0.99878794,1,84667401
+wdbc,LSTM,912193,0,0.005720097,0,912193
+wdbc,LSTM,92751,0,0.0019410637,0,92751
+wdbc,LSTM,879804,0,0.0014632553,0,879804
+wdbc,LSTM,919537,0,0.0027661389,0,919537
+wdbc,LSTM,8911670,1,0.86117077,1,8911670
+wdbc,LSTM,864726,0,0.0010912362,0,864726
+wdbc,LSTM,9113514,0,0.002071738,0,9113514
+wdbc,LSTM,875938,1,0.99723065,1,875938
+wdbc,LSTM,91930402,1,0.9992368,1,91930402
+wdbc,LSTM,892438,1,0.99946195,1,892438
+wdbc,LSTM,86135501,1,0.7953736,1,86135501
+wdbc,LSTM,8911164,0,0.00864085,0,8911164
+wdbc,LSTM,84358402,1,0.99786234,1,84358402
+wdbc,LSTM,852631,1,0.9992958,1,852631
+wdbc,LSTM,8811842,1,0.9994062,1,8811842
+wdbc,LSTM,873593,1,0.9995869,1,873593
+wdbc,LSTM,895633,1,0.99211055,1,895633
+wdbc,LSTM,926125,1,0.99951214,1,926125
+wdbc,LSTM,899187,0,0.0016045957,0,899187
+wdbc,LSTM,906024,0,0.0015186272,0,906024
+wdbc,LSTM,859717,1,0.9995184,1,859717
+wdbc,LSTM,924632,0,0.044541582,0,924632
+wdbc,LSTM,8812877,1,0.9981869,1,8812877
+wdbc,LSTM,904969,0,0.0014644634,0,904969
+wdbc,LSTM,894618,1,0.99400073,1,894618
+wdbc,LSTM,911366,0,0.07961856,0,911366
+wdbc,LSTM,85922302,1,0.9970035,1,85922302
+wdbc,LSTM,879523,1,0.4553223,0,879523
+wdbc,LSTM,8812844,0,0.0015875516,0,8812844
+wdbc,LSTM,924342,0,0.0014169085,0,924342
+wdbc,LSTM,86561,0,0.0056912224,0,86561
+wdbc,LSTM,9112366,0,0.15214102,0,9112366
+wdbc,LSTM,858981,0,0.0024255305,0,858981
+wdbc,LSTM,9010598,0,0.00475997,0,9010598
+wdbc,LSTM,862548,1,0.9050888,1,862548
+wdbc,LSTM,8912280,1,0.9971469,1,8912280
+wdbc,LSTM,898678,0,0.0046617896,0,898678
+wdbc,LSTM,918465,0,0.0015535401,0,918465
+wdbc,LSTM,9112085,0,0.44680744,0,9112085
+wdbc,LSTM,924964,0,0.0017842014,0,924964
+wdbc,LSTM,878796,1,0.99955195,1,878796
+wdbc,LSTM,898677,0,0.002357974,0,898677
+wdbc,LSTM,88119002,1,0.99952817,1,88119002
+wdbc,LSTM,87163,1,0.7116431,1,87163
+wdbc,LSTM,855138,1,0.932597,1,855138
+wdbc,LSTM,859711,0,0.0011930485,0,859711
+wdbc,LSTM,891716,0,0.001595234,0,891716
+wdbc,LSTM,901836,0,0.0014999285,0,901836
+wdbc,LSTM,923169,0,0.0016665461,0,923169
+wdbc,LSTM,864877,1,0.9994142,1,864877
+wdbc,LSTM,84458202,1,0.99383724,1,84458202
+wdbc,LSTM,893526,0,0.0018390872,0,893526
+wdbc,LSTM,869224,0,0.0049292604,0,869224
+wdbc,LSTM,917092,0,0.0015121563,0,917092
+wdbc,LSTM,898690,0,0.0017298197,0,898690
+wdbc,LSTM,909411,0,0.0146117415,0,909411
+wdbc,LSTM,90769601,0,0.0012734816,0,90769601
+wdbc,LSTM,8912049,1,0.9995397,1,8912049
+wdbc,LSTM,884437,0,0.008480521,0,884437
+wdbc,LSTM,8610404,1,0.9788963,1,8610404
+wdbc,LSTM,915276,0,0.0028623294,0,915276
+wdbc,LSTM,905520,0,0.0032519884,0,905520
+wdbc,LSTM,865137,0,0.0016571673,0,865137
+wdbc,LSTM,861597,0,0.03231798,0,861597
+wdbc,LSTM,906539,0,0.0052652424,0,906539
+wdbc,LSTM,91858,0,0.017908292,0,91858
+wdbc,LSTM,854039,1,0.9988946,1,854039
+wdbc,LSTM,902727,0,0.0018097962,0,902727
+wdbc,LSTM,89869,0,0.0071324464,0,89869
+wdbc,LSTM,88206102,1,0.9994875,1,88206102
+wdbc,LSTM,8712853,0,0.011293215,0,8712853
+wdbc,LSTM,905502,0,0.07586089,0,905502
+wdbc,LSTM,8711002,0,0.0061542112,0,8711002
+wdbc,MLP,871201,1,1.0,1,871201
+wdbc,MLP,858970,0,9.041521e-06,0,858970
+wdbc,MLP,8910720,0,1.1502307e-05,0,8910720
+wdbc,MLP,899147,0,1.17200425e-05,0,899147
+wdbc,MLP,8811523,0,0.00055022264,0,8811523
+wdbc,MLP,8511133,1,0.99995387,1,8511133
+wdbc,MLP,9112712,0,0.0007369189,0,9112712
+wdbc,MLP,915143,1,1.0,1,915143
+wdbc,MLP,873843,0,1.9230974e-06,0,873843
+wdbc,MLP,874662,0,0.00033239694,0,874662
+wdbc,MLP,909231,0,0.016321238,0,909231
+wdbc,MLP,891936,0,1.0107636e-07,0,891936
+wdbc,MLP,84667401,1,0.8436222,1,84667401
+wdbc,MLP,912193,0,0.0007693916,0,912193
+wdbc,MLP,92751,0,4.5947174e-05,0,92751
+wdbc,MLP,879804,0,3.691042e-05,0,879804
+wdbc,MLP,919537,0,5.6907586e-05,0,919537
+wdbc,MLP,8911670,1,0.9921129,1,8911670
+wdbc,MLP,864726,0,4.7507275e-08,0,864726
+wdbc,MLP,9113514,0,8.870574e-05,0,9113514
+wdbc,MLP,875938,1,0.99994004,1,875938
+wdbc,MLP,91930402,1,1.0,1,91930402
+wdbc,MLP,892438,1,1.0,1,892438
+wdbc,MLP,86135501,1,0.879725,1,86135501
+wdbc,MLP,8911164,0,0.10272175,0,8911164
+wdbc,MLP,84358402,1,0.99999857,1,84358402
+wdbc,MLP,852631,1,1.0,1,852631
+wdbc,MLP,8811842,1,1.0,1,8811842
+wdbc,MLP,873593,1,1.0,1,873593
+wdbc,MLP,895633,1,0.9962495,1,895633
+wdbc,MLP,926125,1,1.0,1,926125
+wdbc,MLP,899187,0,9.181983e-05,0,899187
+wdbc,MLP,906024,0,1.340795e-05,0,906024
+wdbc,MLP,859717,1,1.0,1,859717
+wdbc,MLP,924632,0,0.026674895,0,924632
+wdbc,MLP,8812877,1,0.99998736,1,8812877
+wdbc,MLP,904969,0,4.882853e-05,0,904969
+wdbc,MLP,894618,1,0.99999785,1,894618
+wdbc,MLP,911366,0,0.09448868,0,911366
+wdbc,MLP,85922302,1,0.99996936,1,85922302
+wdbc,MLP,879523,1,0.250371,0,879523
+wdbc,MLP,8812844,0,2.3494831e-05,0,8812844
+wdbc,MLP,924342,0,1.4848234e-05,0,924342
+wdbc,MLP,86561,0,0.0009813453,0,86561
+wdbc,MLP,9112366,0,0.025764324,0,9112366
+wdbc,MLP,858981,0,7.6212935e-05,0,858981
+wdbc,MLP,9010598,0,0.0010711949,0,9010598
+wdbc,MLP,862548,1,0.31718084,0,862548
+wdbc,MLP,8912280,1,0.99707174,1,8912280
+wdbc,MLP,898678,0,0.00064955273,0,898678
+wdbc,MLP,918465,0,1.7787115e-05,0,918465
+wdbc,MLP,9112085,0,0.23722386,0,9112085
+wdbc,MLP,924964,0,9.156058e-06,0,924964
+wdbc,MLP,878796,1,1.0,1,878796
+wdbc,MLP,898677,0,6.5566974e-07,0,898677
+wdbc,MLP,88119002,1,1.0,1,88119002
+wdbc,MLP,87163,1,0.97536147,1,87163
+wdbc,MLP,855138,1,0.9073559,1,855138
+wdbc,MLP,859711,0,7.51537e-12,0,859711
+wdbc,MLP,891716,0,1.1407648e-05,0,891716
+wdbc,MLP,901836,0,1.7577295e-05,0,901836
+wdbc,MLP,923169,0,0.000102704114,0,923169
+wdbc,MLP,864877,1,1.0,1,864877
+wdbc,MLP,84458202,1,0.96856534,1,84458202
+wdbc,MLP,893526,0,2.1912994e-05,0,893526
+wdbc,MLP,869224,0,0.0015625071,0,869224
+wdbc,MLP,917092,0,1.2038798e-05,0,917092
+wdbc,MLP,898690,0,5.6412387e-05,0,898690
+wdbc,MLP,909411,0,0.00041817193,0,909411
+wdbc,MLP,90769601,0,6.5982185e-06,0,90769601
+wdbc,MLP,8912049,1,1.0,1,8912049
+wdbc,MLP,884437,0,0.0069598663,0,884437
+wdbc,MLP,8610404,1,0.99997866,1,8610404
+wdbc,MLP,915276,0,4.4220508e-07,0,915276
+wdbc,MLP,905520,0,0.0011644973,0,905520
+wdbc,MLP,865137,0,7.934489e-06,0,865137
+wdbc,MLP,861597,0,0.0068190023,0,861597
+wdbc,MLP,906539,0,0.0014357775,0,906539
+wdbc,MLP,91858,0,0.13850667,0,91858
+wdbc,MLP,854039,1,0.9999943,1,854039
+wdbc,MLP,902727,0,4.0282866e-05,0,902727
+wdbc,MLP,89869,0,0.003685385,0,89869
+wdbc,MLP,88206102,1,1.0,1,88206102
+wdbc,MLP,8712853,0,0.006145561,0,8712853
+wdbc,MLP,905502,0,0.11818371,0,905502
+wdbc,MLP,8711002,0,0.0041246735,0,8711002
+wdbc,Random_Forest,871201,1,1.0,1,871201
+wdbc,Random_Forest,858970,0,0.02,0,858970
+wdbc,Random_Forest,8910720,0,0.0,0,8910720
+wdbc,Random_Forest,899147,0,0.0,0,899147
+wdbc,Random_Forest,8811523,0,0.01,0,8811523
+wdbc,Random_Forest,8511133,1,0.89,1,8511133
+wdbc,Random_Forest,9112712,0,0.0,0,9112712
+wdbc,Random_Forest,915143,1,1.0,1,915143
+wdbc,Random_Forest,873843,0,0.01,0,873843
+wdbc,Random_Forest,874662,0,0.01,0,874662
+wdbc,Random_Forest,909231,0,0.0,0,909231
+wdbc,Random_Forest,891936,0,0.0,0,891936
+wdbc,Random_Forest,84667401,1,0.89,1,84667401
+wdbc,Random_Forest,912193,0,0.0,0,912193
+wdbc,Random_Forest,92751,0,0.0,0,92751
+wdbc,Random_Forest,879804,0,0.0,0,879804
+wdbc,Random_Forest,919537,0,0.02,0,919537
+wdbc,Random_Forest,8911670,1,0.85,1,8911670
+wdbc,Random_Forest,864726,0,0.0,0,864726
+wdbc,Random_Forest,9113514,0,0.0,0,9113514
+wdbc,Random_Forest,875938,1,0.79,1,875938
+wdbc,Random_Forest,91930402,1,0.99,1,91930402
+wdbc,Random_Forest,892438,1,1.0,1,892438
+wdbc,Random_Forest,86135501,1,0.25,0,86135501
+wdbc,Random_Forest,8911164,0,0.33,0,8911164
+wdbc,Random_Forest,84358402,1,0.92,1,84358402
+wdbc,Random_Forest,852631,1,1.0,1,852631
+wdbc,Random_Forest,8811842,1,1.0,1,8811842
+wdbc,Random_Forest,873593,1,1.0,1,873593
+wdbc,Random_Forest,895633,1,0.84,1,895633
+wdbc,Random_Forest,926125,1,1.0,1,926125
+wdbc,Random_Forest,899187,0,0.0,0,899187
+wdbc,Random_Forest,906024,0,0.0,0,906024
+wdbc,Random_Forest,859717,1,1.0,1,859717
+wdbc,Random_Forest,924632,0,0.08,0,924632
+wdbc,Random_Forest,8812877,1,0.99,1,8812877
+wdbc,Random_Forest,904969,0,0.0,0,904969
+wdbc,Random_Forest,894618,1,0.92,1,894618
+wdbc,Random_Forest,911366,0,0.23,0,911366
+wdbc,Random_Forest,85922302,1,0.96,1,85922302
+wdbc,Random_Forest,879523,1,0.63,1,879523
+wdbc,Random_Forest,8812844,0,0.0,0,8812844
+wdbc,Random_Forest,924342,0,0.0,0,924342
+wdbc,Random_Forest,86561,0,0.0,0,86561
+wdbc,Random_Forest,9112366,0,0.04,0,9112366
+wdbc,Random_Forest,858981,0,0.03,0,858981
+wdbc,Random_Forest,9010598,0,0.0,0,9010598
+wdbc,Random_Forest,862548,1,0.49,0,862548
+wdbc,Random_Forest,8912280,1,0.98,1,8912280
+wdbc,Random_Forest,898678,0,0.0,0,898678
+wdbc,Random_Forest,918465,0,0.02,0,918465
+wdbc,Random_Forest,9112085,0,0.04,0,9112085
+wdbc,Random_Forest,924964,0,0.0,0,924964
+wdbc,Random_Forest,878796,1,1.0,1,878796
+wdbc,Random_Forest,898677,0,0.0,0,898677
+wdbc,Random_Forest,88119002,1,0.99,1,88119002
+wdbc,Random_Forest,87163,1,0.67,1,87163
+wdbc,Random_Forest,855138,1,0.5,1,855138
+wdbc,Random_Forest,859711,0,0.0,0,859711
+wdbc,Random_Forest,891716,0,0.0,0,891716
+wdbc,Random_Forest,901836,0,0.0,0,901836
+wdbc,Random_Forest,923169,0,0.02,0,923169
+wdbc,Random_Forest,864877,1,1.0,1,864877
+wdbc,Random_Forest,84458202,1,0.78,1,84458202
+wdbc,Random_Forest,893526,0,0.02,0,893526
+wdbc,Random_Forest,869224,0,0.03,0,869224
+wdbc,Random_Forest,917092,0,0.13,0,917092
+wdbc,Random_Forest,898690,0,0.0,0,898690
+wdbc,Random_Forest,909411,0,0.14,0,909411
+wdbc,Random_Forest,90769601,0,0.0,0,90769601
+wdbc,Random_Forest,8912049,1,1.0,1,8912049
+wdbc,Random_Forest,884437,0,0.0,0,884437
+wdbc,Random_Forest,8610404,1,0.95,1,8610404
+wdbc,Random_Forest,915276,0,0.23,0,915276
+wdbc,Random_Forest,905520,0,0.0,0,905520
+wdbc,Random_Forest,865137,0,0.0,0,865137
+wdbc,Random_Forest,861597,0,0.02,0,861597
+wdbc,Random_Forest,906539,0,0.01,0,906539
+wdbc,Random_Forest,91858,0,0.01,0,91858
+wdbc,Random_Forest,854039,1,0.99,1,854039
+wdbc,Random_Forest,902727,0,0.02,0,902727
+wdbc,Random_Forest,89869,0,0.25,0,89869
+wdbc,Random_Forest,88206102,1,1.0,1,88206102
+wdbc,Random_Forest,8712853,0,0.06,0,8712853
+wdbc,Random_Forest,905502,0,0.06,0,905502
+wdbc,Random_Forest,8711002,0,0.09,0,8711002
+wdbc,XGBoost,871201,1,0.999637,1,871201
+wdbc,XGBoost,858970,0,0.00040382612,0,858970
+wdbc,XGBoost,8910720,0,0.0010341268,0,8910720
+wdbc,XGBoost,899147,0,0.00016963949,0,899147
+wdbc,XGBoost,8811523,0,0.0071798353,0,8811523
+wdbc,XGBoost,8511133,1,0.9807309,1,8511133
+wdbc,XGBoost,9112712,0,0.0034916422,0,9112712
+wdbc,XGBoost,915143,1,0.99941874,1,915143
+wdbc,XGBoost,873843,0,0.00035348642,0,873843
+wdbc,XGBoost,874662,0,0.0060568876,0,874662
+wdbc,XGBoost,909231,0,0.0009793246,0,909231
+wdbc,XGBoost,891936,0,0.00014978855,0,891936
+wdbc,XGBoost,84667401,1,0.9930569,1,84667401
+wdbc,XGBoost,912193,0,0.0003482176,0,912193
+wdbc,XGBoost,92751,0,0.0043644123,0,92751
+wdbc,XGBoost,879804,0,0.00036127202,0,879804
+wdbc,XGBoost,919537,0,0.0017200485,0,919537
+wdbc,XGBoost,8911670,1,0.98889077,1,8911670
+wdbc,XGBoost,864726,0,0.00031699732,0,864726
+wdbc,XGBoost,9113514,0,0.0010377181,0,9113514
+wdbc,XGBoost,875938,1,0.99633586,1,875938
+wdbc,XGBoost,91930402,1,0.99940133,1,91930402
+wdbc,XGBoost,892438,1,0.9995449,1,892438
+wdbc,XGBoost,86135501,1,0.29445198,0,86135501
+wdbc,XGBoost,8911164,0,0.03770688,0,8911164
+wdbc,XGBoost,84358402,1,0.94344485,1,84358402
+wdbc,XGBoost,852631,1,0.99879706,1,852631
+wdbc,XGBoost,8811842,1,0.999729,1,8811842
+wdbc,XGBoost,873593,1,0.9997209,1,873593
+wdbc,XGBoost,895633,1,0.9951826,1,895633
+wdbc,XGBoost,926125,1,0.99975914,1,926125
+wdbc,XGBoost,899187,0,0.00038349137,0,899187
+wdbc,XGBoost,906024,0,0.00027238097,0,906024
+wdbc,XGBoost,859717,1,0.99958616,1,859717
+wdbc,XGBoost,924632,0,0.01792613,0,924632
+wdbc,XGBoost,8812877,1,0.9988412,1,8812877
+wdbc,XGBoost,904969,0,0.00034768987,0,904969
+wdbc,XGBoost,894618,1,0.97924304,1,894618
+wdbc,XGBoost,911366,0,0.029734565,0,911366
+wdbc,XGBoost,85922302,1,0.9993812,1,85922302
+wdbc,XGBoost,879523,1,0.40816903,0,879523
+wdbc,XGBoost,8812844,0,0.0003864727,0,8812844
+wdbc,XGBoost,924342,0,0.0008534331,0,924342
+wdbc,XGBoost,86561,0,0.0006420907,0,86561
+wdbc,XGBoost,9112366,0,0.04497058,0,9112366
+wdbc,XGBoost,858981,0,0.0010016885,0,858981
+wdbc,XGBoost,9010598,0,0.00019702998,0,9010598
+wdbc,XGBoost,862548,1,0.97257304,1,862548
+wdbc,XGBoost,8912280,1,0.98802024,1,8912280
+wdbc,XGBoost,898678,0,0.0022340722,0,898678
+wdbc,XGBoost,918465,0,0.000449783,0,918465
+wdbc,XGBoost,9112085,0,0.007817398,0,9112085
+wdbc,XGBoost,924964,0,6.213689e-05,0,924964
+wdbc,XGBoost,878796,1,0.99975914,1,878796
+wdbc,XGBoost,898677,0,0.00013327938,0,898677
+wdbc,XGBoost,88119002,1,0.998439,1,88119002
+wdbc,XGBoost,87163,1,0.99521834,1,87163
+wdbc,XGBoost,855138,1,0.6009249,1,855138
+wdbc,XGBoost,859711,0,0.00020532614,0,859711
+wdbc,XGBoost,891716,0,0.00014934673,0,891716
+wdbc,XGBoost,901836,0,0.00014484872,0,901836
+wdbc,XGBoost,923169,0,0.00061431824,0,923169
+wdbc,XGBoost,864877,1,0.9997876,1,864877
+wdbc,XGBoost,84458202,1,0.9987503,1,84458202
+wdbc,XGBoost,893526,0,0.00060112734,0,893526
+wdbc,XGBoost,869224,0,0.000280692,0,869224
+wdbc,XGBoost,917092,0,0.0006192329,0,917092
+wdbc,XGBoost,898690,0,0.001139655,0,898690
+wdbc,XGBoost,909411,0,0.015689762,0,909411
+wdbc,XGBoost,90769601,0,0.0002451359,0,90769601
+wdbc,XGBoost,8912049,1,0.99979466,1,8912049
+wdbc,XGBoost,884437,0,0.0035221998,0,884437
+wdbc,XGBoost,8610404,1,0.9984017,1,8610404
+wdbc,XGBoost,915276,0,0.008944242,0,915276
+wdbc,XGBoost,905520,0,0.0019090989,0,905520
+wdbc,XGBoost,865137,0,0.0013586133,0,865137
+wdbc,XGBoost,861597,0,0.023406278,0,861597
+wdbc,XGBoost,906539,0,0.00069387286,0,906539
+wdbc,XGBoost,91858,0,0.0005765733,0,91858
+wdbc,XGBoost,854039,1,0.9992685,1,854039
+wdbc,XGBoost,902727,0,0.00011287916,0,902727
+wdbc,XGBoost,89869,0,0.0123635,0,89869
+wdbc,XGBoost,88206102,1,0.99866986,1,88206102
+wdbc,XGBoost,8712853,0,0.00023108437,0,8712853
+wdbc,XGBoost,905502,0,0.048691966,0,905502
+wdbc,XGBoost,8711002,0,0.00074393966,0,8711002
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (100).png,0,0.53027725,1,2
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (104).png,0,0.5298564,1,6
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (112).png,0,0.53097075,1,15
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (118).png,0,0.53104085,1,21
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (120).png,0,0.5305622,1,24
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (127).png,0,0.5306439,1,300
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (128).png,0,0.5296911,1,223
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (139).png,0,0.5304544,1,399
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (141).png,0,0.5307969,1,398
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (146).png,0,0.53039247,1,52
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (148).png,0,0.5298176,1,54
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (157).png,0,0.5304095,1,399
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (159).png,0,0.530375,1,66
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (160).png,0,0.53072953,1,68
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (163).png,0,0.5299941,1,422
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (167).png,0,0.52993476,1,75
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (17).png,0,0.5299471,1,78
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (175).png,0,0.5302557,1,84
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (185).png,0,0.5302297,1,95
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (186).png,0,0.53080255,1,96
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (192).png,0,0.5297576,1,103
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (193).png,0,0.5304642,1,104
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (196).png,0,0.5305767,1,107
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (198).png,0,0.53000313,1,109
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (214).png,0,0.53009254,1,128
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (22).png,0,0.5300066,1,134
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (244).png,0,0.53037816,1,161
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (251).png,0,0.53043956,1,161
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (260).png,0,0.5301494,1,128
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (269).png,0,0.5305501,1,188
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (281).png,0,0.52997607,1,128
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (30).png,0,0.5296759,1,223
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (322).png,0,0.5299904,1,382
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (325).png,0,0.5309585,1,415
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (335).png,0,0.5312437,1,262
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (336).png,0,0.5297756,1,263
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (347).png,0,0.53062755,1,275
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (354).png,0,0.5302831,1,283
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (357).png,0,0.5303976,1,286
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (358).png,0,0.5302037,1,287
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (365).png,0,0.5301094,1,295
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (37).png,0,0.5306791,1,300
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (372).png,0,0.5307553,1,303
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (373).png,0,0.53040653,1,304
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (381).png,0,0.5308562,1,313
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (384).png,0,0.5302432,1,316
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (392).png,0,0.52948934,1,325
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (396).png,0,0.5310794,1,329
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (401).png,0,0.5312504,1,336
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (410).png,0,0.53135043,1,346
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (413).png,0,0.531134,1,329
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (418).png,0,0.53011256,1,354
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (425).png,0,0.52993816,1,78
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (43).png,0,0.5303636,1,367
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (5).png,0,0.5300161,1,382
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (55).png,0,0.5298077,1,388
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (64).png,0,0.5308979,1,398
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (65).png,0,0.5304094,1,399
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (69).png,0,0.53047204,1,403
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (77).png,0,0.52995735,1,412
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (8).png,0,0.531117,1,415
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (86).png,0,0.5301071,1,422
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (92).png,0,0.52951276,1,429
+busi,CNN,Dataset_BUSI_with_GT\benign\benign (99).png,0,0.5304634,1,399
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (102).png,1,0.5307542,1,441
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (121).png,1,0.5304127,1,462
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (135).png,1,0.5302635,1,477
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (140).png,1,0.5305055,1,483
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (152).png,1,0.5310123,1,496
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (16).png,1,0.53077745,1,504
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (169).png,1,0.53114146,1,514
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (179).png,1,0.5309662,1,525
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (181).png,1,0.53110254,1,528
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (186).png,1,0.5310599,1,533
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (188).png,1,0.5305862,1,535
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (192).png,1,0.5305611,1,540
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (193).png,1,0.53125215,1,541
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (2).png,1,0.53108335,1,548
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (29).png,1,0.5306026,1,569
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (32).png,1,0.53039044,1,573
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (4).png,1,0.5314243,1,603
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (41).png,1,0.5305638,1,583
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (5).png,1,0.53141135,1,603
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (6).png,1,0.53123593,1,603
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (64).png,1,0.530498,1,608
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (7).png,1,0.53131235,1,603
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (73).png,1,0.5295773,1,618
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (75).png,1,0.53106004,1,620
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (76).png,1,0.5309575,1,621
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (8).png,1,0.5313354,1,603
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (80).png,1,0.53008026,1,626
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (81).png,1,0.53014857,1,626
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (85).png,1,0.5307392,1,631
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (86).png,1,0.530834,1,631
+busi,CNN,Dataset_BUSI_with_GT\malignant\malignant (9).png,1,0.53124917,1,603
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (1).png,0,0.53056884,1,188
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (112).png,0,0.53099495,1,662
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (116).png,0,0.53087014,1,666
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (12).png,0,0.5306839,1,670
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (122).png,0,0.5305,1,698
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (127).png,0,0.5303676,1,706
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (128).png,0,0.5303379,1,697
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (130).png,0,0.53099245,1,699
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (132).png,0,0.5301651,1,693
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (20).png,0,0.5301729,1,693
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (24).png,0,0.53042895,1,697
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (25).png,0,0.5305452,1,698
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (26).png,0,0.5309306,1,699
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (32).png,0,0.5303845,1,706
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (36).png,0,0.53112805,1,710
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (42).png,0,0.529872,1,717
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (45).png,0,0.5299763,1,717
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (49).png,0,0.53001,1,717
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (62).png,0,0.5299252,1,717
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (75).png,0,0.52996427,1,753
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (89).png,0,0.53061205,1,768
+busi,CNN,Dataset_BUSI_with_GT\normal\normal (99).png,0,0.53055793,1,779

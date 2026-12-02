@@ -1,0 +1,9 @@
+dataset,model,metric,estimate,ci_lower,ci_upper,valid_bootstrap
+wdbc,Random_Forest,accuracy,0.9767441860465116,0.9418604651162791,1.0,1000
+wdbc,Random_Forest,sensitivity,0.9375,0.8333333333333334,1.0,1000
+wdbc,Random_Forest,specificity,1.0,1.0,1.0,1000
+wdbc,Random_Forest,precision,1.0,1.0,1.0,1000
+wdbc,Random_Forest,f1,0.967741935483871,0.9090909090909091,1.0,1000
+wdbc,Random_Forest,roc_auc,0.9991319444444445,0.995863110226464,1.0,1000
+wdbc,Random_Forest,brier,0.021448837209302327,0.008254127906976744,0.03968191860465117,1000
+wdbc,Random_Forest,ece,0.04930232558139538,0.03476453488372093,0.0833720930232558,1000
